@@ -128,6 +128,5 @@ Do the following to see if Ruby is currently installed on your system:
 
 1. In the main menu under Terminal, click New Terminal.<br />A new terminal pane opens below the editor.
 1. Before going any further, enter the following command in the terminal to verify that you have the correct version of Ruby installed:<br />ruby --version 
-1. Install the merchdocs projects to preview and build the site locally. For guidelines, see [Build locally](https://github.com/magento/devdocs#build-locally).
 
 ### Step 8: Generate a preview
