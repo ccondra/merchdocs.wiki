@@ -5,7 +5,7 @@
 * Step 3: Clone the repository
 * Step 4: Create a branch
 * Step 5: Explore the workspace
-* Step 6: Find some text
+* Step 6: Finding inline spaces
 * Step 7: Install Ruby
 * Step 8: Generate a preview
 
@@ -107,7 +107,16 @@ The `src` folder contains documentation source files written in the [Markdown](h
 1. In the header, click the **Preview** icon to split the editor into two different views.<br />The Preview pane gives you a general idea how the page looks but supports only basic Markdown syntax.  The preview is read only, so the text in that pane cannot be edited.  You will learn how to generate a full preview in Part 2 of this tutorial.
 1. To close the preview pane, click once in the pane, and then click the **X** in the tab.
 
-### Step 6: Finding text
+### Step 6: Finding inline spaces
+
+One of the first things you will learn as you work with Markdown is that extra inline spaces are not allowed. Here’s an easy way to find all the spaces in the current document.
+
+1. In the **Edit** menu, click **Find**.<br />A Find box opens just below the tabs at the top of the edit pane.
+1. Enter a blank space in the Find box to highlight all spaces in the file.
+
+You’ll find out soon enough if you have a tendency to type extra spaces. Common places to check are the end of a line after a period, and at the beginning of a blank line.
+
+Although this published topic does not have any extra spaces, even one extra space would have thrown an error. Fortunately, most error messages describe the problem and include the line number where the error was encountered.
 
 ### Step 7: Install Ruby
 
