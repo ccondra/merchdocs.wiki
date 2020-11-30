@@ -11,7 +11,7 @@
 
 ## Tutorial
 
-{:#step1}
+{: #step1}
 ### Step 1: Start with the right tools 
 
 1. Read the [guidelines](https://github.com/magento/merchdocs/blob/master/.github/CONTRIBUTING.md#get-started) for Magento contributors.
