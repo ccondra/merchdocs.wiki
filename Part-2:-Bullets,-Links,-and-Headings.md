@@ -61,9 +61,64 @@ The `{:.fix}` directive references a CSS style in the user guide theme. The “C
 
 ### Step 3: [Relative links](#step-3-relative-links)
 
+In this example, the first bulleted list on the page has a link for each item. The first and last bullets are relative links to topics in the `merchdocs` repository. The link text is enclosed in square brackets, and the URL is enclosed in parentheses.  For a relative link, the URL and path is enclosed with matching curly braces and percent signs. The word `link` is placeholder for the base URL, followed by a blank space and relative path to the file.  The path for all relative links is described in relation to its position from the top of the `src` folder.
+
+The following code creates a relative link to another file in the `merchdocs` repository.
+
+```
+[link text ]({% link path/filename.md %})
+```
+In the `devdocs` repository, the following format is required to create a relative link:
+
+```
+[link text ]({{ site.baseurl }}/path/filename.md)
+```
+
 ### Step 4: [Absolute links](#step-4-absolute-links)
 
+Absolute links are typically used for links with addresses outside the repository. The linked text is enclosed in square brackets, and the full URL is enclosed in parentheses. By default, absolute links open in a new browser window or tab and have a small arrow icon after the link.
+
+The building blocks for an absolute link are simple:
+
+```
+[link text](url)
+```
+
+Here’s how an absolute link looks in Markdown:
+
+```
+[Adobe](https://www.adobe.com/)
+```
+
 ### Step 5: [Reference links](#step-5-reference-links)
+
+A reference link uses a placeholder for the URL, and then refers to the full URL that is listed at the bottom of the section or topic. The list of reference URLs appears in the Markdown, but is not included when the page is rendered as HTML. Reference links are the preferred link format because they are easy to read and can be used multiple times in a topic.
+
+The bulleted list at the top of the page has six reference links that go to external absolute URLs, and three relative links that go to topics in the `merchdocs` repository.
+
+In the list of references at the bottom of the topic, each item begins with the label enclosed in square brackets, followed by a colon, blank space, and the full URL without parentheses. The label can be either a number or text, and the list of reference URLs can be placed at the end of a section or at the bottom of the topic.  Each entry in the list follows this format:
+
+```
+[label]: full_URL
+```
+
+The best way to show the value of reference links is to use them in a paragraph.
+
+1. Copy and paste the following sentence to your Markdown file.<br />
+```Engagement Cloud gives you the ability to produce professional, personalized communications.```
+1. Enter the following list of reference URLs below the sentence. This example uses descriptive text as labels rather than numbers. Make sure to leave a blank line before and after the list.<br />
+```
+[logic]: https://support.dotdigital.com/hc/en-gb/articles/
+[automate]: https://support.dotdigital.com/hc/en-gb/articles/212213998-Automated-and-triggered-campaigns-an-overview
+[schedule]: https://support.dotdigital.com/hc/en-gb/articles/212213998-Automated-and-triggered-campaigns-an-overview
+```
+1. To create easy inline links, simply type the label (enclosed in square brackets) into the text. These will become inline hyperlinks when the page is rendered.
+
+```
+Engagement Cloud gives you the ability to add [logic], [automate], and [schedule] campaigns to produce professional, personalized communications. 
+```
+ 
+You can see how easy these links are to read.
 
 ### Step 6: [Heading levels](#step-6-heading-levels)
 
