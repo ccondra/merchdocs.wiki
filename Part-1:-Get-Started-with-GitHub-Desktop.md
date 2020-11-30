@@ -52,6 +52,15 @@ From your fork, the merchdocs repository points to the master branch, which cont
 
 ### Step 4: Create a branch
 
+Rather than risk working in the master branch, your routine work will always take place in a separate branch that is usually based on the master branch. However, if your updates are scheduled to go live as part of a specific release, your working branch will be based on the release development branch rather than master.  For example, the 2.4.x-develop branch contains updates to be merged with the master branch at the time of release.
+ 
+As a best practice, your work should be associated with an issue in the Jira DOC or GitHub project. The issue might be a request to document a new feature, process or UI change, to clarify instructions or correct an error. Usually a separate branch is created for each issue.  When you create a working branch for an issue, include the issue number in the branch name for reference. After your updates pass review, they are merged into the master branch and published, and your temporary working branch deleted.
+
+1. In the header of GitHub Desktop, click **Current Branch**. Then in the menu, click **New Branch**.
+1. Name the branch `my-branch`.  Accept the default option to base the branch on master and click **Create Branch**. 
+1. When you return to GitHub Desktop, look for the fork and branch icons in the header just before the _Current Repository_ and _Current Branch_.
+1. To open your branch in the editor, click **Open in Visual Studio Code**.
+
 ### Step 5: Explore the workspace
 
 ### Step 6: Find some text
