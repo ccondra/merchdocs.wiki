@@ -120,4 +120,14 @@ Although this published topic does not have any extra spaces, even one extra spa
 
 ### Step 7: Install Ruby
 
+Our documentation project uses an open-source static site generator called [Jekyll](https://jekyllrb.com/), which is a Ruby application that can be managed from the command line. 
+
+Many of our required documentation tasks are incapsulated into commands that make it easy to perform housekeeping functions, such as optimize images, verify coding standards, generate a preview, and more. To ensure that you always have an up-to-date version of Ruby, we recommend that you use a Ruby Version Manager such as [rvm](https://rvm.io/).
+ 
+Do the following to see if Ruby is currently installed on your system:
+
+1. In the main menu under Terminal, click New Terminal.<br />A new terminal pane opens below the editor.
+1. Before going any further, enter the following command in the terminal to verify that you have the correct version of Ruby installed:<br />ruby --version 
+1. Install the merchdocs projects to preview and build the site locally. For guidelines, see [Build locally](https://github.com/magento/devdocs#build-locally).
+
 ### Step 8: Generate a preview
