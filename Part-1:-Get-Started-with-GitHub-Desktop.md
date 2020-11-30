@@ -41,13 +41,13 @@ The upper-left corner of the page shows the path to your fork from your account 
  
 ### Step 3: Clone the repository
 
-From your fork, the merchdocs repository points to the master branch, which contains content that is currently in production. In this step, you will create an exact copy of the master branch to your local computer.
+From your fork, the `merchdocs` repository points to the `master` branch, which contains content that is currently in production. In this step, you will create an exact copy of the 'merchdocs' repository to your local computer.
  
-1. To clone the merchdocs repository on your computer, click the green **Code** button. Then click **Open with GitHub Desktop**.
+1. To clone the `merchdocs` repository, click the green **Code** button. Then click **Open with GitHub Desktop**.
 1. When prompted to confirm, click **Open GitHub Desktop app**. It might take a few minutes to clone the repository.
 1. On the GitHub Desktop main menu, go to **Repository** > **Repository Settings**.
 1. In the left panel, choose **Fork Behavior**. 
-1. Verify that your fork is set to contribute to the parent repository.
+1. Verify that your fork is set to **contribute to the parent repository**.
 1. Click **Save**.
 
 ### Step 4: Create a branch
