@@ -107,7 +107,7 @@ The `src` folder contains documentation source files written in the [Markdown](h
 1. In the header, click the **Preview** icon to split the editor into two different views.<br />The Preview pane gives you a general idea how the page looks but supports only basic Markdown syntax.  The preview is read only, so the text in that pane cannot be edited.  You will learn how to generate a full preview in Part 2 of this tutorial.
 1. To close the preview pane, click once in the pane, and then click the **X** in the tab.
 
-### Step 6: Finding inline spaces
+### Step 6: Find inline spaces
 
 One of the first things you will learn as you work with Markdown is that extra inline spaces are not allowed. Here’s an easy way to find all the spaces in the current document.
 
