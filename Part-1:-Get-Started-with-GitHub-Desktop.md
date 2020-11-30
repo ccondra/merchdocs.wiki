@@ -91,16 +91,14 @@ The `src` folder contains documentation source files written in the [Markdown](h
  
 1. Open the published version of the [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html) topic in a browser, and find the same elements on the web page.<br />Notice the differences and similarities between the path to the Markdown file in the repository and the published web page:<br /><br />Path to Markdown file:<br />`merchdocs/src/marketing/dotdigital/engagement-cloud.md`<br /><br />Path to published web page:<br />`https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html`<br />
  
-1. Return to Visual Studio Code and find the following lines in the Markdown file:
+1. Return to Visual Studio Code and find the following elements in the Markdown file:
 
-| Lines | Content |
-| --- | --- |
-| Lines 1-5 | Metadata |
-| Line 7 | Opening paragraph |
-| Lines 9-15 | Bulleted list with links |
-| Line 17 | Level 2 heading |
-| Lines 19-41 | Styled bulleted list |
-| Lines 43-48 | Invisible reference links |
+   * Lines 1-5 - Metadata
+   * Line 7 - Opening paragraph
+   * Lines 9-15 - Bulleted list with links
+   * Line 17 - Level 2 heading
+   * Lines 19-41 - Styled bulleted list
+   * Lines 43-48 - Invisible reference links
 
 **Using the Preview Pane**
 
