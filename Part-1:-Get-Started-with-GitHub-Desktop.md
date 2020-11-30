@@ -1,13 +1,13 @@
 ## Contents
 
 * Step 1: [Start with the right tools](#step-1-start-with-the-right-tools)
-* Step 2: Create a fork
-* Step 3: Clone the repository
-* Step 4: Create a branch
-* Step 5: Explore the workspace
-* Step 6: Finding inline spaces
-* Step 7: Install Ruby
-* Step 8: Generate a preview
+* Step 2: [Create a fork](#step-2-create-a-fork)
+* Step 3: [Clone the repository](#step-3-clone-the-repository)
+* Step 4: [Create a branch](#step-4-create-a-branch)
+* Step 5: [Explore the workspace](#step-5-explore-the-workspace)
+* Step 6: [Find inline spaces](#step-6-find-inline-spaces)
+* Step 7: [Install Ruby](#step-7-install-ruby)
+* Step 8: [Generate a preview](#step-8-generate-a-preview)
 
 ## Tutorial
 
