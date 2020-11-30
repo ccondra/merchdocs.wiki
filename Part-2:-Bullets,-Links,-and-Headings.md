@@ -122,6 +122,25 @@ You can see how easy these links are to read.
 
 ### Step 6: [Heading levels](#step-6-heading-levels)
 
+Our implementation of Markdown requires all headings to be properly nested using the basic heading levels 1, 2 and 3, and 4. Because the title in the metadata section at the top of the page is heading level 1, the first heading in any topic is always level 2. Heading level 2 begins with two hash marks (##) at the beginning of the line, followed by the heading text. In the same way, a heading level 3 begins with three hash marks (###) at the beginning of the line, followed by the heading text. And just as with bulleted lists, there must be a blank line before and after each heading.
+
+We use _sentence case_ for all heading text, which means that only the first word is capitalized. However, proper nouns like Magento are always capitalized, no matter where they appear. The title in the metadata is the exception to this rule. As heading level 1, the title is written in initial caps, which means that each main word is capitalized.
+
+1. Beginning on line 7, add the following level 2 headings and leave a blank line after each.<br />
+```
+## Bulleted list
+## Relative link
+## Absolute link
+## Reference link
+
+``` 
+1. Find an example in the topic of the first three types of link. Then, copy and paste the code under the related heading. (You might have to adjust the indentation level of any bullets that you paste.)
+1. After the Reference link header, paste the following:<br />
+```
+Reference links are not rendered with the HTML.
+```
+1. On the **File** menu, click **Save**.
+
 ### Step 7: [Anchors](#step-7-anchors)
 
 ### Step 8: [Linting rules](#step-8-linting-rules)
