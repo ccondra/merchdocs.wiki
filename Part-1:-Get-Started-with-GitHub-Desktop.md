@@ -80,41 +80,32 @@ For now, we’ll focus on the Explorer and Editor panes. To learn more about Vis
 The `src` folder contains documentation source files written in the [Markdown](https://kramdown.gettalong.org/syntax.html) (.md) language, and data files (.yml) that control the navigation.
 
 1. In the Explorer pane, scroll up to the top of the `MERCHDOCS` directory and find the `src` folder.
-1. In the `src` folder, scroll down and open the `marketing/dotdigital` folder.<br />The `dotdigital folder contains the markdown (.md) and image (.png) files for the _dotdigital Engagement Cloud_ section of the user guide.
+1. In the `src` folder, scroll down and open the `marketing/dotdigital` folder.<br />The `dotdigital` folder contains the markdown (.md) and image (.png) files for the _dotdigital Engagement Cloud_ section of the user guide.
 1. In the Explorer pane, click `engagement-cloud.md` to open the file in the editor. Then, find the following elements:
 
-Title
-Opening paragraph
-Bulleted list
-Heading
-Links
+   * Title
+   * Opening paragraph
+   * Bulleted list
+   * Heading
+   * Links
  
-1. Open the published version of the dotdigital Engagement Cloud topic in a browser, and find the same elements on the web page:
-Notice the differences and similarities between the path to the Markdown file in the repository and the published web page:
-
-Path in Markdown file:
-`merchdocs/src/marketing/dotdigital/engagement-cloud.md`
+1. Open the published version of the [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html) topic in a browser, and find the same elements on the web page.<br />Notice the differences and similarities between the path to the Markdown file in the repository and the published web page:<br /><br />Path in Markdown file:<br />`merchdocs/src/marketing/dotdigital/engagement-cloud.md`<br /><br />Path to published web page:<br />`https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html`<br />
  
-Path to published web page:
-`https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html`
- 
-Return to Visual Studio Code and find the following lines in the Markdown file: 
+1. Return to Visual Studio Code and find the following lines in the Markdown file: 
 
-* Lines 1 – 5 	Metadata
-* Line 7 	Opening paragraph
-* Lines 9 - 15	Standard bulleted list with links
-* Line 17	Level 2 heading
-* Lines 19 - 41	Styled bulleted list
-* Lines 43 - 48	Invisible reference links
+   * Lines 1 – 5 	Metadata
+   * Line 7 	Opening paragraph
+   * Lines 9 - 15	Standard bulleted list with links
+   * Line 17	Level 2 heading
+   * Lines 19 - 41	Styled bulleted list
+   * Lines 43 - 48	Invisible reference links<br /><br />You will learn more about these in Part 2 of this tutorial.
 
-You will learn more about these in Part 2 of this tutorial.
  
 **Using the Preview Pane**
 
-Find the thumbnail in the upper-right corner that shows the current view of the file.
-In the header, click the Preview icon to split the editor into two different views.
-The Preview pane gives you a general idea how the page looks but supports only basic Markdown syntax.  The preview is read only, so the text in that pane cannot be edited.  You will learn how to generate a full preview in Part 2 of this tutorial.
-To close the preview pane, click once in the pane, and then click the X in the tab.
+1. Find the thumbnail in the upper-right corner that shows the current view of the file.
+1. In the header, click the **Preview** icon to split the editor into two different views.<br />The Preview pane gives you a general idea how the page looks but supports only basic Markdown syntax.  The preview is read only, so the text in that pane cannot be edited.  You will learn how to generate a full preview in Part 2 of this tutorial.
+1. To close the preview pane, click once in the pane, and then click the **X** in the tab.
 
 ### Step 6: Find some text
 
