@@ -40,7 +40,6 @@ In the `merchdocs` implementation of Markdown, a hyphen followed by one space re
 - [Automate campaigns][5]
 - [Schedule campaigns][6]
 - [Generate reports]({% link reports/customer-engagement.md %})
-
 ```
 
 Another rule about bulleted (unordered) lists is that there must be a blank line before and after the list.  Each bullet at the root level starts at the beginning of the line. Thereafter, bulleted lists can be nested in any type of list. In the published topic, the bullet style changes from solid to open circle, and then to a square, depending on the indentation level. 
@@ -112,7 +111,7 @@ The best way to show the value of reference links is to use them in a paragraph.
 [automate]: https://support.dotdigital.com/hc/en-gb/articles/212213998-Automated-and-triggered-campaigns-an-overview
 [schedule]: https://support.dotdigital.com/hc/en-gb/articles/212213998-Automated-and-triggered-campaigns-an-overview
 ```
-1. To create easy inline links, simply type the label (enclosed in square brackets) into the text. These will become inline hyperlinks when the page is rendered.
+3. To create easy inline links, simply type the label (enclosed in square brackets) into the text. These will become inline hyperlinks when the page is rendered.
 
 ```
 Engagement Cloud gives you the ability to add [logic], [automate], and [schedule] campaigns to produce professional, personalized communications. 
@@ -132,14 +131,13 @@ We use _sentence case_ for all heading text, which means that only the first wor
 ## Relative link
 ## Absolute link
 ## Reference link
-
 ``` 
-1. Find an example in the topic of the first three types of link. Then, copy and paste the code under the related heading. (You might have to adjust the indentation level of any bullets that you paste.)
-1. After the Reference link header, paste the following:<br />
+2. Find an example in the topic of the first three types of link. Then, copy and paste the code under the related heading. (You might have to adjust the indentation level of any bullets that you paste.)
+3. After the Reference link header, paste the following:<br />
 ```
 Reference links are not rendered with the HTML.
 ```
-1. On the **File** menu, click **Save**.
+4. On the **File** menu, click **Save**.
 
 ### Step 7: [Anchors](#step-7-anchors)
 
