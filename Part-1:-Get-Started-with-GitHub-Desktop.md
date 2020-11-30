@@ -94,7 +94,7 @@ The `src` folder contains documentation source files written in the [Markdown](h
  
 1. Return to Visual Studio Code and find the following elements in the Markdown file:
 
-   * Lines 1-5 - Metadata
+   * Lines 1-5 - [Metadata](https://devdocs.magento.com/contributor-guide/templates/basic_template.html#metadata-parameters)
    * Line 7 - Opening paragraph
    * Lines 9-15 - Bulleted list with links
    * Line 17 - Level 2 heading
