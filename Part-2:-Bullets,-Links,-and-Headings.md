@@ -1,11 +1,11 @@
 The `merchdocs` and `devdocs` repositories evolved separately and have different levels of complexity. Although they are similar, sometimes there's a slight difference in syntax and rules.  We make note whenever the requirements differ between the two. 
 
 ## Contents
-Step 1: Redirects
-Step 2: Bulleted lists
-Step 3: Relative links
-Step 4: Absolute links
-Step 5: Reference links
+Step 1: Bulleted lists
+Step 2: Relative links
+Step 3: Absolute links
+Step 4: Reference links
+Step 5: Redirects
 Step 6: Heading levels
 Step 7: Anchors
 Step 8: Linting rules
@@ -13,24 +13,9 @@ Step 9: Commit your changes
 
 ## Tutorial
 
-### Step 1: [Redirects](#step-1-redirects)
+### Step 1: [Bulleted lists](#step-1-bulleted-lists)
 
-1. In the Explorer pane on the left, find the marketing/dotdigital folder and open the engagement-cloud.md file.
-1. Find the redirect in the metadata section at the top of the page.<br />This client-side redirect was added because the file was moved to a different folder.
-
-```
----
-title: dotdigital Engagement Cloud
-redirect_from:
- /marketing/engagement-cloud.html
----
-```
-
-If you ever need help with redirects, don't hesitate to reach out to someone on our Documentation team for help.
-
-### Step 2: [Bulleted lists](#step-2-bulleted-lists)
-
-In the `merchdocs` implementation of Markdown, a hyphen followed by one space represents a bullet. However, when working in the `devdocs` repository, a bullet must be followed by two spaces. In fact, `merchdocs` also accepts a double space after a bullet, as long as the same spacing is used for all bullets in the topic. 
+The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html) topic has two different types of bulleted lists. The first is a standard bulleted list with links, and the second is styled with an image and two levels of indentation.
 
 ```
 - [Chat with customers]({% link marketing/dotdigital/chat.md %})
@@ -42,11 +27,9 @@ In the `merchdocs` implementation of Markdown, a hyphen followed by one space re
 - [Generate reports]({% link reports/customer-engagement.md %})
 ```
 
-Another rule about bulleted (unordered) lists is that there must be a blank line before and after the list.  Each bullet at the root level starts at the beginning of the line. Thereafter, bulleted lists can be nested in any type of list. In the published topic, the bullet style changes from solid to open circle, and then to a square, depending on the indentation level. 
-
-The “Changes in the latest release” section is included for every bundled extension and should be updated as needed for each release. This bulleted list has a special style that replaces the standard bullet with an inline image of a checkmark for "Features" and "Enhancements". You can keep the content "as is" if there’s nothing new to add for the upcoming release.
-
-The `{:.fix}` directive references a CSS style in the user guide theme. The “Changes in the latest release” section is the only place where you will use this special format.
+1. From GitHub Desktop, open your branch in the editor.
+1. In the Explorer pane on the left, find the `marketing/dotdigital1 folder and open the `engagement-cloud.md` file.
+1. Find the following code for the standard bulleted list.
 
 ```
 - {:.fix}Features
@@ -58,9 +41,17 @@ The `{:.fix}` directive references a CSS style in the user guide theme. The “C
   - Content security policy allowlist includes specific dotdigital domains.
 ```
 
-### Step 3: [Relative links](#step-3-relative-links)
+In the `merchdocs` implementation of Markdown, a hyphen followed by one space represents a bullet. However, when working in the `devdocs` repository, a bullet must be followed by two spaces. In fact, `merchdocs` also accepts a double space after a bullet, as long as the same spacing is used for all bullets in the topic.
 
-In this example, the first bulleted list on the page has a link for each item. The first and last bullets are relative links to topics in the `merchdocs` repository. The link text is enclosed in square brackets, and the URL is enclosed in parentheses.  For a relative link, the URL and path is enclosed with matching curly braces and percent signs. The word `link` is placeholder for the base URL, followed by a blank space and relative path to the file.  The path for all relative links is described in relation to its position from the top of the `src` folder.
+Another rule about bulleted (unordered) lists is that there must be a blank line before and after the list.  Each bullet at the root level starts at the beginning of the line. Thereafter, bulleted lists can be nested in any type of list. In the published topic, the bullet style changes from solid to open circle, and then to a square, depending on the indentation level. 
+
+The “Changes in the latest release” section is an example of a styled bulleted list and is included for every bundled extension. This section should be updated as needed for each release. You can keep the content in this section “as is” if there’s nothing new to add for the upcoming release.
+
+3. Find the following code for the styled bulleted list.<br />The `{:.fix}` directive references a CSS style that replaces the default bullet with an inline image.
+
+### Step 2: [Relative links](#step-2-relative-links)
+
+Take a closer look at the links in the standard bulleted list. The first and last bullets are relative links to topics in the `merchdocs` repository. The link text is enclosed in square brackets, and the URL is enclosed in parentheses. For a relative link, the URL and path is enclosed with matching curly braces and percent signs. The word `link` is placeholder for the base URL, followed by a blank space and relative path to the file. The path for all relative links is described in relation to its position from the top of the `src` folder.
 
 The following code creates a relative link to another file in the `merchdocs` repository.
 
@@ -73,7 +64,7 @@ In the `devdocs` repository, the following format is required to create a relati
 [link text ]({{ site.baseurl }}/path/filename.md)
 ```
 
-### Step 4: [Absolute links](#step-4-absolute-links)
+### Step 3: [Absolute links](#step-3-absolute-links)
 
 Absolute links are typically used for links with addresses outside the repository. The linked text is enclosed in square brackets, and the full URL is enclosed in parentheses. By default, absolute links open in a new browser window or tab and have a small arrow icon after the link.
 
@@ -89,7 +80,7 @@ Here’s how an absolute link looks in Markdown:
 [Adobe](https://www.adobe.com/)
 ```
 
-### Step 5: [Reference links](#step-5-reference-links)
+### Step 4: [Reference links](#step-4-reference-links)
 
 A reference link uses a placeholder for the URL, and then refers to the full URL that is listed at the bottom of the section or topic. The list of reference URLs appears in the Markdown, but is not included when the page is rendered as HTML. Reference links are the preferred link format because they are easy to read and can be used multiple times in a topic.
 
@@ -118,6 +109,22 @@ Engagement Cloud gives you the ability to add [logic], [automate], and [schedule
 ```
  
 You can see how easy these links are to read.
+
+### Step 5: [Redirects](#step-5-redirects)
+
+Redirects are necessary whenever a topic is removed, moved, or renamed. A client-side redirect prevents users from getting a “404” (file doesn't exist) message if the link is no longer valid. Although client-side redirects can be managed individually in the metadata, server-side redirects are usually a better solution when multiple files are involved. 
+
+1. Find the redirect in the metadata section at the top of the page.<br />This client-side redirect was added because the file was moved to a different folder.
+
+```
+---
+title: dotdigital Engagement Cloud
+redirect_from:
+ /marketing/engagement-cloud.html
+---
+```
+
+2. If need help with redirects, don't hesitate to reach out to one of our team members for help.
 
 ### Step 6: [Heading levels](#step-6-heading-levels)
 
