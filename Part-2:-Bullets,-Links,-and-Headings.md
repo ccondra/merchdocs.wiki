@@ -234,3 +234,6 @@ As a best practice, you should commit your work to your local branch at the end 
 4. In the **Description** text box, briefly explain the changes. For example, “Added examples of bullets, links, and headers.”<br >If this was an actual project, you might have updated several files. 
 5. If needed, repeat this process to describe the changes to each file.
 6. When you are ready, click Commit to **my-branch**.
+
+Congratulations!
+You have completed Part 2!
