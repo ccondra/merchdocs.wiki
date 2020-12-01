@@ -146,6 +146,52 @@ Reference links are not rendered with the HTML.
 
 ### Step 7: [Anchors](#step-7-anchors)
 
+Anchors are automatically generated from header text and converted to anchor IDs in lowercase characters and with hyphens for spaces. For example, a level 2 header ## Hello World` is automatically assigned the anchor `#hello-world`.
+
+Anchors can also be explicitly declared and placed at specific places on the page as link destinations. The anchor ID can be placed on a blank line anywhere in the topic.  To explicitly declare an anchor-ID, type an open curly brace, followed by a colon, blank space, hash sign (#), `anchor-id`, and closing curly brace.
+
+```
+{: #my-anchor}
+```
+ 
+A link to the anchor can be placed inline with other text, or on a separate line. The linked text is enclosed in square brackets, followed by an open parenthesis, hash sign (#) and` anchor-id, followed by a closed parenthesis.
+
+```
+[linked text](#my-anchor)
+````
+  
+1. At the bottom of the page just before the list of reference links, add the following:
+
+```
+This is my anchor destination.
+{: #my-anchor}
+```
+ 
+Make sure to leave a blank line before and after the anchor declaration. (The blank lines are required for the previous bulleted list and the reference links that follow.)
+
+1. On line 6, press the Return key to create a blank line. 
+
+1. Create a bulleted list of anchor links for each level 2 heading that you defined. For each item, use the anchor that was automatically generated from the heading.
+
+1. Add a fifth item that links to the anchor-id that you declared.
+
+```
+- [Bulleted list](#bulleted-list)
+- [Relative link](#relative-link)
+- [Absolute link](#absolute-link)
+- [Reference link](#reference-link)
+- [Anchor](#my-anchor)
+```
+ 
+1. Review your work and check for the following:
+
+- A blank line before and after each heading
+- A blank line before and after each bulleted list
+- A hash (#) sign at the beginning of each anchor-id
+- Trailing spaces (especially check end of lines and beginning of blank lines)
+
+1. Save the file.
+
 ### Step 8: [Linting rules](#step-8-linting-rules)
 
 ### Step 9: [Commit your changes](#step-9-commit-your-changes)
