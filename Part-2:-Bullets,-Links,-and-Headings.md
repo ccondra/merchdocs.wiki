@@ -197,35 +197,27 @@ Make sure to leave a blank line before the previous bulleted list and one before
 It's time to get out your feather duster! Our implementation of Markdown is governed by a set of rules that checks the format of the file against our list of requirements. These housekeeping rules – or linting rules as they are called – evolve over time. Occasionally a new rule is added, or an existing rule changed. They are backwardly compatible for the most part. After learning the basics, they’ll become second nature.
 
 1. In the main menu under _Terminal_, click **New Terminal**.
-1. To check for formatting errors, enter the following command in the terminal pane:
-
+1. To check for formatting errors, enter the following command in the terminal pane:<br />```
+rake check
 ```
-rack check
-```
-The format of your file is checked against each _linting rule_ and listed in the terminal. If your file passes all tests, the message “no issues found” appears in green. If any issues are found, the line number and corresponding linting rule number are shown for each as follows:
-
-```
+The format of your file is checked against each _linting rule_ and listed in the terminal. If your file passes all tests, the message “no issues found” appears in green. If any issues are found, the line number and corresponding linting rule number are shown for each as follows:<br />```
 src/tutorial.md:43: MD009 Trailing spaces
 src/tutorial.md:55: MD012 Multiple consecutive blank lines
 ```
  
 1. If issues are found, see if you can fix them and try again.
 
-1. When your Markdown code passes the check, enter the following command in the terminal pane to generate a preview.
-
-```
+1. When your Markdown code passes the check, enter the following command in the terminal pane to generate a preview.<br />```
 rake
 ```
  
 1. If you get an error, scroll up in the terminal window and look for a red error message that indicates where the error occurred. Then, try to fix the error and try again.
 
-To display more detailed information, add a trace to the command, as follows:
-
-```
+To display more detailed information, add a trace to the command, as follows:<br />```
 rake --trace
 ```
  
-1. When the preview of the Magento User Guide appears, go to Marketing > Communications.
+1. When the preview of the Magento User Guide appears, go to ***Marketing*** > ***Communications***.
 
 This output was generated from your local repository.  Notice that the URL in the address bar includes the IP address of your local computer, rather than the user guide at `docs.magento.com`.
 
