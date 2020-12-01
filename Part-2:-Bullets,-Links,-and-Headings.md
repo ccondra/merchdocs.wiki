@@ -235,5 +235,5 @@ As a best practice, you should commit your work to your local branch at the end 
 5. If needed, repeat this process to describe the changes to each file.
 6. When you are ready, click Commit to **my-branch**.
 
-**Congratulations!**
+**Congratulations!**<br />
 **You have completed Part 2!**
