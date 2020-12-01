@@ -146,7 +146,7 @@ Reference links are not rendered with the HTML.
 
 ### Step 7: [Anchors](#step-7-anchors)
 
-Anchors are automatically generated from header text and converted to anchor IDs in lowercase characters and with hyphens for spaces. For example, a level 2 header ## Hello World` is automatically assigned the anchor `#hello-world`.
+Anchors are automatically generated from header text and converted to anchor IDs in lowercase characters and with hyphens for spaces. For example, a level 2 header `## Hello World` is automatically assigned the anchor `#hello-world`.
 
 Anchors can also be explicitly declared and placed at specific places on the page as link destinations. The anchor ID can be placed on a blank line anywhere in the topic.  To explicitly declare an anchor-ID, type an open curly brace, followed by a colon, blank space, hash sign (#), `anchor-id`, and closing curly brace.
 
@@ -221,18 +221,16 @@ rake
 rake --trace
 ```
 
-7. When the preview of the Magento User Guide appears, go to ***Marketing*** > ***Communications***.<br />This output was generated from your local repository.  Notice that the URL in the address bar includes the IP address of your local computer, rather than the user guide at `docs.magento.com`.
+7. When the preview of the Magento User Guide appears, go to **Marketing** > **Communications**.<br />This output was generated from your local repository.  Notice that the URL in the address bar includes the IP address of your local computer, rather than the user guide at `docs.magento.com`.
 
 8. After you have examined your work, return to the editor and close the Markdown file.
 
 ### Step 9: [Commit your changes](#step-9-commit-your-changes)
 
 As a best practice, you should commit your work to your local branch at the end of each day.
-1. Return to GitHub Desktop.
-The pane on the left lists each file that has been changed. The pane on the right highlights the lines with new content in green.  The old version of any content that has been edited or deleted is shaded pink.
-
-2. On the Changes tab, the checkbox of each changed file is selected by default. If multiple files have changes, you can select one file at a time and enter a different description for each.
+1. Return to **GitHub Desktop**.<br />The pane on the left lists each file that has been changed. The pane on the right highlights the lines with new content in green.  The old version of any content that has been edited or deleted is shaded pink.
+2. On the _Changes_ tab, the checkbox of each changed file is selected by default. If multiple files have changes, you can select one file at a time and enter a different description for each.
 3. At the bottom of the pane in the text box above the description, enter a heading for the type of changes that you made. For example, “Tutorial examples”.
-4. In the Description text box, briefly explain the changes. For example, “Added examples of bullets, links, and headers.”<br >If this was an actual project, you might have updated several files. 
+4. In the **Description** text box, briefly explain the changes. For example, “Added examples of bullets, links, and headers.”<br >If this was an actual project, you might have updated several files. 
 5. If needed, repeat this process to describe the changes to each file.
-6. When you are ready, click Commit to my-branch.
+6. When you are ready, click Commit to **my-branch**.
