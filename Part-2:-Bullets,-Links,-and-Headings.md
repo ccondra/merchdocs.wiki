@@ -94,7 +94,7 @@ The best way to show the value of reference links is to use them in a paragraph.
 
 1. Copy and paste the following sentence to your Markdown file.<br />
 ```Engagement Cloud gives you the ability to produce professional, personalized communications.```
-1. Enter the following list of reference URLs below the sentence. This example uses descriptive text as labels rather than numbers. Make sure to leave a blank line before and after the list.<br />
+2. Enter the following list of reference URLs below the sentence. This example uses descriptive text as labels rather than numbers. Make sure to leave a blank line before and after the list.<br />
 ```
 [logic]: https://support.dotdigital.com/hc/en-gb/articles/
 [automate]: https://support.dotdigital.com/hc/en-gb/articles/212213998-Automated-and-triggered-campaigns-an-overview
@@ -169,11 +169,11 @@ This is my anchor destination.
  
 Make sure to leave a blank line before the previous bulleted list and one before the reference links that follow.)
 
-1. On line 6, press the Return key to create a blank line. 
+2. On line 6, press the Return key to create a blank line. 
 
-1. Create a bulleted list of anchor links for each level 2 heading that you defined. For each item, use the anchor that was automatically generated from the heading.
+3. Create a bulleted list of anchor links for each level 2 heading that you defined. For each item, use the anchor that was automatically generated from the heading.
 
-1. Add a fifth item for Anchor, that links to the anchor-id that you declared.
+4. Add a fifth item for Anchor, that links to the anchor-id that you declared.
 
 ```
 - [Bulleted list](#bulleted-list)
@@ -183,14 +183,14 @@ Make sure to leave a blank line before the previous bulleted list and one before
 - [Anchor](#my-anchor)
 ```
  
-1. Review your work and check for the following:
+5. Review your work and check for the following:
 
 - A blank line before and after each heading
 - A blank line before and after each bulleted list
 - A hash (#) sign at the beginning of each anchor-id
 - Trailing spaces (especially check end of lines and beginning of blank lines)
 
-1. Save the file.
+6. Save the file.
 
 ### Step 8: [Linting rules](#step-8-linting-rules)
 
@@ -216,16 +216,14 @@ rake
  
 5. If you get an error, scroll up in the terminal window and look for a red error message that indicates where the error occurred. Then, try to fix the error and try again.
 
-To display more detailed information, add a trace to the command, as follows:
+6. To display more detailed information, add a trace to the command, as follows:
 ```
 rake --trace
 ```
  
-6. When the preview of the Magento User Guide appears, go to ***Marketing*** > ***Communications***.
+7. When the preview of the Magento User Guide appears, go to ***Marketing*** > ***Communications***.<br />This output was generated from your local repository.  Notice that the URL in the address bar includes the IP address of your local computer, rather than the user guide at `docs.magento.com`.
 
-This output was generated from your local repository.  Notice that the URL in the address bar includes the IP address of your local computer, rather than the user guide at `docs.magento.com`.
-
-7. After you have examined your work, return to the editor and close the Markdown file.
+8. After you have examined your work, return to the editor and close the Markdown file.
 
 
 ### Step 9: [Commit your changes](#step-9-commit-your-changes)
