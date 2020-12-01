@@ -197,9 +197,7 @@ Make sure to leave a blank line before the previous bulleted list and one before
 It's time to get out your feather duster! Our implementation of Markdown is governed by a set of rules that checks the format of the file against our list of requirements. These housekeeping rules – or linting rules as they are called – evolve over time. Occasionally a new rule is added, or an existing rule changed. They are backwardly compatible for the most part. After learning the basics, they’ll become second nature.
 
 1. In the main menu under _Terminal_, click **New Terminal**.
-1. To check for formatting errors, enter the following command in the terminal pane:<br />```
-rake check
-```
+1. To check for formatting errors, enter the following command in the terminal pane:<br /><br />```rake check```<br />
 The format of your file is checked against each _linting rule_ and listed in the terminal. If your file passes all tests, the message “no issues found” appears in green. If any issues are found, the line number and corresponding linting rule number are shown for each as follows:<br />```
 src/tutorial.md:43: MD009 Trailing spaces
 src/tutorial.md:55: MD012 Multiple consecutive blank lines
