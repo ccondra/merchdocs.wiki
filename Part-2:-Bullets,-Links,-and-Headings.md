@@ -29,7 +29,7 @@ The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/
 
 1. From GitHub Desktop, open your branch in the editor.
 1. In the Explorer pane on the left, find the `marketing/dotdigital1 folder and open the `engagement-cloud.md` file.
-1. Find the following code for the standard bulleted list.
+1. Find the following code for the standard bulleted list.<br />The `{:.fix}` directive references a CSS style that replaces the default bullet with an inline image.
 
 ```
 - {:.fix}Features
@@ -46,8 +46,6 @@ In the `merchdocs` implementation of Markdown, a hyphen followed by one space re
 Another rule about bulleted (unordered) lists is that there must be a blank line before and after the list.  Each bullet at the root level starts at the beginning of the line. Thereafter, bulleted lists can be nested in any type of list. In the published topic, the bullet style changes from solid to open circle, and then to a square, depending on the indentation level. 
 
 The “Changes in the latest release” section is an example of a styled bulleted list and is included for every bundled extension. This section should be updated as needed for each release. You can keep the content in this section “as is” if there’s nothing new to add for the upcoming release.
-
-3. Find the following code for the styled bulleted list.<br />The `{:.fix}` directive references a CSS style that replaces the default bullet with an inline image.
 
 ### Step 2: [Relative links](#step-2-relative-links)
 
