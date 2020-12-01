@@ -62,53 +62,61 @@ Most, if not all, of the screenshots in your instructions will be captured from 
 1. Return to the editor and find the code for this image.
 1. Identify the following components in the code. 
  
-As it turns out, the UI has changed and this screenshot needs to be updated. 
+Looks like the UI has changed, and this screenshot needs to be updated. 
  
 **Capturing Screenshots**
 
 Screenshots should be captured at a consistent width, without scrollbars, and saved as PNG files.  A width of 1440 pixels is wide enough to accommodate most Admin screenshots. Plugins such as Viewport Dimensions for Chrome make it easy to see the size of the current window. On a MacBook, you can capture a screenshot with the following keystrokes:
 
-Shift + Command + 4	Saves image to your desktop
-Shift + Ctrl + Command + 4    	Saves image to the clipboard
-Some screenshots need to be staged and edited before they are ready to publish.  As a best practice, remove any personal information that was captured with the image. To edit an image in Photoshop, use the Type tool to replace your personal information with sample data, or use the Blur tool to smudge the text. 
+| Mac Keystroke | Description |
+| --- | --- |
+| Shift + Command + 4<br />Shift + Ctrl + Command + 4| Saves image to your desktop<br />Saves image to the clipboard |
+
+Some screenshots need to be staged and edited before they are ready to publish. As a best practice, remove any personal information that was captured with the image. To edit an image in Photoshop, use the Type tool to replace your personal information with sample data, or use the Blur tool to smudge the text. 
 
 **Saving images**
 
-In the repository, screenshots are saved under the src/images/ folder in one of the following subdirectories: 
-images/	Images that apply to Magento Open Source, as well as any image that is the same for all editions.
-images-ee/    	Images captured from Magento Commerce. 
-images-b2b/    	Images that are specific to Magento Commerce for B2B.
-To group all configuration screenshots together, each filename begins with config-, followed by the path to the image in the configuration. For example: 
-config-sales-payment-methods-braintree.png
-config-sales-payment-methods-braintree-basic-settings.png
+In the repository, screenshots are saved under the `src/images/` folder in one of the following subdirectories: 
+
+| Folder | Description |
+| --- | --- |
+| images/ | Images that apply to Magento Open Source, as well as any image that is the same for all editions. |
+| images-ee/ | Images captured from Magento Commerce.  |
+| images-b2b/ | Images that are specific to Magento Commerce for B2B. |
+
+To group all configuration screenshots together, each image filename begins with config-, followed by the path to the image in the configuration. For example: 
+
+* `config-sales-payment-methods-braintree.png`
+* `config-sales-payment-methods-braintree-basic-settings.png`
 
 **Renaming Images**
 
-When you update an existing image, you can simply write over the original file.  However, if the interface has changed significantly, the original file name might no longer apply. In such a case, you can save the image by a new file name and delete the old image file from your local directory. Before deleting the file, always search to see if it is used anywhere else in the documentation so you can update all image links with the new file name. 
+When you update an existing image, you can simply write over the original file.  However, if the interface has changed significantly, the original file name might no longer apply. In such a case, you can save the image by a new file name and delete the old image file from your local directory. Before deleting the file, always search to see if it is used anywhere else in the documentation so you can update all image links with the new file name.
+ 
 To search for all files that use a specific image, do the following:
-1.	In the left sidebar, click the Search icon.
-2.	In the Search box at the top of the pane, enter the file name that you want to find.
-3.	In the search results list, click each file to open it in the editor.<br />Each occurrence of the file name is highlighted in the code.
+1. In the left sidebar, click the Search icon.
+2. In the Search box at the top of the pane, enter the file name that you want to find.
+3. In the search results list, click each file to open it in the editor.<br />Each occurrence of the file name is highlighted in the code.
  
 **Search for images**
 
-4.	Update all references to the file as needed.
-5.	Save each edited Markdown file.
-6.	It is now safe to delete the original file. In your file system, navigate to the src/images folder in your cloned repository and delete the file.
-•	On a Mac, use Finder.
-•	On a PC, use Explorer.
+1. Update all references to the file as needed.
+2. Save each edited Markdown file.
+3. It is now safe to delete the original file. In your file system, navigate to the src/images folder in your cloned repository and delete the file.
+* On a Mac, use Finder.
+* On a PC, use Explorer.
 
 **Optimize all images**
 
-To save space on the server, all images should be optimized before they are committed to the repository. In addition to validating the Markdown format, the rake check command optimizes images.
+To save space on the server, all images should be optimized before they are committed to the repository. In addition to validating the Markdown format, the `rake check` command optimizes images.
 
 1. Return to the editor. 
-1. If necessary, go to Terminal > New Terminal to open the Terminal pane.
-1. In the Terminal pane, enter the following:
+1. If necessary, go to **Terminal** > **New Terminal** to open the terminal pane.
+1. In the terminal pane, enter the following:
  
 The Terminal pane output lists each image file optimized, and the percentage of file size reduced.  The image file in this example was optimized by 28.82 %.
  
-1. In the Terminal pane, enter the rake command to generate a preview of your branch.
+1. In the Terminal pane, enter the `rake` command to generate a preview of your branch.
  
 **Check in your work**
 
