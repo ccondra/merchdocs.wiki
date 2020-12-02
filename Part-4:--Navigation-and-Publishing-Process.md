@@ -134,15 +134,50 @@ The pull request is the beginning of your conversation with your review team and
    * If your local branch is in sync with its base branch, a message in green text indicates that the branch can be merged.
 
    _Verify base branch_
-2.	The branch name appears as the default title of the pull request. You can update the title to be more descriptive, if needed.
-3.	Under the first heading, complete the following description to briefly explain the purpose of the pull request.
+
+2. The branch name appears as the default title of the pull request. You can update the title to be more descriptive, if needed.
+
+3. Under the first heading, complete the following description to briefly explain the purpose of the pull request.
+   ```
+   This pull request (PR) ...
+   ```
  
-4.	Under Magento release version, put an x to specify the correct version number.
-5.	Under Product editions, select the specific product edition where your changes apply. If your updates apply to all editions, you can skip this step.
-6.	Under Affected documentation pages, list each page that is affected by the pull request.  Enter the title of each page with a link that goes to the currently published (HTML) topic.
-•	If it’s a new topic that's not yet available in production, enter the future link to the page.
-•	List any navigation (YML) files that were updated, although they can't be linked.
-5.	Delete any unused headings and comments from the template.
+4. Under _Magento release version_, mark the correct version with an **x**.
+
+5. Under _Product editions_, select the specific product edition where your changes apply. If your updates apply to all editions, you can skip this step.
+
+6. Under _Affected documentation_ pages, list each page that is affected by the pull request.  Enter the title of each page with a link that goes to the currently published (HTML) topic.
+
+   * If it’s a new topic that's not yet available in production, enter the future link to the page.
+   * List any navigation (YML) files that were updated, although they can't be linked.
+
+5. Delete any unused headings and comments from the template.
+
+**Add labels**
+
+It's important to apply correct labels to your pull request because they are used to automate many of our processes.
+
+1. In the right sidebar under Labels, click the Settings icon.
+ 
+2. Choose the **Community** label to identify yourself as a member of the Magento community.
+
+   The bot will identify you as a member of `vendor.org` and will add the correct `Technology Partner:` label to your PR.
+
+3. Choose the label for the version of Magento where the pull request applies. For example; 2.4.x
+
+   If your updates are for a future release in development, choose the label that applies to the specific release.
+
+4. Identify your update as one of the following:
+
+   * Editorial
+   * Major Update
+   * Maintenance
+   * New Topic
+   * Small Changes
+
+5. Under _Additional information_, enter anything else that you want to share with reviewers.
+
+**Reviewers and Labels**
 
 ### Step 5: Complete review
 
