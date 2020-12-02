@@ -2,11 +2,11 @@ Intro here...
 
 ## Contents
 
-Step 1: [Naming conventions](step-1-naming-conventions)
-Step 2: [Numbered lists](step-2-numbered-lists)
-Step 3: [Images](step-3-images)
-Step 4: [Tables](step-4-tables)
-Step 5: [Commit your updates](step-5-commit-your-updates)
+Step 1: [Naming conventions](step-1-naming-conventions)<br />
+Step 2: [Numbered lists](step-2-numbered-lists)<br />
+Step 3: [Images](step-3-images)<br />
+Step 4: [Tables](step-4-tables)<br />
+Step 5: [Commit your updates](step-5-commit-your-updates)<br />
 
 ## Tutorial
 
@@ -84,7 +84,7 @@ In the repository, screenshots are saved under the `src/images/` folder in one o
 | images-ee/ | Images captured from Magento Commerce.  |
 | images-b2b/ | Images that are specific to Magento Commerce for B2B. |
 
-To group all configuration screenshots together, each image filename begins with config-, followed by the path to the image in the configuration. For example: 
+To group all configuration screenshots together, each image filename begins with config-, followed by the path to the image in the configuration. For example:
 
 * `config-sales-payment-methods-braintree.png`
 * `config-sales-payment-methods-braintree-basic-settings.png`
@@ -103,8 +103,8 @@ To search for all files that use a specific image, do the following:
 1. Update all references to the file as needed.
 2. Save each edited Markdown file.
 3. It is now safe to delete the original file. In your file system, navigate to the src/images folder in your cloned repository and delete the file.
-* On a Mac, use Finder.
-* On a PC, use Explorer.
+   * On a Mac, use Finder.
+   * On a PC, use Explorer.
 
 **Optimize all images**
 
@@ -114,34 +114,78 @@ To save space on the server, all images should be optimized before they are comm
 1. If necessary, go to **Terminal** > **New Terminal** to open the terminal pane.
 1. In the terminal pane, enter the following:
  
-The Terminal pane output lists each image file optimized, and the percentage of file size reduced.  The image file in this example was optimized by 28.82 %.
+   The Terminal pane output lists each image file optimized, and the percentage of file size reduced.  The image file in this example was optimized by 28.82 %.
  
-1. In the Terminal pane, enter the `rake` command to generate a preview of your branch.
- 
+4. In the terminal pane, enter the `rake` command to generate a preview of your branch.<br />
+```
+rake
+```
+ 
 **Check in your work**
 
-1. Return to GitHub Desktop.<br />The left column lists the files that have changed in your local branch. The list will vary, depending on the changes you made, but might include the following:
+Do the following to commit your updates to your local repository.
 
-- New and/or edited images
-- New and/or edited Markdown files
+1. Return to **GitHub Desktop**.<br />The left column lists the files that have changed in your local branch. The list will vary, depending on the changes you made, but might include the following:
 
-If you renamed a file, the list also includes:
+   * New and/or edited images
+   * New and/or edited Markdown files
 
-- Old file to be deleted
-- New file to be added
+   If you renamed a file, the list also includes:
 
-In this example, one image file was updated and overwritten. The pane on the left shows the original image (which was deleted) and the new image (which was added).
+   * Old file to be deleted
+   * New file to be added
 
-1. For each file, do the following:
+   In this example, one image file was updated and overwritten. The pane on the left shows the original image (which was deleted) and the new image (which was added).
 
-- Select the checkbox for the file.
-- In the description box, write a brief summary of the change.
-- Click Commit-to-tutorial.
+2. For each file, do the following:
 
-It’s not always necessary to add a comment for each individual file. For similar updates, you can select multiple files and add a comment that explains them all.
+   * Select the checkbox for the file.
+   * In the **Description** box, write a brief summary of the change.
+   * Click **Commit-to-tutorial**.
 
-Your changes are committed to your local repository.
+   It’s not always necessary to add a comment for each individual file. For similar updates, you can select multiple files and add a comment that explains them all.
 
 ### Step 4: Tables
+
+Tables are used primarily for field descriptions in the _Magento User Guide_ and _Configuration Reference_.
+
+1. In your browser, open the published version of the [Braintree](https://docs.magento.com/user-guide/configuration/sales/braintree.html) configuration.
+2. Scroll through the topic to become familiar with the layout.<br />Topics begin with a breadcrumb trail at the top of the page, followed by a screenshot and table of field descriptions for each section of the configuration.
+3. Return to the editor. Then in the Explorer pane, navigate to the `src/configuration` directory.<br />The file structure follows the basic organization of the Admin Configuration.
+4. Navigate to the **Sales** folder and open the `braintree.md` file. Then, identify the following elements:
+   * Title
+   * Breadcrumb trail
+   * Callout
+   * Level 2 heading
+   * Screenshot
+   * Table
+ 
+Markdown creates simple tables with the column headings and number of columns defined at the top of the table. Each row is entered as a single line, with the vertical bar (|) symbol marking the beginning and end of each column. A two- or three-column table renders well on most devices. Configuration field description tables have a three-column format.
+
+```
+|first column|second column|third column|
+```
+**Creating tables**
+
+Creating tables in Markdown can take some getting used to, because all information in a row is entered on a single line. If the description includes multiple paragraphs, you can use HTML line break `<br />` tags as needed to separate the text. However, the entire content of the row must be entered as a single string of text.
+
+1. An easy way to create a table is to copy the first two lines from an existing table to get the basic column setup. Or, you can enter the following to create a three-column table with headings for “Field”, “Scope”, and “Description”. 
+The table heading has a relative link to the Scope topic in the user guide.
+ 
+   The next line defines the column structure of the table. Each column is represented by a vertical bar followed by three hyphens and at the end, a closing vertical bar.
+ 
+2. To add rows to the table, you can copy the second line and use it as a template. Paste as many blank rows as needed into the table and replace the hyphens with content.
+
+**Fixing column width**
+
+When there are multiple tables on a page, the text in the first column might wrap differently in each and change the width of the first column. Here's how to fix this problem:
+
+1. Return to the editor and add the following style definition at the end of the Markdown file:
+2. Put the following declaration on a blank line just above each table:
+3. Save the file. 
+4. Generate a preview.
+5. When the generated preview appears, do the following:
+6. On the main menu, click Configuration Reference. Then in the left sidebar go to Sales > Payment Methods > Recommended Solutions > Braintree.
+7. Scroll through the topic to see the column width change in each table.
 
 ### Step 5: Commit your updates
