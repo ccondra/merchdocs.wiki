@@ -112,7 +112,10 @@ To save space on the server, all images should be optimized before they are comm
 
 1. Return to the editor. 
 1. If necessary, go to **Terminal** > **New Terminal** to open the terminal pane.
-1. In the terminal pane, enter the following:
+1. In the terminal pane, enter the following:<br />
+```
+rake check
+```
  
    The Terminal pane output lists each image file optimized, and the percentage of file size reduced.  The image file in this example was optimized by 28.82 %.
  
@@ -189,13 +192,13 @@ The table heading has a relative link to the Scope topic in the user guide.<br /
 When there are multiple tables on a page, the text in the first column might wrap differently in each and change the width of the first column. Here's how to fix this problem:
 
 1. Return to the editor and add the following style definition at the end of the Markdown file:<br />
-```
-<style>
-   .fields-table td:first-of-type {
-      width: 270px;
-      }
-</style>
-```
+   ```
+   <style>
+      .fields-table td:first-of-type {
+         width: 270px;
+         }
+   </style>
+   ```
 2. Put the following declaration on a blank line just above each table:<br />
 ```
 {: .fields-table }
