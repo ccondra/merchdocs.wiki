@@ -31,15 +31,15 @@ The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/
 1. In the Explorer pane on the left, find the `marketing/dotdigital1 folder and open the `engagement-cloud.md` file.
 1. Find the following code for the standard bulleted list.<br />The `{:.fix}` directive references a CSS style that replaces the default bullet with an inline image.
 
-```
-- {:.fix}Features
-  - PageBuilder support: Engagement Cloud pages and forms can be embedded in any storefront page.
-  - Diagnostic alerts: New diagnostic system alerts available through in-app system messages and email notifications.
-- {:.fix}Enhancements
-  - Newsletter subscription email captured server-side after submit to support PageBuilder forms integration.
-  - Abandoned cart program listing includes those with a status of ‘Draft’ or ‘Deactivated’
-  - Content security policy allowlist includes specific dotdigital domains.
-```
+   ```
+   - {:.fix}Features
+     - PageBuilder support: Engagement Cloud pages and forms can be embedded in any storefront page.
+     - Diagnostic alerts: New diagnostic system alerts available through in-app system messages and email notifications.
+   - {:.fix}Enhancements
+     - Newsletter subscription email captured server-side after submit to support PageBuilder forms integration.
+     - Abandoned cart program listing includes those with a status of ‘Draft’ or ‘Deactivated’
+     - Content security policy allowlist includes specific dotdigital domains.
+   ```
 
 In the `merchdocs` implementation of Markdown, a hyphen followed by one space represents a bullet. However, when working in the `devdocs` repository, a bullet must be followed by two spaces. In fact, `merchdocs` also accepts a double space after a bullet, as long as the same spacing is used for all bullets in the topic.
 
@@ -53,14 +53,14 @@ Take a closer look at the links in the standard bulleted list. The first and las
 
 The following code creates a relative link to another file in the `merchdocs` repository.
 
-```
-[link text ]({% link path/filename.md %})
-```
+   ```
+   [link text ]({% link path/filename.md %})
+   ```
 In the `devdocs` repository, the following format is required to create a relative link:
 
-```
-[link text ]({{ site.baseurl }}/path/filename.md)
-```
+   ```
+   [link text ]({{ site.baseurl }}/path/filename.md)
+   ```
 
 ### Step 3: [Absolute links](#step-3-absolute-links)
 
@@ -68,15 +68,15 @@ Absolute links are typically used for links with addresses outside the repositor
 
 The building blocks for an absolute link are simple:
 
-```
-[link text](url)
-```
+   ```
+   [link text](url)
+   ```
 
 Here’s how an absolute link looks in Markdown:
 
-```
-[Adobe](https://www.adobe.com/)
-```
+   ```
+   [Adobe](https://www.adobe.com/)
+   ```
 
 ### Step 4: [Reference links](#step-4-reference-links)
 
@@ -86,25 +86,30 @@ The bulleted list at the top of the page has six reference links that go to exte
 
 In the list of references at the bottom of the topic, each item begins with the label enclosed in square brackets, followed by a colon, blank space, and the full URL without parentheses. The label can be either a number or text, and the list of reference URLs can be placed at the end of a section or at the bottom of the topic.  Each entry in the list follows this format:
 
-```
-[label]: full_URL
-```
+   ```
+   [label]: full_URL
+   ```
 
 The best way to show the value of reference links is to use them in a paragraph.
 
-1. Copy and paste the following sentence to your Markdown file.<br />
-```Engagement Cloud gives you the ability to produce professional, personalized communications.```
-2. Enter the following list of reference URLs below the sentence. This example uses descriptive text as labels rather than numbers. Make sure to leave a blank line before and after the list.<br />
-```
-[logic]: https://support.dotdigital.com/hc/en-gb/articles/
-[automate]: https://support.dotdigital.com/hc/en-gb/articles/212213998-Automated-and-triggered-campaigns-an-overview
-[schedule]: https://support.dotdigital.com/hc/en-gb/articles/212213998-Automated-and-triggered-campaigns-an-overview
-```
+1. Copy and paste the following sentence to your Markdown file.
+
+   ```
+   Engagement Cloud gives you the ability to produce professional, personalized communications.
+   ```
+2. Enter the following list of reference URLs below the sentence. This example uses descriptive text as labels rather than numbers. Make sure to leave a blank line before and after the list.
+
+   ```
+   [logic]: https://support.dotdigital.com/hc/en-gb/articles/
+   [automate]: https://support.dotdigital.com/hc/en-gb/articles/212213998-Automated-and-triggered-campaigns-an-overview
+   [schedule]: https://support.dotdigital.com/hc/en-gb/articles/212213998-Automated-and-triggered-campaigns-an-overview
+   ```
 3. To create easy inline links, simply type the label (enclosed in square brackets) into the text. These will become inline hyperlinks when the page is rendered.
 
-```
-Engagement Cloud gives you the ability to add [logic], [automate], and [schedule] campaigns to produce professional, personalized communications. 
-```
+   ```
+   Engagement Cloud gives you the ability to add [logic], [automate], and [schedule] campaigns to produce professional, personalized 
+   communications. 
+   ```
  
 You can see how easy these links are to read.
 
@@ -114,13 +119,13 @@ Redirects are necessary whenever a topic is removed, moved, or renamed. A client
 
 1. Find the redirect in the metadata section at the top of the page.<br />This client-side redirect was added because the file was moved to a different folder.
 
-```
----
-title: dotdigital Engagement Cloud
-redirect_from:
- /marketing/engagement-cloud.html
----
-```
+   ```
+   ---
+   title: dotdigital Engagement Cloud
+   redirect_from:
+    /marketing/engagement-cloud.html
+   ---
+   ```
 
 2. If need help with redirects, don't hesitate to reach out to one of our team members for help.
 
@@ -130,18 +135,20 @@ Our implementation of Markdown requires all headings to be properly nested using
 
 We use _sentence case_ for all heading text, which means that only the first word is capitalized. However, proper nouns like Magento are always capitalized, no matter where they appear. The title in the metadata is the exception to this rule. As heading level 1, the title is written in initial caps, which means that each main word is capitalized.
 
-1. Beginning on line 7, add the following level 2 headings and leave a blank line after each.<br />
-```
-## Bulleted list
-## Relative link
-## Absolute link
-## Reference link
-``` 
+1. Beginning on line 7, add the following level 2 headings and leave a blank line after each.
+
+   ```
+   ## Bulleted list
+   ## Relative link
+   ## Absolute link
+   ## Reference link
+   ``` 
 2. Find an example in the topic of the first three types of link. Then, copy and paste the code under the related heading. (You might have to adjust the indentation level of any bullets that you paste.)
-3. After the Reference link header, paste the following:<br />
-```
-Reference links are not rendered with the HTML.
-```
+3. After the Reference link header, paste the following:
+
+   ```
+   Reference links are not rendered with the HTML.
+   ```
 4. On the **File** menu, click **Save**.
 
 ### Step 7: [Anchors](#step-7-anchors)
@@ -150,22 +157,22 @@ Anchors are automatically generated from header text and converted to anchor IDs
 
 Anchors can also be explicitly declared and placed at specific places on the page as link destinations. The anchor ID can be placed on a blank line anywhere in the topic.  To explicitly declare an anchor-ID, type an open curly brace, followed by a colon, blank space, hash sign (#), `anchor-id`, and closing curly brace.
 
-```
-{: #my-anchor}
-```
+   ```
+   {: #my-anchor}
+   ```
  
 A link to the anchor can be placed inline with other text, or on a separate line. The linked text is enclosed in square brackets, followed by an open parenthesis, hash sign (#) and` anchor-id, followed by a closed parenthesis.
 
-```
-[linked text](#my-anchor)
-````
+   ```
+   [linked text](#my-anchor)
+   ```
   
 1. At the bottom of the page just before the list of reference links, add the following:
 
-```
-{: #my-anchor}
-This is my anchor destination.
-```
+   ```
+   {: #my-anchor}
+   This is my anchor destination.
+   ```
  
 Make sure to leave a blank line before the previous bulleted list and one before the reference links that follow.)
 
@@ -175,13 +182,13 @@ Make sure to leave a blank line before the previous bulleted list and one before
 
 4. Add a fifth item for Anchor, that links to the anchor-id that you declared.
 
-```
-- [Bulleted list](#bulleted-list)
-- [Relative link](#relative-link)
-- [Absolute link](#absolute-link)
-- [Reference link](#reference-link)
-- [Anchor](#my-anchor)
-```
+   ```
+   - [Bulleted list](#bulleted-list)
+   - [Relative link](#relative-link)
+   - [Absolute link](#absolute-link)
+   - [Reference link](#reference-link)
+   - [Anchor](#my-anchor)
+   ```
  
 5. Review your work and check for the following:
 
@@ -198,18 +205,21 @@ It's time to get out your feather duster! Our implementation of Markdown is gove
 
 1. In the main menu under _Terminal_, click **New Terminal**.
 2. To check for formatting errors, enter the following command in the terminal pane:
-```
-rake check
-```
+
+   ```
+   rake check
+   ```
 The format of your file is checked against each _linting rule_ and listed in the terminal. If your file passes all tests, the message “no issues found” appears in green. If any issues are found, the line number and corresponding linting rule number are shown for each as follows:
-```
-src/tutorial.md:43: MD009 Trailing spaces
-src/tutorial.md:55: MD012 Multiple consecutive blank lines
-```
+
+   ```
+   src/tutorial.md:43: MD009 Trailing spaces
+   src/tutorial.md:55: MD012 Multiple consecutive blank lines
+   ```
  
 3. If issues are found, see if you can fix them and try again.
 
 4. When your Markdown code passes the check, enter the following command in the terminal pane to generate a preview.
+
 ```
 rake
 ```
@@ -217,6 +227,7 @@ rake
 5. If you get an error, scroll up in the terminal window and look for a red error message that indicates where the error occurred. Then, try to fix the error and try again.
 
 6. To display more detailed information, add a trace to the command, as follows:
+
 ```
 rake --trace
 ```
@@ -236,4 +247,4 @@ As a best practice, you should commit your work to your local branch at the end 
 6. When you are ready, click Commit to **my-branch**.
 
 **Congratulations!**<br />
-**You have completed Part 2!**
+**You are ready for Part 3!**
