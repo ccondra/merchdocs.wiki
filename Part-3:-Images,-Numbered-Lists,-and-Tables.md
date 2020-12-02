@@ -113,16 +113,16 @@ To save space on the server, all images should be optimized before they are comm
 1. Return to the editor. 
 1. If necessary, go to **Terminal** > **New Terminal** to open the terminal pane.
 1. In the terminal pane, enter the following:<br />
-```
-rake check
-```
+   ```
+   rake check
+   ```
  
    The Terminal pane output lists each image file optimized, and the percentage of file size reduced.  The image file in this example was optimized by 28.82 %.
  
 4. In the terminal pane, enter the `rake` command to generate a preview of your branch.<br />
-```
-rake
-```
+   ```
+   rake
+   ```
  
 **Check in your work**
 
@@ -175,15 +175,15 @@ Creating tables in Markdown can take some getting used to, because all informati
 
 1. An easy way to create a table is to copy the first two lines from an existing table to get the basic column setup. Or, you can enter the following to create a three-column table with headings for “Field”, “Scope”, and “Description”. 
 The table heading has a relative link to the Scope topic in the user guide.<br />
-```
-|Field|Scope({% link configuration/scope.md %})|Description|
-```
+   ```
+   |Field|Scope({% link configuration/scope.md %})|Description|
+   ```
  
    The next line defines the column structure of the table. Each column is represented by a vertical bar followed by three hyphens and at the end, a closing vertical bar.<br />
-```
-|Field|Scope({% link configuration/scope.md %})|Description|
-|--- |--- |--- |
-```
+   ```
+   |Field|Scope({% link configuration/scope.md %})|Description|
+   |--- |--- |--- |
+   ```
  
 2. To add rows to the table, you can copy the second line and use it as a template. Paste as many blank rows as needed into the table. Then,  replace the hyphens with content.
 
@@ -200,14 +200,14 @@ When there are multiple tables on a page, the text in the first column might wra
    </style>
    ```
 2. Put the following declaration on a blank line just above each table:<br />
-```
-{: .fields-table }
-```
+   ```
+   {: .fields-table }
+   ```
 3. **Save** the file. 
 4. Generate a preview.<br />
-```
-rake
-```
+   ```
+   rake
+   ```
 5. When the generated preview appears, do the following:
 6. On the main menu, click Configuration Reference. Then in the left sidebar go to **Sales** > **Payment Methods** > **Recommended Solutions** > **Braintree**.
 7. Scroll through the topic to see how the column width changed in each table.
