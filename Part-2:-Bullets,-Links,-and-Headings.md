@@ -41,11 +41,11 @@ The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/
      - Content security policy allowlist includes specific dotdigital domains.
    ```
 
-In the `merchdocs` implementation of Markdown, a hyphen followed by one space represents a bullet. However, when working in the `devdocs` repository, a bullet must be followed by two spaces. In fact, `merchdocs` also accepts a double space after a bullet, as long as the same spacing is used for all bullets in the topic.
+   In the `merchdocs` implementation of Markdown, a hyphen followed by one space represents a bullet. However, when working in the `devdocs` repository, a bullet must be followed by two spaces. In fact, `merchdocs` also accepts a double space after a bullet, as long as the same spacing is used for all bullets in the topic.
 
-Another rule about bulleted (unordered) lists is that there must be a blank line before and after the list.  Each bullet at the root level starts at the beginning of the line. Thereafter, bulleted lists can be nested in any type of list. In the published topic, the bullet style changes from solid to open circle, and then to a square, depending on the indentation level. 
+   Another rule about bulleted (unordered) lists is that there must be a blank line before and after the list.  Each bullet at the root level starts at the beginning of the line. Thereafter, bulleted lists can be nested in any type of list. In the published topic, the bullet style changes from solid to open circle, and then to a square, depending on the indentation level. 
 
-The “Changes in the latest release” section is an example of a styled bulleted list and is included for every bundled extension. This section should be updated as needed for each release. You can keep the content in this section “as is” if there’s nothing new to add for the upcoming release.
+   The “Changes in the latest release” section is an example of a styled bulleted list and is included for every bundled extension. This section should be updated as needed for each release. You can keep the content in this section “as is” if there’s nothing new to add for the upcoming release.
 
 ### Step 2: [Relative links](#step-2-relative-links)
 
@@ -144,6 +144,7 @@ We use _sentence case_ for all heading text, which means that only the first wor
    ## Reference link
    ``` 
 2. Find an example in the topic of the first three types of link. Then, copy and paste the code under the related heading. (You might have to adjust the indentation level of any bullets that you paste.)
+
 3. After the Reference link header, paste the following:
 
    ```
@@ -204,12 +205,13 @@ A link to the anchor can be placed inline with other text, or on a separate line
 It's time to get out your feather duster! Our implementation of Markdown is governed by a set of rules that checks the format of the file against our list of requirements. These housekeeping rules – or linting rules as they are called – evolve over time. Occasionally a new rule is added, or an existing rule changed. They are backwardly compatible for the most part. After learning the basics, they’ll become second nature.
 
 1. In the main menu under _Terminal_, click **New Terminal**.
+
 2. To check for formatting errors, enter the following command in the terminal pane:
 
    ```
    rake check
    ```
-The format of your file is checked against each _linting rule_ and listed in the terminal. If your file passes all tests, the message “no issues found” appears in green. If any issues are found, the line number and corresponding linting rule number are shown for each as follows:
+   The format of your file is checked against each _linting rule_ and listed in the terminal. If your file passes all tests, the message “no issues found” appears in green. If any issues are found, the line number and corresponding linting rule number are shown for each as follows:
 
    ```
    src/tutorial.md:43: MD009 Trailing spaces
@@ -241,10 +243,15 @@ The format of your file is checked against each _linting rule_ and listed in the
 As a best practice, you should commit your work to your local branch at the end of each day.
 
 1. Return to **GitHub Desktop**.<br />The pane on the left lists each file that has been changed. The pane on the right highlights the lines with new content in green. The old version of any content that has been edited or deleted is shaded pink.
+
 2. On the _Changes_ tab, the checkbox of each changed file is selected by default. If multiple files have changes, you can select one file at a time and enter a different description for each.
+
 3. At the bottom of the pane in the text box above the description, enter a heading for the type of changes that you made. For example, “Tutorial examples”.
-4. In the **Description** text box, briefly explain the changes. For example, “Added examples of bullets, links, and headers.”<br >If this was an actual project, you might have updated several files. 
+
+4. In the **Description** text box, briefly explain the changes. For example, “Added examples of bullets, links, and headers.”<br >If this was an actual project, you might have updated several files.
+ 
 5. If needed, repeat this process to describe the changes to each file.
+
 6. When you are ready, click **Commit to my-branch**.
 
 **Congratulations!**<br />
