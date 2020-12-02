@@ -213,3 +213,13 @@ When there are multiple tables on a page, the text in the first column might wra
 7. Scroll through the topic to see how the column width changed in each table.
 
 ### Step 5: Commit your updates
+
+As a best practice, you should commit your work to your local branch at the end of each day.
+
+1. Return to **GitHub Desktop**.
+2. For the **Description** heading, enter a brief summary of the changes. For example, “Tutorial examples”.
+3. In the text box, enter a brief note that explains the changes.<br />For example, “Added script to format table column width.”
+4. When you are ready, click **Commit to tutorial**.
+
+**Congratulations!** 
+**You are ready for Part 4!**
