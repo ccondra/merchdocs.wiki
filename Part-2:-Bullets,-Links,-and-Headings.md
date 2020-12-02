@@ -97,7 +97,7 @@ The best way to show the value of reference links is to use them in a paragraph.
    ```
    Engagement Cloud gives you the ability to produce professional, personalized communications.
    ```
-2. Enter the following list of reference URLs below the sentence. This example uses descriptive text as labels rather than numbers. Make sure to leave a blank line before and after the list.
+2. Copy and paste the following list of reference URLs below the sentence. (You might have to scroll to the right to capture all the text.) This example uses descriptive text as labels rather than numbers. Make sure to leave a blank line before and after the list.
 
    ```
    [logic]: https://support.dotdigital.com/hc/en-gb/articles/
@@ -174,7 +174,7 @@ A link to the anchor can be placed inline with other text, or on a separate line
    This is my anchor destination.
    ```
  
-Make sure to leave a blank line before the previous bulleted list and one before the reference links that follow.)
+   Make sure to leave a blank line before the previous bulleted list and one before the reference links that follow.)
 
 2. On line 6, press the Return key to create a blank line. 
 
@@ -192,12 +192,12 @@ Make sure to leave a blank line before the previous bulleted list and one before
  
 5. Review your work and check for the following:
 
-- A blank line before and after each heading
-- A blank line before and after each bulleted list
-- A hash (#) sign at the beginning of each anchor-id
-- Trailing spaces (especially check end of lines and beginning of blank lines)
+   * A blank line before and after each heading
+   * A blank line before and after each bulleted list
+   * A hash (#) sign at the beginning of each anchor-id
+   * Trailing spaces (especially check end of lines and beginning of blank lines)
 
-6. Save the file.
+6. **Save** the file.
 
 ### Step 8: [Linting rules](#step-8-linting-rules)
 
@@ -220,17 +220,17 @@ The format of your file is checked against each _linting rule_ and listed in the
 
 4. When your Markdown code passes the check, enter the following command in the terminal pane to generate a preview.
 
-```
-rake
-```
+   ```
+   rake
+   ```
  
 5. If you get an error, scroll up in the terminal window and look for a red error message that indicates where the error occurred. Then, try to fix the error and try again.
 
 6. To display more detailed information, add a trace to the command, as follows:
 
-```
-rake --trace
-```
+   ```
+   rake --trace
+   ```
 
 7. When the preview of the Magento User Guide appears, go to **Marketing** > **Communications**.<br />This output was generated from your local repository.  Notice that the URL in the address bar includes the IP address of your local computer, rather than the user guide at `docs.magento.com`.
 
@@ -239,12 +239,13 @@ rake --trace
 ### Step 9: [Commit your changes](#step-9-commit-your-changes)
 
 As a best practice, you should commit your work to your local branch at the end of each day.
-1. Return to **GitHub Desktop**.<br />The pane on the left lists each file that has been changed. The pane on the right highlights the lines with new content in green.  The old version of any content that has been edited or deleted is shaded pink.
+
+1. Return to **GitHub Desktop**.<br />The pane on the left lists each file that has been changed. The pane on the right highlights the lines with new content in green. The old version of any content that has been edited or deleted is shaded pink.
 2. On the _Changes_ tab, the checkbox of each changed file is selected by default. If multiple files have changes, you can select one file at a time and enter a different description for each.
 3. At the bottom of the pane in the text box above the description, enter a heading for the type of changes that you made. For example, “Tutorial examples”.
 4. In the **Description** text box, briefly explain the changes. For example, “Added examples of bullets, links, and headers.”<br >If this was an actual project, you might have updated several files. 
 5. If needed, repeat this process to describe the changes to each file.
-6. When you are ready, click Commit to **my-branch**.
+6. When you are ready, click **Commit to my-branch**.
 
 **Congratulations!**<br />
-**You are ready for Part 3!**
+**You're ready for Part 3!**
