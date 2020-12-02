@@ -152,7 +152,7 @@ Tables are used primarily for field descriptions in the _Magento User Guide_ and
 1. In your browser, open the published version of the [Braintree](https://docs.magento.com/user-guide/configuration/sales/braintree.html) configuration.
 2. Scroll through the topic to become familiar with the layout.<br />Topics begin with a breadcrumb trail at the top of the page, followed by a screenshot and table of field descriptions for each section of the configuration.
 3. Return to the editor. Then in the Explorer pane, navigate to the `src/configuration` directory.<br />The file structure follows the basic organization of the Admin Configuration.
-4. Navigate to the **Sales** folder and open the `braintree.md` file. Then, identify the following elements:
+4. Navigate to the `sales` folder and open the `braintree.md` file. Then, identify the following elements:
    * Title
    * Breadcrumb trail
    * Callout
@@ -160,32 +160,53 @@ Tables are used primarily for field descriptions in the _Magento User Guide_ and
    * Screenshot
    * Table
  
+**Creating tables**
+
 Markdown creates simple tables with the column headings and number of columns defined at the top of the table. Each row is entered as a single line, with the vertical bar (|) symbol marking the beginning and end of each column. A two- or three-column table renders well on most devices. Configuration field description tables have a three-column format.
 
 ```
 |first column|second column|third column|
 ```
-**Creating tables**
 
 Creating tables in Markdown can take some getting used to, because all information in a row is entered on a single line. If the description includes multiple paragraphs, you can use HTML line break `<br />` tags as needed to separate the text. However, the entire content of the row must be entered as a single string of text.
 
 1. An easy way to create a table is to copy the first two lines from an existing table to get the basic column setup. Or, you can enter the following to create a three-column table with headings for “Field”, “Scope”, and “Description”. 
-The table heading has a relative link to the Scope topic in the user guide.
+The table heading has a relative link to the Scope topic in the user guide.<br />
+```
+|Field|Scope({% link configuration/scope.md %})|Description|
+```
  
-   The next line defines the column structure of the table. Each column is represented by a vertical bar followed by three hyphens and at the end, a closing vertical bar.
+   The next line defines the column structure of the table. Each column is represented by a vertical bar followed by three hyphens and at the end, a closing vertical bar.<br />
+```
+|Field|Scope({% link configuration/scope.md %})|Description|
+|--- |--- |--- |
+```
  
-2. To add rows to the table, you can copy the second line and use it as a template. Paste as many blank rows as needed into the table and replace the hyphens with content.
+2. To add rows to the table, you can copy the second line and use it as a template. Paste as many blank rows as needed into the table. Then,  replace the hyphens with content.
 
 **Fixing column width**
 
 When there are multiple tables on a page, the text in the first column might wrap differently in each and change the width of the first column. Here's how to fix this problem:
 
-1. Return to the editor and add the following style definition at the end of the Markdown file:
-2. Put the following declaration on a blank line just above each table:
-3. Save the file. 
-4. Generate a preview.
+1. Return to the editor and add the following style definition at the end of the Markdown file:<br />
+```
+<style>
+   .fields-table td:first-of-type {
+      width: 270px;
+      }
+</style>
+```
+2. Put the following declaration on a blank line just above each table:<br />
+```
+{: .fields-table }
+```
+3. **Save** the file. 
+4. Generate a preview.<br />
+```
+rake
+```
 5. When the generated preview appears, do the following:
-6. On the main menu, click Configuration Reference. Then in the left sidebar go to Sales > Payment Methods > Recommended Solutions > Braintree.
-7. Scroll through the topic to see the column width change in each table.
+6. On the main menu, click Configuration Reference. Then in the left sidebar go to **Sales** > **Payment Methods** > **Recommended Solutions** > **Braintree**.
+7. Scroll through the topic to see how the column width changed in each table.
 
 ### Step 5: Commit your updates
