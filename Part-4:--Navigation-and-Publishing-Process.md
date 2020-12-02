@@ -12,11 +12,137 @@ Step 7: [Merge your branch](#step-7-merge-your-branch)<br />
 
 ### Step 1: Navigation
 
+Our documentation has a responsive theme that adjusts to the width of different devices.
+
+1. Go to the published [Magento User Guide](https://docs.magento.com/user-guide/).
+
+   On a desktop device, the main menu appears across the top of the page, and there are three columns of tiles.
+
+ 
+_Magento User Guide – desktop view_
+
+   Although the main menu isn’t available on a tablet or mobile device, the same options are available by clicking the menu button in the upper-left corner.
+  
+_Magento User Guide – tablet view_
+
+   On a tablet, there are two columns of tiles on the landing page, and on a mobile device, only one column.
+
+ 
+_Magento User Guide – mobile view_
+
+2. Go to **Configuration Reference** > **Sales** > **Payment Methods** > **Recommended Solutions** > **Braintree**.
+
+    In addition to the sidebar navigation, the "On this page" section in the right sidebar has a link to each heading on the page. This additional navigation is generated automatically when the browser window is wider than 1200 pixels.
+
+_“On this page” navigation_
+
+**YML Files**
+
+All bundled extensions have a setup topic in the User Guide that provides step-by-step instructions for the onboarding process. In addition, there is at least one topic in the Configuration Reference with field descriptions for each setting. The navigation for these is located in different files.
+
+The navigation is maintained in YML files that provide the menu options and links for each section of the navigation. Whenever you add a new topic, rename or remove a topic, or reorganize existing topics, you will need to update the related YML files.
+
+1. Launch **GitHub Desktop** and verify the following:
+
+   * The repository is `merchdocs`.
+   * The current branch is `tutorial`.
+
+2. Open your branch in **Visual Studio Code**.
+
+**Configuration Reference navigation**
+
+The Configuration Reference navigation is located in a single YML file.
+
+1. In the Explorer pane on the left, go to `src/_data/toc/config-ref.yml` and open the file in the editor.
+
+2. Scroll down and find the following navigation labels:
+
+   * “Sales” on line 89
+   * “Payment Methods” on line 113
+   * “Recommended Solutions” on line 116
+   * “Braintree” on line 121
+
+_Configuration Reference navigation_
+
+**User Guide navigation**
+
+The User Guide navigation is maintained in separate YML files that correspond to each section of the navigation.
+
+1. In the Explorer pane on the left, go to src/_data/toc/config-sales.yml.
+2. In the User Guide navigation,  scroll down and find the following:
+
+   * “Payments” on line 202
+   * “Recommended Solutions” on line 205
+   * “Braintree” on line 217
+
+   Although you’re not going to make any changes to the navigation at this time, now you know how to find the YML files for your bundled extension.
+
+3. Close both YML files.
+
+**YML file structure**
+
+The following components define each entry in the YML file. Indentation controls the hierarchy and must be carefully preserved when you edit the file.
+
+```
+-  label:	(The text that appears in the navigation.)
+   url: 	(Relative link to the published HTML file.)
+   children:	(If applicable, identifies the next entries as subtopics.)
+```
+
 ### Step 2: Commit your branch
+
+So far, you have learned how to manage content in Markdown and commit your changes to your local branch.  Now you're going to publish your branch to the remote server, create a pull request in GitHub, and submit your content for review. The process is simplified because your branch of the forked repository has connections to the `master` branch of the Magento `merchdocs` repository.
+  
+1. Return to **GitHub Desktop**.
+
+2. If there are any uncommitted changes in your branch, enter a description of each and commit them to the 'tutorial' branch.
 
 ### Step 3: Publish your branch
 
+In addition to submitting your content for review and publication, in this part of the tutorial you will learn how to resolve common problems that might occur. To learn more, see our Contributor Guidelines on GitHub.
+
+So far, the commits you have made to your local branch exist only on your local computer. After your branch is published, it will be visible to other users on GitHub.
+
+Our GitHub server is an actual work environment and is not used as a sandbox.  So please do not actually commit your tutorial files to GitHub. The following instructions are for reference only. 
+
+1. In order to commit changes to the server, you must be granted permission to join the MerchDocs GitHub project.  Speak to your manager, if necessary, to get the necessary permissions.
+
+2. In GitHub Desktop, verify that the **Current Repository** and **Current Branch** are correct.
+
+   This is especially important if you work on multiple issues in different repositories and branches.
+
+3. When you are ready to publish your local branch to the server from GitHub Desktop, click **Publish your branch**.
+
+ 
+   _Publish your branch_
+
+4. In the GitHub Desktop main menu, go to **Repository** > **View on GitHub**.
+
+   A note at the top says that you recently published content to a forked repository.
+ 
+   _Branch published to GitHub_
+
+5. Click **Compare & pull request**.
+
 ### Step 4: Create a pull request
+
+The pull request is the beginning of your conversation with your review team and should provide all the information they need to understand and review your updates. The PR template provides an outline for each section.
+
+1. Because the base branch defaults to master, always make sure that the correct base branch is selected. If you are working in a development branch, click base:master and choose the correct base branch from the list.
+
+   * If other writers have merged changes to the original branch since your local branch was created, the message “Can’t automatically merge” appears in red. You can go ahead and submit the PR and resolve the differences later.
+   * If your local branch is in sync with its base branch, a message in green text indicates that the branch can be merged.
+
+   _Verify base branch_
+2.	The branch name appears as the default title of the pull request. You can update the title to be more descriptive, if needed.
+3.	Under the first heading, complete the following description to briefly explain the purpose of the pull request.
+ 
+4.	Under Magento release version, put an x to specify the correct version number.
+5.	Under Product editions, select the specific product edition where your changes apply. If your updates apply to all editions, you can skip this step.
+6.	Under Affected documentation pages, list each page that is affected by the pull request.  Enter the title of each page with a link that goes to the currently published (HTML) topic.
+•	If it’s a new topic that's not yet available in production, enter the future link to the page.
+•	List any navigation (YML) files that were updated, although they can't be linked.
+5.	Delete any unused headings and comments from the template.
 
 ### Step 5: Complete review
 
