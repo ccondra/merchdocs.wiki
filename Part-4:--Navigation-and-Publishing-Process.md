@@ -177,7 +177,31 @@ It's important to apply correct labels to your pull request because they are use
 
 5. Under _Additional information_, enter anything else that you want to share with reviewers.
 
-**Reviewers and Labels**
+_Reviewers and Labels_
+
+**Assign Reviewers**
+
+1. Under Reviewers at the top of the right sidebar, choose two members of our Documentation team to review your work.  
+
+   Approval from only one reviewer is required to merge your content. 
+
+2. Proofread the pull request and make any changes necessary. 
+
+3. When ready to submit your work for review, click Create Pull Request.
+
+4. Take note of the Pull Request # that appears at the top of the page.  
+
+To make it easy, copy the URL and paste it in your notes about your project. As a best practice, keep complete notes about each documentation assignment you work on, because you might need to refer to it later.
+ 
+_Pull Request #882_
+
+5. Reviewers will read your description on the Conversation tab of the pull request, and examine the files that have changed. To view the detail of each change, click the Files changed link.
+ 
+_Files changed_
+
+6. Verify that the list of changed files matches the list in your pull request description.  If necessary, go back and edit the description so it is accurate.  The pull request in this example has two Markdown files and one image.
+
+   If the list doesn't match the work that you have done, ask someone on the Docs team for help. It's easy to get mixed up while working on multiple local branches, and it's possible that you made some changes to the wrong branch. Always make sure that GitHub Desktop points to the correct local branch before you edit any files.
 
 ### Step 5: Complete review
 
