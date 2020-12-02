@@ -205,6 +205,65 @@ _Files changed_
 
 ### Step 5: Complete review
 
+The review process is a conversation between you and the reviewer team. A reviewer will add a comment and either approve the pull request or request changes. Depending on the circumstance, a reviewer might also make the needed changes and commit them if necessary.
+ 
+1. To return to your pull request, click the **Conversation** tab. Scroll down the page to see all reviewer comments, and respond as needed.
+
+   For each change, the original version of the code is shaded pink, and the changed version is shaded green.
+
+2. Read all comments from reviewers and apply their suggested changes. If there’s a reason why a suggested change doesn’t apply, you can a leave a comment to explain the situation.
+
+   When all suggested changes have been addressed or resolved, you can request an additional round of reviews, if needed, to verify your changes.
+
+3. If a reviewer wants to proofread your edits, click the **Refresh** icon that appears after the reviewer’s name to request another round of reviews.
+
+   A green checkmark appears after the reviewer’s name when your pull request is approved.
+
+4. When your content passes review, scroll down to the bottom of the _Conversation_ tab to the _Changes approved_ section.
+ 
+**Update branch and resolve conflicts**
+
+During the review process, your branch might become out of date with the base branch. Your branch must be in sync with the base branch before it can be merged.  The following example resolves conflicts with Marketplace documentation files in the DevDocs repository, but the process is the same.
+ 
+_Branch out of date_
+
+1. If necessary, click **Update branch** before proceeding.
+
+   If someone else has made changes to any file in your pull request, you will have to resolve the conflicts before proceeding. In this example, there are two conflicts in the file.
+
+   _Branch has conflicts_
+
+2. To resolve the conflict, click **Resolve conflict**.
+
+   The file opens in the web editor with the conflicting lines highlighted yellow. Each version of the line is followed by a comment line that shows the source of the content.
+ 
+   In this example, the first version of the line originates in the `tutorial` branch, and the second version originates in `master`. The two versions of the conflicted content are separated by a line of seven equal signs.
+ 
+   _Conflict to resolve_
+
+3. Choose which version of the highlighted lines are correct and delete the others.
+  
+4. Delete the comment and separator lines, so that only the correct version remains. Make sure there are no extra blank lines in the code. Then in the header, click **Next**.
+
+   ```
+   <<<<<<< tutorial
+   =======
+   >>>>>>> master
+   ```
+ 
+   _Comment and separator lines to delete_
+
+5. Scroll down to the next conflict that is highlighted yellow and repeat the process. 
+
+6. When all conflicts are corrected, scroll up to the top of the page and click **Mark as resolved**.
+
+ 
+   _Mark as resolved_
+
+7. To confirm the changes and merge the update into your branch, click **Commit merge**.
+ 
+ _Commit merge_
+
 ### Step 6: Complete final checks
 
 ### Step 7: Merge your branch
