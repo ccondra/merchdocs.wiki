@@ -247,7 +247,9 @@ _Branch out of date_
 
    ```
    <<<<<<< tutorial
+
    =======
+
    >>>>>>> master
    ```
  
@@ -262,7 +264,8 @@ _Branch out of date_
 
 7. To confirm the changes and merge the update into your branch, click **Commit merge**.
  
- _Commit merge_
+
+   _Commit merge_
 
 ### Step 6: Complete final checks
 
