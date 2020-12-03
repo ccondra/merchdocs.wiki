@@ -1,5 +1,3 @@
-Intro here...
-
 ## Contents
 
 Step 1: [Naming conventions](step-1-naming-conventions)<br />
