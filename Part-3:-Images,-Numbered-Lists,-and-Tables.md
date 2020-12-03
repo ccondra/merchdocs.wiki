@@ -256,4 +256,4 @@ As a best practice, you should commit your work to your local branch at the end 
 
 4. When you are ready, click **Commit to tutorial**.
 
-**Congratulations! You're ready for Part 4!**
+**Congratulations! Three down, one to go!**
