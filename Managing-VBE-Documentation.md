@@ -10,4 +10,4 @@ Part 2: [Bullets, Links, and Headings](https://github.com/ccondra/merchdocs/wiki
 
 Part 3: [Images, Numbered Lists, and Tables](https://github.com/ccondra/merchdocs/wiki/Part-3:-Images,-Numbered-Lists,-and-Tables)<br />
 
-Part 4: [Navigation and Publishing Process]
+Part 4: [Navigation and Publishing Process](https://github.com/ccondra/merchdocs/wiki/Part-4:--Navigation-and-Publishing-Process)
