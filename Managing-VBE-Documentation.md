@@ -1,6 +1,6 @@
-All bundled extensions have step-by-step instructions in the _Magento User Guide_ that walk people through the onboarding process. In addition, there is at least one topic in the _Configuration Reference_ with a screenshots and field descriptions for each configuration setting that is related to your extension.
+The _Magento User Guide_ has step-by-step instructions that walk merchants through the onboarding process for each bundled extension. In addition, there is at least one topic in the _Configuration Reference_ with screenshots and field descriptions for the configuration settings related to the extension.
 
-This series of tutorials is designed to help vendors of bundled extensions (VBEs) manage their documentation in the MerchDocs GitHub repository. The instructions are written so that even those without previous GitHub and Markdown experience can manage your documentation. In addition to the basics, this tutorial covers best practices, conventions, and procedures that everyone who works in the MerchDocs repository needs to know.
+This series of tutorials is designed to help vendors of bundled extensions (VBEs) manage their documentation in the `merchdocs` GitHub repository using GitHub Desktop, Visual Studio Code, and Markdown. The instructions are written so that even team members without previous experience can keep the documentation up to date. In addition to the basics, this tutorial covers best practices, conventions, and procedures that everyone who works in the `merchdocs` repository needs to know.
 
 ## Contents
 
