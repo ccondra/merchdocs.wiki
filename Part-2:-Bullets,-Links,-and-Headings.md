@@ -1,19 +1,19 @@
 The `merchdocs` and `devdocs` repositories evolved separately and have different levels of complexity. Although they are similar, sometimes there's a slight difference in syntax and rules.  We make note whenever the requirements differ between the two. 
 
 ## Contents
-Step 1: Bulleted lists
-Step 2: Relative links
-Step 3: Absolute links
-Step 4: Reference links
-Step 5: Redirects
-Step 6: Heading levels
-Step 7: Anchors
-Step 8: Linting rules
-Step 9: Commit your changes
+Step 1: [Bulleted lists](#step-1-bulleted-lists)<br />
+Step 2: [Relative links](#step-2-relative-links)<br />
+Step 3: [Absolute links](#step-3-absolute-links)<br />
+Step 4: [Reference links](#step-4-reference-links)<br />
+Step 5: [Redirects](#step-5-redirects)<br />
+Step 6: [Heading levels](#step-6-heading-levels)<br />
+Step 7: [Anchors](#step-7-anchors)<br />
+Step 8: [Linting rules](#step-8-linting-rules)<br />
+Step 9: [Commit your changes](#step-9-commit-your-changes)<br />
 
 ## Tutorial
 
-### Step 1: [Bulleted lists](#step-1-bulleted-lists)
+### Step 1: Bulleted lists
 
 The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html) topic has two different types of bulleted lists. The first is a standard bulleted list with links, and the second is styled with an image and two levels of indentation.
 
@@ -254,4 +254,4 @@ As a best practice, you should commit your work to your local branch at the end 
 
 6. When you are ready, click **Commit to my-branch**.
 
-**Congratulations! You're halfway there!**
+**Congratulations! Two down, two to go!**
