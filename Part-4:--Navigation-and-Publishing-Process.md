@@ -12,25 +12,27 @@ Step 7: [Merge your branch](#step-7-merge-your-branch)<br />
 
 ### Step 1: Navigation
 
-Our documentation has a responsive theme that adjusts to the width of different devices.
+Our documentation has a responsive theme that adjusts to the width of different devices. The navigation options are the same, but are displayed differently for each device.
 
 1. Go to the published [Magento User Guide](https://docs.magento.com/user-guide/).
 
-   On a desktop device, the main menu appears across the top of the page, and there are three columns of tiles.
-
+   On a desktop device, the main menu appears across the top of the page, and there are three columns of tiles on the landing page.
  
-_Magento User Guide – desktop view_
+   _Magento User Guide – desktop view_
 
    Although the main menu isn’t available on a tablet or mobile device, the same options are available by clicking the menu button in the upper-left corner.
+
+1. If you're working on a desktop computer, reduce the width of the browser window until the main menu at the top of the page disappears. 
+
+   On a tablet, the main menu is replaced by the menu icon and there are two columns of tiles. 
   
-_Magento User Guide – tablet view_
+   _Magento User Guide – tablet view_
 
-   On a tablet, there are two columns of tiles on the landing page, and on a mobile device, only one column.
+1. Reduce the width of the browser window until there is only one column of tiles.  This is how the user guide looks on a mobile device.
 
- 
-_Magento User Guide – mobile view_
+   _Magento User Guide – mobile view_
 
-2. Go to **Configuration Reference** > **Sales** > **Payment Methods** > **Recommended Solutions** > **Braintree**.
+2. Restore your browser to the normal desktop view. Then, go to **Configuration Reference** > **Sales** > **Payment Methods** > **Recommended Solutions** > **Braintree**.
 
     In addition to the sidebar navigation, the "On this page" section in the right sidebar has a link to each heading on the page. This additional navigation is generated automatically when the browser window is wider than 1200 pixels.
 
@@ -38,9 +40,7 @@ _“On this page” navigation_
 
 **YML Files**
 
-All bundled extensions have a setup topic in the User Guide that provides step-by-step instructions for the onboarding process. In addition, there is at least one topic in the Configuration Reference with field descriptions for each setting. The navigation for these is located in different files.
-
-The navigation is maintained in YML files that provide the menu options and links for each section of the navigation. Whenever you add a new topic, rename or remove a topic, or reorganize existing topics, you will need to update the related YML files.
+The navigation is maintained in YML files that provide the menu options and links for each section of the navigation. Whenever you add a new topic, rename or remove a topic, or reorganize existing topics, you will need to update the related YML files. The navigation for the User Guide and Configuration Reference is located in different YML files.
 
 1. Launch **GitHub Desktop** and verify the following:
 
