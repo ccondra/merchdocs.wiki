@@ -92,7 +92,7 @@ The following components define each entry in the YML file. Indentation controls
 
 ### Step 2: Commit your branch
 
-So far, you have learned how to manage content in Markdown and commit your changes to your local branch.  Now you're going to publish your branch to the remote server, create a pull request in GitHub, and submit your content for review. The process is simplified because your branch of the forked repository has connections to the `master` branch of the Magento `merchdocs` repository.
+So far, you have learned how to manage content in Markdown and commit your changes to your local branch. Now you're going to publish your branch to the remote server, create a pull request in GitHub, and submit your content for review. The process is simplified because your branch of the forked repository has connections to the `master` branch of the Magento `merchdocs` repository.
   
 1. Return to **GitHub Desktop**.
 
@@ -106,20 +106,19 @@ So far, the commits you have made to your local branch exist only on your local 
 
 Our GitHub server is an actual work environment and is not used as a sandbox.  So please do not actually commit your tutorial files to GitHub. The following instructions are for reference only. 
 
-1. In order to commit changes to the server, you must be granted permission to join the MerchDocs GitHub project.  Speak to your manager, if necessary, to get the necessary permissions.
+1. In order to commit changes to the server, you must be granted permission to join the `merchdocs` GitHub project.  Speak to your manager, if necessary, to get the necessary permissions.
 
-2. In GitHub Desktop, verify that the **Current Repository** and **Current Branch** are correct.
+2. In **GitHub Desktop**, verify that the **Current Repository** and **Current Branch** are correct.
 
    This is especially important if you work on multiple issues in different repositories and branches.
 
-3. When you are ready to publish your local branch to the server from GitHub Desktop, click **Publish your branch**.
+3. When you are ready to publish your local branch to the server, click **Publish your branch**.
 
- 
    _Publish your branch_
 
-4. In the GitHub Desktop main menu, go to **Repository** > **View on GitHub**.
+4. In the main menu, go to **Repository** > **View on GitHub**.
 
-   A note at the top says that you recently published content to a forked repository.
+   A note at the top says that you recently published content to your forked repository.
  
    _Branch published to GitHub_
 
@@ -129,7 +128,7 @@ Our GitHub server is an actual work environment and is not used as a sandbox.  S
 
 The pull request is the beginning of your conversation with your review team and should provide all the information they need to understand and review your updates. The PR template provides an outline for each section.
 
-1. Because the base branch defaults to master, always make sure that the correct base branch is selected. If you are working in a development branch, click base:master and choose the correct base branch from the list.
+1. Because the base branch defaults to `master`, always make sure that the correct base branch is selected. If you are working in a development branch, click **base:master** and choose the correct base branch from the list.
 
    * If other writers have merged changes to the original branch since your local branch was created, the message “Can’t automatically merge” appears in red. You can go ahead and submit the PR and resolve the differences later.
    * If your local branch is in sync with its base branch, a message in green text indicates that the branch can be merged.
@@ -146,30 +145,30 @@ The pull request is the beginning of your conversation with your review team and
  
 4. Under _Magento release version_, mark the correct version with an **x**.
 
-5. Under _Product editions_, select the specific product edition where your changes apply. If your updates apply to all editions, you can skip this step.
+5. Under _Product editions_, select the specific product edition where your changes apply. You can skip this step if your updates apply to all editions.
 
-6. Under _Affected documentation_ pages, list each page that is affected by the pull request.  Enter the title of each page with a link that goes to the currently published (HTML) topic.
+6. Under _Affected documentation_ pages, list each page that is affected by the pull request. Enter the title of each page with a link that goes to the currently published (HTML) topic.
 
-   * If it’s a new topic that's not yet available in production, enter the future link to the page.
-   * List any navigation (YML) files that were updated, although they can't be linked.
+   * For a new topic, enter the link as it will be when the page is published.
+   * List any navigation (YML) files that were updated for reference.
 
-5. Delete any unused headings and comments from the template.
+5. **Delete** any unused headings and comments from the template.
 
 **Add labels**
 
-It's important to apply correct labels to your pull request because they are used to automate many of our processes.
+It's important to apply correct labels to your PR because they are used to automate many processes.
 
-1. In the right sidebar under Labels, click the Settings icon.
+1. In the right sidebar under _Labels_, click the **Settings** icon.
  
 2. Choose the **Community** label to identify yourself as a member of the Magento community.
 
-   The bot will identify you as a member of `vendor.org` and will add the correct `Technology Partner:` label to your PR.
+   The bot identifies you as a member of `vendor.org` and adds the correct `Technology Partner:xxx` label to your PR.
 
-3. Choose the label for the version of Magento where the pull request applies. For example; 2.4.x
+3. Choose the label for the version of Magento where the PR applies. For example; 2.4.x
 
-   If your updates are for a future release in development, choose the label that applies to the specific release.
+   If the PR is for a future release in development, choose the label that applies to the specific release. For example: 2.4.x-develop.
 
-4. Identify your update as one of the following:
+4. Identify your PR as one of the following:
 
    * Editorial
    * Major Update
@@ -183,15 +182,15 @@ _Reviewers and Labels_
 
 **Assign Reviewers**
 
-1. Under Reviewers at the top of the right sidebar, choose two members of our Documentation team to review your work.  
+1. Under _Reviewers_ at the top of the right sidebar, choose two members of our Documentation team to review your work.  
 
    Approval from only one reviewer is required to merge your content. 
 
-2. Proofread the pull request and make any changes necessary. 
+2. Proofread the PR and make any changes necessary. 
 
-3. When ready to submit your work for review, click Create Pull Request.
+3. When ready to submit your PR for review, click **Create Pull Request**.
 
-4. Take note of the Pull Request # that appears at the top of the page.  
+4. Take note of the PR# that appears at the top of the page.  
 
 To make it easy, copy the URL and paste it in your notes about your project. As a best practice, keep complete notes about each documentation assignment you work on, because you might need to refer to it later.
  
