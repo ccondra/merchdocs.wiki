@@ -36,7 +36,7 @@ Our documentation has a responsive theme that adjusts to the width of different 
 
     In addition to the sidebar navigation, the "On this page" section in the right sidebar has a link to each heading on the page. This additional navigation is generated automatically when the browser window is wider than 1200 pixels.
 
-_“On this page” navigation_
+   _“On this page” navigation_
 
 **YML Files**
 
@@ -51,7 +51,7 @@ The navigation is maintained in YML files that provide the menu options and link
 
 **Configuration Reference navigation**
 
-The Configuration Reference navigation is located in a single YML file.
+The _Configuration Reference_ navigation is located in a single YML file.
 
 1. In the Explorer pane on the left, go to `src/_data/toc/config-ref.yml` and open the file in the editor.
 
@@ -62,14 +62,15 @@ The Configuration Reference navigation is located in a single YML file.
    * “Recommended Solutions” on line 116
    * “Braintree” on line 121
 
-_Configuration Reference navigation_
+   _Configuration Reference navigation_
 
 **User Guide navigation**
 
-The User Guide navigation is maintained in separate YML files that correspond to each section of the navigation.
+The User Guide navigation is maintained in multiple YML files that correspond to user guide sections.
 
-1. In the Explorer pane on the left, go to src/_data/toc/config-sales.yml.
-2. In the User Guide navigation,  scroll down and find the following:
+1. In the Explorer pane on the left, go to `src/_data/toc/config-sales.yml`.
+
+2. In the config-sales.yml file, scroll down and find the following:
 
    * “Payments” on line 202
    * “Recommended Solutions” on line 205
@@ -77,7 +78,7 @@ The User Guide navigation is maintained in separate YML files that correspond to
 
    Although you’re not going to make any changes to the navigation at this time, now you know how to find the YML files for your bundled extension.
 
-3. Close both YML files.
+3. **Close** both YML files.
 
 **YML file structure**
 
@@ -138,6 +139,7 @@ The pull request is the beginning of your conversation with your review team and
 2. The branch name appears as the default title of the pull request. You can update the title to be more descriptive, if needed.
 
 3. Under the first heading, complete the following description to briefly explain the purpose of the pull request.
+
    ```
    This pull request (PR) ...
    ```
@@ -199,7 +201,7 @@ _Pull Request #882_
  
 _Files changed_
 
-6. Verify that the list of changed files matches the list in your pull request description.  If necessary, go back and edit the description so it is accurate.  The pull request in this example has two Markdown files and one image.
+6. Verify that the list of changed files matches the list in your pull request description.  If necessary, go back and edit the description so it is accurate. The pull request in this example has two Markdown files and one image.
 
    If the list doesn't match the work that you have done, ask someone on the Docs team for help. It's easy to get mixed up while working on multiple local branches, and it's possible that you made some changes to the wrong branch. Always make sure that GitHub Desktop points to the correct local branch before you edit any files.
 
@@ -259,11 +261,9 @@ _Branch out of date_
 
 6. When all conflicts are corrected, scroll up to the top of the page and click **Mark as resolved**.
 
- 
    _Mark as resolved_
 
 7. To confirm the changes and merge the update into your branch, click **Commit merge**.
- 
 
    _Commit merge_
 
@@ -282,9 +282,9 @@ To put your job in the Jenkins queue for the final check, do the following:
 
 1. In the **Comment** box, enter the following text on a single line and DO NOT press Enter.
 
-```
-running tests
-``
+   ```
+   running tests
+   ```
  
 2. Press **Comment**.
 
@@ -306,7 +306,7 @@ When all checks have passed, you can merge your branch with its base branch and 
 
 3. After the pull request is successfully merged and closed, click **Delete branch** to remove it from the remote server.
  
-  The branch can later be restored, if necessary.
+   The branch can later be restored, if necessary.
  
    _Delete branch_
 
@@ -320,4 +320,4 @@ When all checks have passed, you can merge your branch with its base branch and 
  
 4. When prompted to confirm, click **Delete**.
 
-Congratulations! You're ready to go!
+**Congratulations! You're ready to go!**
