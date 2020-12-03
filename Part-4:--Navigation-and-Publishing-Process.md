@@ -269,4 +269,55 @@ _Branch out of date_
 
 ### Step 6: Complete final checks
 
+The green "Cannot merge" message means that there are some final checks to complete before your approved changes can be merged with the base branch. A green checkmark marks each completed test. The Markdown linting and the Adobe CLS Signed tests complete quickly. However, Jenkins takes a while longer. 
+ 
+   * Lint Code Base
+   * Markdown linting
+   * Adobe CLA Signed
+   * Jenkins
+ 
+_Checks to complete_
+
+To put your job in the Jenkins queue for the final check, do the following:
+
+1. In the **Comment** box, enter the following text on a single line and DO NOT press Enter.
+
+```
+running tests
+``
+ 
+2. Press **Comment**.
+
+   _Running tests_
+
+3. Wait until all checks have passed before continuing.
+ 
+   _All checks passed_
+
 ### Step 7: Merge your branch
+
+When all checks have passed, you can merge your branch with its base branch and publish your updates.
+
+1. Click **Squash and merge**. 
+ 
+   _Merge pull request_
+
+2. When prompted, click **Confirm merge**.
+
+3. After the pull request is successfully merged and closed, click **Delete branch** to remove it from the remote server.
+ 
+  The branch can later be restored, if necessary.
+ 
+   _Delete branch_
+
+**Delete your local branch**
+
+1. To complete the process, return to **GitHub Desktop**.
+
+2. Confirm that GitHub Desktop is pointing to the branch that you want to delete.
+
+3. On the **Branch** menu, click **Delete**.
+ 
+4. When prompted to confirm, click **Delete**.
+
+Congratulations! You're ready to go!
