@@ -41,7 +41,7 @@ As an external contributor, you need to fork the `merchdocs` repository under yo
 
 1. In the upper-right corner, click **Fork**.
 
-   [[/vbe/images/gh-fork.png]]
+   [[/images/vbe-gh-fork.png]]
    _Fork GitHub repository_
 
 1. When asked where to fork the `mechdocs` repository, click the name of your personal GitHub account or organization.
@@ -58,7 +58,7 @@ From your fork, the `merchdocs` repository points to the `master` branch, which 
 
 1. When prompted to confirm, click **Open GitHub Desktop app**. It might take a few minutes to clone the repository.
 
-   [[/vbe/images/gh-clone-open-with-ghd.png]]
+   [[/images/vbe-gh-clone-open-with-ghd.png]]
    _Clone merchdocs repository_
 
 1. On the GitHub Desktop main menu, go to **Repository** > **Repository Settings**.
@@ -67,7 +67,7 @@ From your fork, the `merchdocs` repository points to the `master` branch, which 
 
 1. Verify that your fork is set to **contribute to the parent repository**.
 
- [[/vbe/images/ghd-fork-behavior.png]]
+ [[/images/vbe-ghd-fork-behavior.png]]
    _Fork behavior_
  
 1. Click **Save**.
@@ -80,7 +80,7 @@ As a best practice, your work should be associated with an issue in the Jira DOC
 
 1. In the header of GitHub Desktop, click **Current Branch**. Then in the menu, click **New Branch**.
 
-    [[/vbe/images/ghd-new-branch.png]]
+    [[/images/vbe-ghd-new-branch.png]]
    _New branch_ 
 
 1. Name the branch `my-branch`.  Accept the default option to base the branch on master and click **Create Branch**.
@@ -92,7 +92,7 @@ As a best practice, your work should be associated with an issue in the Jira DOC
    * Click **Open in Visual Studio Code**.
    * Go to **Repository** > **Open in Visual Studio Code**.
 
-    [[/vbe/images/ghd-open-in-vsc.png]]
+    [[/images/vbe-ghd-open-in-vsc.png]]
    _Open in Visual Studio Code_
 
 ### Step 5: Explore the workspace
@@ -105,7 +105,7 @@ Although GitHub Desktop and Visual Studio Code are separate applications, they a
 
 For now, we’ll focus on the Explorer and Editor panes. To learn more about Visual Studio Code, see the VS Code [introductory videos](https://code.visualstudio.com/docs/getstarted/introvideos) and user guide.
 
- [[/vbe/images/vsc-workspace.png]]
+ [[/images/vbe-vsc-workspace.png]]
 _VS Code workspace_
 
 1. If the Terminal pane isn’t visible, choose **Terminal** > **New Terminal** in the main menu at the top of the browser window. If you want to adjust the size of the pane, drag the top border into position.
@@ -132,12 +132,12 @@ The `src` folder contains documentation source files written in the [Markdown](h
    * Heading
    * Links
    
-   [[/vbe/images/vsc-eng-cloud.png]] 
+   [[/images/vbe-vsc-eng-cloud.png]] 
    _engagement-cloud.md_
 
 1. Open the published version of the [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html) topic in a browser, and find the same elements on the web page.
 
-   [[/vbe/images/eng-cloud.png]]
+   [[/images/vbe-eng-cloud.png]]
     _dotdigital Engagement Cloud_
 
 1. Notice the differences and similarities between the path to the Markdown file in the repository and the published web page:
@@ -161,14 +161,14 @@ The `src` folder contains documentation source files written in the [Markdown](h
 
 1. Find the thumbnail in the upper-right corner that shows the current view of the file.
 
-   [[/vbe/images/vsc-preview-icon.png]]
+   [[/images/vbe-vsc-preview-icon.png]]
    _Preview thumbnail and icon_
 
 1. In the header, click the **Preview** icon to split the editor into two different views.
 
    The Preview pane gives you a general idea how the page looks but supports only basic Markdown syntax. The preview is read only, so the text in that pane cannot be edited.  You will learn how to generate a full preview in Part 2 of this tutorial.
 
-   [[/vbe/images/vsc-preview-pane.png]]
+   [[/images/vbe-vsc-preview-pane.png]]
     _Split-screen preview_
 
 1. To close the preview pane, click once in the pane and click the **X** in the tab.
@@ -189,7 +189,7 @@ You’ll find out soon enough if you have a tendency to type extra spaces. Commo
 
 Although this published topic does not have any extra spaces, even one extra space would have thrown an error. Fortunately, most error messages describe the problem and include the line number where the error was encountered.
 
-[[/vbe/images/vsc-inline-spaces.png]]
+[[/images/vbe-vsc-inline-spaces.png]]
  _Find spaces_
 
 ### Step 7: Install Ruby
@@ -218,9 +218,9 @@ Do the following to see if Ruby is currently installed on your system:
 
    You can use this preview to proofread your updates before submitting your work for review.
 
-   [[/vbe/images/user-guide-landing.png]]
+   [[/images/vbe-user-guide-landing.png]]
    _User Guide preview
 
 **Congratulations!**<br /> 
 **One down, three to go!**<br />
-[[/vbe/images/award.png]]
+[[/images/vbe-award.png]]

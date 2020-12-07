@@ -20,7 +20,7 @@ Our documentation has a responsive theme that adjusts to the width of different 
 
    On a desktop device, the main menu appears across the top of the page, and there are three columns of tiles on the landing page.
  
-   [[/vbe/images/user-guide-landing.png]]
+   [[images/vbe-user-guide-landing.png]]
    _Magento User Guide – desktop view_
 
    Although the main menu isn’t available on a tablet or mobile device, the same options are available by clicking the menu button in the upper-left corner.
@@ -31,7 +31,7 @@ Our documentation has a responsive theme that adjusts to the width of different 
 
 1. Reduce the width of the browser window until there is only one column of tiles.  This is how the user guide navigation looks on a mobile device.
 
-   [[/vbe/images/user-guide-mobile-view.png]]
+   [[/images/vbe-user-guide-mobile-view.png]]
    _Magento User Guide – mobile view_
 
 2. Using the mobile view navigation, go to **Configuration Reference** > **Sales**. Then, click **Table of Contents**, and under _Sales_, go to **Payment Methods** > **Recommended Solutions** > **Braintree**.
@@ -40,7 +40,7 @@ Our documentation has a responsive theme that adjusts to the width of different 
 
    In addition to the main menu and sidebar navigation, an "On this page" section appears in the right sidebar with a link to each heading on the page. This additional navigation is generated automatically in desktop view when the viewport is wider than 1200 pixels.
 
-   [[/vbe/images/user-guide-on-this-page.png]]
+   [[/images/vbe-user-guide-on-this-page.png]]
    _“On this page” navigation_
 
 **YML Files**
@@ -54,7 +54,7 @@ The navigation is maintained in YML files that provide the menu options and link
 
 2. **Open** the repository in your external editor, Visual Studio Code.
 
-   [[/vbe/images/ghd-open-in-vsc.png]]
+   [[/images/vbe-ghd-open-in-vsc.png]]
    _Open in Visual Studio Code_
 
 **Configuration Reference navigation**
@@ -70,7 +70,7 @@ The _Configuration Reference_ navigation is located in a single YML file.
    * “Recommended Solutions” on line 116
    * “Braintree” on line 121
 
-   [[/vbe/images/config-ref-yml.png]]
+   [[/images/vbe-config-ref-yml.png]]
    _Configuration Reference navigation_
 
 **User Guide navigation**
@@ -122,7 +122,7 @@ Our GitHub server is an live work environment and is not intended to be used as 
 
 3. When you are ready to publish your local branch to the server, click **Publish your branch**.
 
-   [[/vbe/images/ghd-publish-branch.png]]
+   [[/images/vbe-ghd-publish-branch.png]]
    _Publish your branch_
 
 4. In the main menu, go to **Repository** > **View on GitHub**.
@@ -140,7 +140,7 @@ The pull request is the beginning of your conversation with your review team and
    * If other writers have merged changes to the original branch since your local branch was created, the message “Can’t automatically merge” appears in red. You can go ahead and submit the PR and resolve the differences later.
    * If your local branch is in sync with its base branch, a message in green text indicates that the branch can be merged.
 
-   [[/vbe/images/gh-open-pull-request.png]]  
+   [[/images/vbe-gh-open-pull-request.png]]  
    _Verify base branch_
 
 2. The branch name appears as the default title of the pull request. You can update the title to be more descriptive, if needed.
@@ -185,7 +185,7 @@ It's important to apply correct labels to your PR because they are used to autom
 
 6. Under _Additional information_, enter anything else that you want to share with reviewers.
 
-   [[/vbe/images/gh-pull-request-settings.png]]   
+   [[/images/vbe-gh-pull-request-settings.png]]   
    _Pull request settings_
 
 **Assign Reviewers**
@@ -198,7 +198,7 @@ It's important to apply correct labels to your PR because they are used to autom
 
    You can change the draft back to a pull request when you are ready to start the review process.
 
-   [[/vbe/images/gh-pr-convert-to-draft.png]]   
+   [[/images/vbe-gh-pr-convert-to-draft.png]]   
    _Convert to draft_   
 
 3. Proofread the PR and make any final changes necessary. 
@@ -209,12 +209,12 @@ It's important to apply correct labels to your PR because they are used to autom
 
    To make it easy, copy the URL and paste it in your notes about your project. As a best practice, keep complete notes about each documentation assignment you work on, because you might need to refer to it later.
  
-   [[/vbe/images/gh-pull-request.png]]   
+   [[/images/vbe-gh-pull-request.png]]   
    _Pull Request #882_
 
 6. Reviewers will read your description on the Conversation tab of the pull request, and examine the files that have changed. To view the detail of each change, click the Files changed link.
 
-   [[/vbe/images/gh-files-changed.png]]   
+   [[/images/vbe-gh-files-changed.png]]   
    _Files changed_
 
 7. Verify that the list of changed files matches the list in your pull request description.  If necessary, go back and edit the description so it is accurate. The pull request in this example has two Markdown files and one image.
@@ -235,7 +235,7 @@ The review process is a conversation between you and the reviewer team. A review
 
    A green checkmark appears after the reviewer’s name when your pull request is approved.
  
-  [[/vbe/images/gh-review-approved.png]]
+  [[/images/vbe-gh-review-approved.png]]
   _PR Approved_  
 
 4. When your content passes review, scroll down to the bottom of the _Conversation_ tab to the _Changes approved_ section.
@@ -282,7 +282,7 @@ The green "Cannot merge" message means that there are final checks to complete b
    * Adobe CLA Signed
    * Jenkins
  
-[[/vbe/images/checks-to-complete.png]]
+[[/images/vbe-checks-to-complete.png]]
 _Checks to complete_
 
 To put your job in the Jenkins queue for the final check, do the following:
@@ -294,12 +294,12 @@ To put your job in the Jenkins queue for the final check, do the following:
  
 2. Press **Comment**.
 
-   [[/vbe/images/running-tests.png]]
+   [[/images/vbe-running-tests.png]]
    _Running tests_
 
 3. Wait until all checks have pass before continuing.
  
-   [[/vbe/images/all-checks-passed.png]] 
+   [[/images/vbe-all-checks-passed.png]] 
    _All checks passed_
 
 ### Step 7: Merge your branch
@@ -311,7 +311,7 @@ When all checks have passed, you can merge your branch with its base branch and 
 
 1. Click **Squash and merge**. 
  
-   [[/vbe/images/merge-commit.png]] 
+   [[/images/vbe-merge-commit.png]] 
    _Merge pull request_
 
 2. When prompted, click **Confirm merge**.
@@ -320,7 +320,7 @@ When all checks have passed, you can merge your branch with its base branch and 
  
    The branch can later be restored, if necessary.
  
-    [[/vbe/images/delete-branch.png]] 
+    [[/images/vbe-delete-branch.png]] 
    _Delete branch_
 
 **Delete your local branch**
@@ -335,4 +335,4 @@ When all checks have passed, you can merge your branch with its base branch and 
 
 **Bravo!**<br /> 
 **You're good to go!**<br />
-[[/vbe/images/award.png]] [[/vbe/images/award.png]] [[/vbe/images/award.png]] [[/vbe/images/award.png]] 
+[[/images/vbe-award.png]] [[/images/vbe-award.png]] [[/images/vbe-award.png]] [[/images/vbe-award.png]] 

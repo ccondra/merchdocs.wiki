@@ -30,7 +30,7 @@ Sometimes after you create a branch, you’ll wish that you had given it a diffe
 
 1. **Open** the repository in your external editor, Visual Studio Code.
 
-   [[/vbe/images/ghd-open-in-vsc.png]]
+   [[/images/vbe-ghd-open-in-vsc.png]]
    _Open in Visual Studio Code_
 
 2. In the Explorer pane on the left, navigate to the `src/payment/` folder.
@@ -53,7 +53,7 @@ Pay attention that the indentation is correct, so the numbering sequence continu
 2. Notice that under Step 1, the instruction isn’t numbered.
    If there’s only one step in a section, there’s no need to number the single step.
 
-   [[/vbe/images/vsc-numbered-list.png]]
+   [[/images/vbe-vsc-numbered-list.png]]
    _Numbered instructions_
 
 **Text Formatting Conventions**
@@ -76,7 +76,7 @@ Most, if not all, of the screenshots in your instructions will be captured from 
 
 1. Scroll down and click the first image in the topic to zoom in for a closer view.
 
-   [[/vbe/images/image-zoom.png]]
+   [[/images/vbe-image-zoom.png]]
    _Image zoom_
 
 1. Return to the editor and find the code for this image.
@@ -138,7 +138,7 @@ To search for all files that use a specific image, do the following:
 
    Each occurrence of the file name is highlighted in the code.
 
-   [[/vbe/images/vsc-search-image-filename.png]]
+   [[/images/vbe-vsc-search-image-filename.png]]
    _Search for image_
 
 1. Update all references to the file as needed.
@@ -165,7 +165,7 @@ To save space on the server, all images should be optimized before they are comm
    ```
    The Terminal pane output lists each image file optimized, and the percentage of file size reduced.  The image file in this example was optimized by 28.82 %.
 
-   [[/vbe/images/vsc-terminal-optimize-images.png]]
+   [[/images/vbe-vsc-terminal-optimize-images.png]]
    _Optimize images_
  
 4. In the terminal pane, enter the `rake` command to generate a preview of your branch.
@@ -191,7 +191,7 @@ Do the following to commit your updates to your local repository.
 
    In this example, one image file was updated and overwritten. The pane on the left shows the original image (which was deleted) and the new image (which was added).
 
-      [[/vbe/images/ghd-commit-updated-image.png]]
+      [[/images/vbe-ghd-commit-updated-image.png]]
       _Check in your work_
 
 2. For each file, do the following:
@@ -212,7 +212,7 @@ Tables are used primarily for field descriptions in the _Magento User Guide_ and
 
 2. Scroll through the topic to become familiar with the layout.
 
-   [[/vbe/images/basic-braintree-settings.png]]
+   [[/images/vbe-basic-braintree-settings.png]]
    _Basic Braintree Settings_
 
 3. Return to the editor. Then in the Explorer pane, navigate to the `src/configuration` directory.
@@ -227,7 +227,7 @@ The file structure follows the basic organization of the Magento Admin Configura
    * Screenshot
    * Table
 
-  [[/vbe/images/vsc-braintree-config.png]]
+  [[/images/vbe-vsc-braintree-config.png]]
    _braintree.md_
  
 **Creating tables**
@@ -271,7 +271,7 @@ When there are multiple tables on a page, the text in the first column might wra
    {: .fields-table }
    ```
 
-   [[/vbe/images/vsc-table-style.png]]
+   [[/images/vbe-vsc-table-style.png]]
    _Table style script_
 
 3. **Save** the file.
@@ -299,4 +299,4 @@ As a best practice, you should commit your work to your local branch at the end 
 
 **Congratulations!**<br /> 
 **Three down, one to go!**<br />
-[[/vbe/images/award.png]] [[/vbe/images/award.png]] [[/vbe/images/award.png]] 
+[[/images/vbe-award.png]] [[/images/vbe-award.png]] [[/images/vbe-award.png]] 

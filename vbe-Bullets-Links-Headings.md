@@ -19,10 +19,10 @@ Step 9: [Commit your changes](#step-9-commit-your-changes)<br />
 
 The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html) topic has two different types of bulleted lists. The first is a standard bulleted list with links, and the second is styled with an image and two levels of indentation.
 
-[[/vbe/images/bulleted-list-standard.png]]
+[[/images/vbe-bulleted-list-standard.png]]
 _Standard bulleted list_
 
-[[/vbe/images/bulleted-list-styled.png]]
+[[/images/vbe-bulleted-list-styled.png]]
 _Styled bulleted list_
 
 ```
@@ -220,7 +220,7 @@ It's time to get out your feather duster! Our implementation of Markdown is gove
    ```
 3. If issues are found, see if you can fix them and try again.
 
-   [[/vbe/images/vsc-rake-check.png]]
+   [[/images/vbe-vsc-rake-check.png]]
    _rake check_
 
 4. When your Markdown code passes the check, enter the following command in the terminal pane to generate a preview.
@@ -245,7 +245,7 @@ As a best practice, you should commit your work to your local branch at the end 
 
 1. Return to **GitHub Desktop**.<br />The pane on the left lists each file that has been changed. The pane on the right highlights the lines with new content in green. The old version of any content that has been edited or deleted is shaded pink.
 
-   [[/vbe/images/ghd-commit-changes.png]]   
+   [[/images/vbe-ghd-commit-changes.png]]   
    _Commit Changes_
 
 2. On the _Changes_ tab, the checkbox of each changed file is selected by default. If multiple files have changes, you can select one file at a time and enter a different description for each.
@@ -260,4 +260,4 @@ As a best practice, you should commit your work to your local branch at the end 
 
 **Congratulations!**<br /> 
 **Two down, two to go!**<br />
-[[/vbe/images/award.png]] [[/vbe/images/award.png]] 
+[[/images/vbe-award.png]] [[/images/vbe-award.png]] 
