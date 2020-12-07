@@ -1,3 +1,5 @@
+Part-2: Bullets, Links, and Headings
+
 The `merchdocs` and `devdocs` repositories evolved separately and have different levels of complexity. Although they are similar, sometimes there's a slight difference in syntax and rules.  We make note whenever the requirements differ between the two. 
 
 ## Contents
@@ -17,6 +19,12 @@ Step 9: [Commit your changes](#step-9-commit-your-changes)<br />
 
 The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html) topic has two different types of bulleted lists. The first is a standard bulleted list with links, and the second is styled with an image and two levels of indentation.
 
+[[/vbe/images/bulleted-list-standard.png]]
+_Standard bulleted list_
+
+[[/vbe/images/bulleted-list-styled.png]]
+_Styled bulleted list_
+
 ```
 - [Chat with customers]({% link marketing/dotdigital/chat.md %})
 - [Customize email campaigns][2]
@@ -26,9 +34,10 @@ The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/
 - [Schedule campaigns][6]
 - [Generate reports]({% link reports/customer-engagement.md %})
 ```
-
 1. From GitHub Desktop, open your branch in the editor.
+
 1. In the Explorer pane on the left, find the `marketing/dotdigital1 folder and open the `engagement-cloud.md` file.
+
 1. Find the following code for the standard bulleted list.<br />The `{:.fix}` directive references a CSS style that replaces the default bullet with an inline image.
 
    ```
@@ -40,7 +49,6 @@ The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/
      - Abandoned cart program listing includes those with a status of ‘Draft’ or ‘Deactivated’
      - Content security policy allowlist includes specific dotdigital domains.
    ```
-
    In the `merchdocs` implementation of Markdown, a hyphen followed by one space represents a bullet. However, when working in the `devdocs` repository, a bullet must be followed by two spaces. In fact, `merchdocs` also accepts a double space after a bullet, as long as the same spacing is used for all bullets in the topic.
 
    Another rule about bulleted (unordered) lists is that there must be a blank line before and after the list.  Each bullet at the root level starts at the beginning of the line. Thereafter, bulleted lists can be nested in any type of list. In the published topic, the bullet style changes from solid to open circle, and then to a square, depending on the indentation level. 
@@ -61,7 +69,6 @@ In the `devdocs` repository, the following format is required to create a relati
    ```
    [link text ]({{ site.baseurl }}/path/filename.md)
    ```
-
 ### Step 3: [Absolute links](#step-3-absolute-links)
 
 Absolute links are typically used for links with addresses outside the repository. The linked text is enclosed in square brackets, and the full URL is enclosed in parentheses. By default, absolute links open in a new browser window or tab and have a small arrow icon after the link.
@@ -71,13 +78,11 @@ The building blocks for an absolute link are simple:
    ```
    [link text](url)
    ```
-
 Here’s how an absolute link looks in Markdown:
 
    ```
    [Adobe](https://www.adobe.com/)
    ```
-
 ### Step 4: [Reference links](#step-4-reference-links)
 
 A reference link uses a placeholder for the URL, and then refers to the full URL that is listed at the bottom of the section or topic. The list of reference URLs appears in the Markdown, but is not included when the page is rendered as HTML. Reference links are the preferred link format because they are easy to read and can be used multiple times in a topic.
@@ -89,7 +94,6 @@ In the list of references at the bottom of the topic, each item begins with the 
    ```
    [label]: full_URL
    ```
-
 The best way to show the value of reference links is to use them in a paragraph.
 
 1. Copy and paste the following sentence to your Markdown file.
@@ -110,7 +114,6 @@ The best way to show the value of reference links is to use them in a paragraph.
    Engagement Cloud gives you the ability to add [logic], [automate], and [schedule] campaigns to produce professional, personalized 
    communications. 
    ```
- 
 You can see how easy these links are to read.
 
 ### Step 5: [Redirects](#step-5-redirects)
@@ -126,7 +129,6 @@ Redirects are necessary whenever a topic is removed, moved, or renamed. A client
     /marketing/engagement-cloud.html
    ---
    ```
-
 2. If need help with redirects, don't hesitate to reach out to one of our team members for help.
 
 ### Step 6: [Heading levels](#step-6-heading-levels)
@@ -161,7 +163,6 @@ Anchors can also be explicitly declared and placed at specific places on the pag
    ```
    {: #my-anchor}
    ```
- 
 A link to the anchor can be placed inline with other text, or on a separate line. The linked text is enclosed in square brackets, followed by an open parenthesis, hash sign (#) and` anchor-id, followed by a closed parenthesis.
 
    ```
@@ -217,15 +218,16 @@ It's time to get out your feather duster! Our implementation of Markdown is gove
    src/tutorial.md:43: MD009 Trailing spaces
    src/tutorial.md:55: MD012 Multiple consecutive blank lines
    ```
- 
 3. If issues are found, see if you can fix them and try again.
+
+   [[/vbe/images/vsc-rake-check.png]]
+   _rake check_
 
 4. When your Markdown code passes the check, enter the following command in the terminal pane to generate a preview.
 
    ```
    rake
    ```
- 
 5. If you get an error, scroll up in the terminal window and look for a red error message that indicates where the error occurred. Then, try to fix the error and try again.
 
 6. To display more detailed information, add a trace to the command, as follows:
@@ -233,7 +235,6 @@ It's time to get out your feather duster! Our implementation of Markdown is gove
    ```
    rake --trace
    ```
-
 7. When the preview of the Magento User Guide appears, go to **Marketing** > **Communications**.<br />This output was generated from your local repository.  Notice that the URL in the address bar includes the IP address of your local computer, rather than the user guide at `docs.magento.com`.
 
 8. After you have examined your work, return to the editor and close the Markdown file.
@@ -243,6 +244,9 @@ It's time to get out your feather duster! Our implementation of Markdown is gove
 As a best practice, you should commit your work to your local branch at the end of each day.
 
 1. Return to **GitHub Desktop**.<br />The pane on the left lists each file that has been changed. The pane on the right highlights the lines with new content in green. The old version of any content that has been edited or deleted is shaded pink.
+
+   [[/vbe/images/ghd-commit-changes.png]]   
+   _Commit Changes_
 
 2. On the _Changes_ tab, the checkbox of each changed file is selected by default. If multiple files have changes, you can select one file at a time and enter a different description for each.
 
@@ -254,4 +258,6 @@ As a best practice, you should commit your work to your local branch at the end 
 
 6. When you are ready, click **Commit to my-branch**.
 
-**Congratulations! Two down, two to go!**
+**Congratulations!**<br /> 
+**Two down, two to go!**<br />
+[[/vbe/images/award.png]] [[/vbe/images/award.png]] 
