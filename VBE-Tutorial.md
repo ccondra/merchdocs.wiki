@@ -8,8 +8,8 @@ Beyond the basics, this tutorial covers best practices, conventions, and procedu
 
 Part 1: [Get Started with GitHub Desktop](Get-Started-with-GitHub-Desktop)
 
-Part 2: [Bullets, Links, and Headings](https://github.com/ccondra/merchdocs/wiki/vbe-Bullets-Links-Headings)
+Part 2: [Bullets, Links, and Headings](Bullets-Links-Headings)
 
-Part 3: [Images, Numbered Lists, and Tables](https://github.com/ccondra/merchdocs/wiki/vbe-Images-Numbered-Lists-Tables)
+Part 3: [Images, Numbered Lists, and Tables](Images-Numbered-Lists-Tables)
 
-Part 4: [Navigation and Publishing Process](https://github.com/ccondra/merchdocs/wiki/vbe-Navigation-Publishing)
+Part 4: [Navigation and Publishing Process](Navigation-Publishing)
