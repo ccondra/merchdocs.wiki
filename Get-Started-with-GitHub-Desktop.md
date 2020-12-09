@@ -179,14 +179,14 @@ One of the first things you will learn as you work with Markdown is that extra i
 
 1. Enter a blank space in the **Find** box to highlight all spaces in the file.
 
+   [[/images/vbe-vsc-inline-spaces.png]]
+   _Find spaces_
+
 1. Make any corrections necessary.
 
    You’ll find out soon enough if you have a tendency to type extra spaces. Common places to check are the end of a line after a period, and at the beginning of a blank line.
 
    Although this published topic does not have any extra spaces, even one extra space would have caused an error. Fortunately, most error messages describe the problem and include the line number where the error was encountered.
-
-[[/images/vbe-vsc-inline-spaces.png]]
- _Find spaces_
 
 ### Step 7: Install Ruby
 
