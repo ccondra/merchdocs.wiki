@@ -6,7 +6,7 @@ Beyond the basics, this tutorial covers best practices, conventions, and procedu
 
 ## Contents
 
-Part 1: [Get Started with GitHub Desktop](https://github.com/ccondra/merchdocs/wiki/vbe-Get-Started-with-GitHub-Desktop.md)
+Part 1: [Get Started with GitHub Desktop](Get-Started-with-GitHub-Desktop)
 
 Part 2: [Bullets, Links, and Headings](https://github.com/ccondra/merchdocs/wiki/vbe-Bullets-Links-Headings.md)
 
