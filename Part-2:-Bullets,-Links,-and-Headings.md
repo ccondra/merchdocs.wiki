@@ -1,4 +1,3 @@
-Part-2: Bullets, Links, and Headings
 
 The `merchdocs` and `devdocs` repositories evolved separately and have different levels of complexity. Although they are similar, sometimes there's a slight difference in syntax and rules.  We make note whenever the requirements differ between the two. 
 
