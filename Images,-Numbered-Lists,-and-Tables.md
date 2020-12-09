@@ -294,5 +294,7 @@ As a best practice, you should commit your work to your local branch at the end 
 
 4. When you are ready, click **Commit to tutorial**.
 
-**Congratulations! Three down, one to go!**<br />
+***
+
+**Congratulations!** Go to Part 4<br />
 [[/images/vbe-award.png]] [[/images/vbe-award.png]] [[/images/vbe-award.png]] 
