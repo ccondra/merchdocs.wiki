@@ -18,21 +18,21 @@ The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/
 [[/images/vbe-bulleted-list-standard.png]]
 _Bulleted list_
 
-1. From GitHub Desktop, open your branch in the editor.
+1. From **GitHub Desktop**, open your branch in the editor.
 
 1. In the Explorer pane on the left, find the `marketing/dotdigital` folder and open the `engagement-cloud.md` file.
 
 1. Find the following code for the bulleted list.<br />
 
-```
-- [Chat with customers]({% link marketing/dotdigital/chat.md %})
-- [Customize email campaigns][2]
-- [Import contacts][3]
-- [Add logic][4]
-- [Automate campaigns][5]
-- [Schedule campaigns][6]
-- [Generate reports]({% link reports/customer-engagement.md %})
-```
+   ```
+   - [Chat with customers]({% link marketing/dotdigital/chat.md %})
+   - [Customize email campaigns][2]
+   - [Import contacts][3]
+   - [Add logic][4]
+   - [Automate campaigns][5]
+   - [Schedule campaigns][6]
+   - [Generate reports]({% link reports/customer-engagement.md %})
+   ```
    In the `merchdocs` implementation of Markdown, a hyphen followed by one space represents a bullet. However, when working in the `devdocs` repository, a bullet must be followed by two spaces. In fact, `merchdocs` also accepts a double space after a bullet, as long as the same spacing is used for all bullets in the topic.
 
    Another rule about bulleted (unordered) lists is that there must be a blank line before and after the list. Each bullet at the root level starts at the beginning of the line. Thereafter, bulleted lists can be nested in any type of list. In the published topic, the bullet style changes from solid to open circle, and then to a square, depending on the indentation level. 
