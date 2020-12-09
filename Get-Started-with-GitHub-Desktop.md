@@ -1,4 +1,4 @@
-## Contents
+## Part 1: Contents
 
 Step 1: [Start with the right tools](#step-1-start-with-the-right-tools)<br />
 Step 2: [Create a fork](#step-2-create-a-fork)<br />
