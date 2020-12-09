@@ -72,7 +72,7 @@ From your fork, the `merchdocs` repository points to the `master` branch, which 
 
 ### Step 4: Create a branch
 
-Rather than risk working in the `master` branch, your work will always take place in a separate branch that might be based on the `master` branch. If your updates are part of a specific release, your working branch will be based on the release development branch rather than master. For example, the `2.4.x-develop` branch contains updates that will be merged with the `master` branch at the time of release.
+Rather than risk working in the `master` branch, your work will always take place in a separate branch that might be based on the `master` branch. If your updates are part of a specific release, your working branch will be based on the release development branch rather than `master`. For example, the `2.4.x-develop` branch contains updates that will be merged with the `master` branch at the time of release.
 
 As a best practice, your work should be associated with an issue in the Jira DOC or GitHub project. The issue might be a request to document a new feature, process or UI change, to clarify instructions, or correct an error. Usually a separate branch is created for each issue.  When you create a working branch for an issue, include the issue number in the branch name for reference, if possible. After your updates pass review, they are merged into the `master` branch and published, and your temporary working branch deleted.
 
