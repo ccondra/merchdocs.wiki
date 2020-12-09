@@ -52,7 +52,7 @@ As an external contributor, you need to fork the `merchdocs` repository under yo
  
 ### Step 3: Clone the repository
 
-From your fork, the `merchdocs` repository points to the `master` branch, which contains content that is currently in production. In this step, you will create an exact copy of the 'merchdocs' repository to your local computer.
+From your fork, the `merchdocs` repository points to the `master` branch, which contains content that is currently in production. In this step, you will create an exact copy of the `merchdocs` repository to your local computer.
  
 1. To clone the `merchdocs` repository, click the green **Code** button. Then click **Open with GitHub Desktop**.
 
