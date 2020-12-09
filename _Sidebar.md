@@ -5,7 +5,7 @@
 * [Branches to PRs](Branches-to-PRs)
 * [Testing](Testing)
 * [Troubleshooting](Troubleshooting)
-* [VBE Tutorial](https://github.com/ccondra/merchdocs/wiki/VBE-Tutorial)
+* [VBE Tutorial](VBE-Tutorial)
 ***
 ### Projects
 * [MerchDocs Backlog](https://github.com/ccondra/merchdocs/wiki/MerchDocs-Issues-Backlog)
