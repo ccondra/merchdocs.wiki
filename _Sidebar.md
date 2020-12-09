@@ -1,10 +1,10 @@
 ### Contribution Guide
 
-* [Become a Contributor](https://github.com/ccondra/merchdocs/wiki/Become-a-Contributor)
-* [Writing Content](https://github.com/ccondra/merchdocs/wiki/Writing-Content)
-* [Branches to PRs](https://github.com/ccondra/merchdocs/wiki/Branches-to-PRs)
-* [Testing](https://github.com/ccondra/merchdocs/wiki/Testing)
-* [Troubleshooting](https://github.com/ccondra/merchdocs/wiki/Troubleshooting)
+* [Become a Contributor](Become-a-Contributor)
+* [Writing Content](Writing-Content)
+* [Branches to PRs](Branches-to-PRs)
+* [Testing](Testing)
+* [Troubleshooting](Troubleshooting)
 * [VBE Tutorial](https://github.com/ccondra/merchdocs/wiki/VBE-Tutorial)
 ***
 ### Projects
