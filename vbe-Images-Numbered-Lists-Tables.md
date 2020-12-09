@@ -145,10 +145,7 @@ To search for all files that use a specific image, do the following:
 
 2. **Save** each edited Markdown file.
 
-3. It is now safe to delete the original file. In your file system, navigate to the `src/images` folder in your cloned repository and delete the file.
-
-   * On a Mac, use Finder.
-   * On a PC, use Explorer.
+3. It is now safe to delete the original file. Navigate to the `src/images` folder in your local repository and delete the file.
 
 **Optimize all images**
 
