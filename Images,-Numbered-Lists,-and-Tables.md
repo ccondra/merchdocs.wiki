@@ -297,4 +297,4 @@ As a best practice, you should commit your work to your local branch at the end 
 ***
 
 **Congratulations!**<br />
-[[/images/vbe-award.png]] [[/images/vbe-award.png]] [[/images/vbe-award.png]] ** Go to [Part 4](Navigation-and-Publishing-Process)**
+[[/images/vbe-award.png]] [[/images/vbe-award.png]] [[/images/vbe-award.png]] **Go to [Part 4](Navigation-and-Publishing-Process)**
