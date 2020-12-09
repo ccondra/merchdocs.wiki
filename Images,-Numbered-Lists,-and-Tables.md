@@ -1,5 +1,3 @@
-Part 3: Images, Numbered Lists, and Tables
-
 ## Contents
 
 Step 1: [Naming conventions](step-1-naming-conventions)<br />
