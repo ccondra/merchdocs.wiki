@@ -96,7 +96,7 @@ The best way to show the value of reference links is to use them in a paragraph.
    Engagement Cloud gives you the ability to add [logic], [automate], and [schedule] campaigns to produce professional, personalized 
    communications. 
    ```
-You can see how easy these links are to read.
+   You can see how easy these links are to read.
 
 ### Step 5: [Redirects](#step-5-redirects)
 
