@@ -93,7 +93,7 @@ The following components define each entry in a YML file. Indentation controls t
 ```
 -  label:	  (The text that appears in the navigation.)
    url:  	  (Relative link to the published HTML file.)
-   children:  (If applicable, identifies the next entries as subtopics.)
+   children:      (If applicable, identifies the next entries as subtopics.)
 ```
 
 ### Step 2: Commit your branch
