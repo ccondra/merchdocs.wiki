@@ -12,4 +12,4 @@ Part 2: [Bullets, Links, and Headings](Bullets,-Links,-and-Headings)
 
 Part 3: [Images, Numbered Lists, and Tables](Images,-Numbered-Lists,-and-Tables)
 
-Part 4: [Navigation and Publishing Process](Navigation-Publishing)
+Part 4: [Navigation and Publishing Process](Navigation-and-Publishing-Process)
