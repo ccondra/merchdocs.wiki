@@ -10,6 +10,6 @@ Part 1: [Get Started with GitHub Desktop](Get-Started-with-GitHub-Desktop)
 
 Part 2: [Bullets, Links, and Headings](Bullets,-Links,-and-Headings)
 
-Part 3: [Images, Numbered Lists, and Tables](Images-Numbered-Lists-Tables)
+Part 3: [Images, Numbered Lists, and Tables](Images,-Numbered-Lists,-and-Tables)
 
 Part 4: [Navigation and Publishing Process](Navigation-Publishing)
