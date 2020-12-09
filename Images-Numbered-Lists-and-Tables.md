@@ -70,12 +70,9 @@ Find an example of each of the following text formatting conventions in this top
 
 Most, if not all, of the screenshots in your instructions will be captured from the Configuration section of the Magento Admin.  The Configuration Reference is a distinct section of the user guide that has screenshots and field definitions for every configuration setting.
 
-1. Open the published version of the Braintree topic in your browser.
+1. Open the published version of the [Braintree](https://docs.magento.com/user-guide/payment/braintree.html) topic in your browser.
 
 1. Scroll down and click the first image in the topic to zoom in for a closer view.
-
-   [[/images/vbe-image-zoom.png]]
-   _Image zoom_
 
 1. Return to the editor and find the code for this image.
 
