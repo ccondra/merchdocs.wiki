@@ -1,7 +1,7 @@
 
 The `merchdocs` and `devdocs` repositories evolved separately and have different levels of complexity. Although they are similar, sometimes there's a slight difference in syntax and rules.  We make note whenever the requirements differ between the two. 
 
-## Contents
+## Part 2: Contents
 Step 1: [Bulleted lists](#step-1-bulleted-lists)<br />
 Step 2: [Relative links](#step-2-relative-links)<br />
 Step 3: [Absolute links](#step-3-absolute-links)<br />
