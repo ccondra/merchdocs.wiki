@@ -1,6 +1,6 @@
 The _Magento User Guide_ walks merchants through the onboarding process for each bundled extension. In addition, there is at least one topic in the _Configuration Reference_ with screenshots and field descriptions for each configuration section that is related to the extension. After explaining the initial onboarding and configuration process, the _User Guide_ links to the extension vendor site for further documentation.
 
-This series of tutorials is designed to help vendors of bundled extensions (VBEs) manage their documentation in the `merchdocs` repository using GitHub Desktop, Visual Studio Code, and Markdown. The instructions are written so that even team members without previous experience can keep the documentation up to date. 
+This series of tutorials is designed to help vendors of bundled extensions (VBEs) manage their documentation in the `merchdocs` repository using GitHub Desktop, Visual Studio Code, and Markdown. The instructions are written so that even team members without previous experience can keep the documentation up to date. The `merchdocs` and `devdocs` repositories evolved separately and have different levels of complexity. Although they are similar, sometimes there's a slight difference in syntax and rules.  We make note whenever the requirements differ between the two. 
 
 Beyond the basics, this tutorial covers best practices, conventions, and procedures that everyone who works in the `merchdocs` repository needs to know.
 
