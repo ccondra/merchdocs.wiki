@@ -18,7 +18,7 @@ Step 8: [Generate a preview](#step-8-generate-a-preview)<br />
 1. Before you begin, download and install the following software:
  
    * [GitHub Desktop](https://desktop.github.com/)
-   * [Visual Studio Code](https://code.visualstudio.com/download))
+   * [Visual Studio Code](https://code.visualstudio.com/download)
    * [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) (optional)
 
 1. If necessary, open a [GitHub](https://github.com/) account.
