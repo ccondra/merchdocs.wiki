@@ -221,6 +221,5 @@ Do the following to see if Ruby is currently installed on your system:
    [[/images/vbe-user-guide-landing.png]]
    _User Guide preview
 
-**Congratulations!**<br /> 
-**One down, three to go!**<br />
+**Congratulations! One down, three to go!**<br />
 [[/images/vbe-award.png]]
