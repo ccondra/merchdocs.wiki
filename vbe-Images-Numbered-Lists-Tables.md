@@ -126,7 +126,7 @@ To group all configuration screenshots together, each image filename begins with
 
 **Renaming Images**
 
-When you update an existing image, you can simply write over the original file.  However, if the interface has changed significantly, the original file name might no longer apply. In such a case, you can save the image by a new file name and delete the old image file from your local directory. Before deleting the file, always search to see if it is used anywhere else in the documentation so you can update all image links with the new file name.
+When you update an existing image, you can simply write over the original file.  However, if the interface has changed significantly, the original file name might no longer apply. In such a case, you can save the image by a new file name and delete the old image file from your local repository. Before deleting the file, always search to see if it is used anywhere else in the documentation so you can update all image links with the new file name.
  
 To search for all files that use a specific image, do the following:
 
