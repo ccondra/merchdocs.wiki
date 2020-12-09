@@ -63,7 +63,7 @@ From your fork, the `merchdocs` repository points to the `master` branch, which 
 
 1. On the GitHub Desktop main menu, go to **Repository** > **Repository Settings**.
 
-1. In the left panel, choose **Fork Behavior**.
+1. In the left panel, click **Fork Behavior**.
 
 1. Verify that your fork is set to **contribute to the parent repository**.
 
