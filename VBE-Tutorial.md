@@ -4,7 +4,7 @@ This series of tutorials is designed to help vendors of bundled extensions (VBEs
 
 A note for those who also work in the `devdocs` repository: The `merchdocs` and `devdocs` repositories evolved separately and have different levels of complexity. Although they are similar, sometimes there's a slight difference in syntax and rules.  We make note whenever the requirements differ between the two. 
 
-Beyond the basics, this tutorial covers best practices, conventions, and procedures that everyone who works in the `merchdocs` repository needs to know.
+In addition to the basics, this tutorial covers best practices, conventions, and procedures that everyone who works in the `merchdocs` repository needs to know.
 
 ## Contents
 
