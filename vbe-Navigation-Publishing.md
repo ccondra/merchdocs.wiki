@@ -217,7 +217,7 @@ It's important to apply correct labels to your PR because they are used to autom
    [[/images/vbe-gh-files-changed.png]]   
    _Files changed_
 
-7. Verify that the list of changed files matches the list in your pull request description.  If necessary, go back and edit the description so it is accurate. The pull request in this example has two Markdown files and one image.
+7. Verify that the list of changed files matches the list in your pull request description. If necessary, go back and edit the description so it is accurate. The pull request in this example has two Markdown files and one image.
 
    If the list doesn't match the work that you have done, ask someone on the Docs team for help. It's easy to get mixed up while working on multiple local branches, and it's possible that you made some changes to the wrong branch. Always make sure that GitHub Desktop points to the correct local branch before you edit any files.
 
