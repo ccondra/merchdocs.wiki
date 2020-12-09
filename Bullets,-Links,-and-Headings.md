@@ -257,5 +257,7 @@ As a best practice, you should commit your work to your local branch at the end 
 
 6. When you are ready, click **Commit to my-branch**.
 
+***
+
 **Congratulations! Two down, two to go!**<br />
 [[/images/vbe-award.png]] [[/images/vbe-award.png]] 
