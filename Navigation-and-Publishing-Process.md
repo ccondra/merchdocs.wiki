@@ -1,4 +1,4 @@
-## Part 4 Contents
+## Part 4: Contents
 
 Step 1: [Navigation](#step-1-navigation)<br />
 Step 2: [Commit your branch](#step-2-commit-your-branch)<br />
