@@ -16,7 +16,7 @@ Step 9: [Commit your changes](#step-9-commit-your-changes)<br />
 The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html) topic has an introductory paragraph and a standard bulleted list with links.
 
 [[/images/vbe-bulleted-list-standard.png]]
-_Standard bulleted list_
+_Bulleted list_
 
 1. From GitHub Desktop, open your branch in the editor.
 
