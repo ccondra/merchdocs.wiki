@@ -1,4 +1,4 @@
-## Contents
+## Part 3: Contents
 
 Step 1: [Naming conventions](step-1-naming-conventions)<br />
 Step 2: [Numbered lists](step-2-numbered-lists)<br />
