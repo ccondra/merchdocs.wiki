@@ -243,5 +243,4 @@ As a best practice, you should commit your work to your local branch at the end 
 ***
 
 **Congratulations! Two down, two to go!**<br />
-[[/images/vbe-award.png]] [[/images/vbe-award.png]]<br />
-**Go to [Part 3](Images-Numbered-Lists-and-Tables)**
+[[/images/vbe-award.png]] [[/images/vbe-award.png]] **Go to [Part 3](Images-Numbered-Lists-and-Tables)**
