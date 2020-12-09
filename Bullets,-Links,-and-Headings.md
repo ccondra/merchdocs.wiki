@@ -13,7 +13,7 @@ Step 9: [Commit your changes](#step-9-commit-your-changes)<br />
 
 ### Step 1: Bulleted lists
 
-The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html) topic has two different types of bulleted lists. The first is a standard bulleted list with links, and the second is styled with an image and two levels of indentation.
+The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html) topic has an introductory paragraph and a standard bulleted list with links.
 
 [[/images/vbe-bulleted-list-standard.png]]
 _Standard bulleted list_
@@ -22,7 +22,7 @@ _Standard bulleted list_
 
 1. In the Explorer pane on the left, find the `marketing/dotdigital` folder and open the `engagement-cloud.md` file.
 
-1. Find the following code for the standard bulleted list.<br />
+1. Find the following code for the bulleted list.<br />
 
 ```
 - [Chat with customers]({% link marketing/dotdigital/chat.md %})
@@ -39,7 +39,7 @@ _Standard bulleted list_
 
 ### Step 2: [Relative links](#step-2-relative-links)
 
-Take a closer look at the links in the standard bulleted list. The first and last bullets are relative links to topics in the `merchdocs` repository. The link text is enclosed in square brackets, and the URL is enclosed in parentheses. For a relative link, the URL and path is enclosed with matching curly braces and percent signs. The word `link` is placeholder for the base URL, followed by a blank space and relative path to the file. The path for all relative links is described in relation to its position from the top of the `src` folder.
+Take a closer look at the links in the bulleted list. The first and last bullets are relative links to topics in the `merchdocs` repository. The link text is enclosed in square brackets, and the URL is enclosed in parentheses. For a relative link, the URL and path is enclosed with matching curly braces and percent signs. The word `link` is placeholder for the base URL, followed by a blank space and relative path to the file. The path for all relative links is described in relation to its position from the top of the `src` folder.
 
 The following code creates a relative link to another file in the `merchdocs` repository.
 
