@@ -331,6 +331,7 @@ When all checks have passed, you can merge your branch with its base branch and 
  
 4. When prompted to confirm, click **Delete**.
 
+***
 
 **Bravo! You're good to go!**<br />
 [[/images/vbe-award.png]] [[/images/vbe-award.png]] [[/images/vbe-award.png]] [[/images/vbe-award.png]] 
