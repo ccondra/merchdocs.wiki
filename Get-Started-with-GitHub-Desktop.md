@@ -72,16 +72,16 @@ From your fork, the `merchdocs` repository points to the `master` branch, which 
 
 ### Step 4: Create a branch
 
-Rather than risk working in the master branch, your routine work will always take place in a separate branch that is usually based on the master branch. However, if your updates are scheduled to go live as part of a specific release, your working branch will be based on the release development branch rather than master. For example, the 2.4.x-develop branch contains updates to be merged with the master branch at the time of release.
- 
-As a best practice, your work should be associated with an issue in the Jira DOC or GitHub project. The issue might be a request to document a new feature, process or UI change, to clarify instructions or correct an error. Usually a separate branch is created for each issue.  When you create a working branch for an issue, include the issue number in the branch name for reference. After your updates pass review, they are merged into the master branch and published, and your temporary working branch deleted.
+Rather than risk working in the `master` branch, your work will always take place in a separate branch that might be based on the `master` branch. If your updates are part of a specific release, your working branch will be based on the release development branch rather than master. For example, the `2.4.x-develop` branch contains updates that will be merged with the `master` branch at the time of release.
+
+As a best practice, your work should be associated with an issue in the Jira DOC or GitHub project. The issue might be a request to document a new feature, process or UI change, to clarify instructions, or correct an error. Usually a separate branch is created for each issue.  When you create a working branch for an issue, include the issue number in the branch name for reference, if possible. After your updates pass review, they are merged into the `master` branch and published, and your temporary working branch deleted.
 
 1. In the header of GitHub Desktop, click **Current Branch**. Then in the menu, click **New Branch**.
 
     [[/images/vbe-ghd-new-branch.png]]
    _New branch_ 
 
-1. Name the branch `my-branch`.  Accept the default option to base the branch on master and click **Create Branch**.
+1. Name the branch `my-branch`.  Accept the default option to base the branch on `master` and click **Create Branch**.
 
 1. When you return to GitHub Desktop, look for the fork and branch icons in the header just before the _Current Repository_ and _Current Branch_.
 
@@ -120,7 +120,7 @@ The `src` folder contains documentation source files written in the [Markdown](h
 
 1. In the `src` folder, scroll down and open the `marketing/dotdigital` folder.
 
-   The `dotdigital` folder contains the markdown (.md) and image (.png) files for the _dotdigital Engagement Cloud_ section of the user guide.
+   The `dotdigital` folder contains the Markdown (.md) and image (.png) files for the _dotdigital Engagement Cloud_ section of the user guide.
 
 1. In the Explorer pane, click `engagement-cloud.md` to open the file in the editor. Then, find the following elements:
 
@@ -152,8 +152,6 @@ The `src` folder contains documentation source files written in the [Markdown](h
    * Line 7 - Opening paragraph
    * Lines 9-15 - Bulleted list with links
    * Line 17 - Level 2 heading
-   * Lines 19-41 - Styled bulleted list
-   * Lines 43-48 - Invisible reference links
 
 **Using the Preview Pane**
 
@@ -164,7 +162,7 @@ The `src` folder contains documentation source files written in the [Markdown](h
 
 1. In the header, click the **Preview** icon to split the editor into two different views.
 
-   The Preview pane gives you a general idea how the page looks but supports only basic Markdown syntax. The preview is read only, so the text in that pane cannot be edited.  You will learn how to generate a full preview in Part 2 of this tutorial.
+   The Preview pane gives you a general idea how the page looks, and supports basic Markdown syntax. The preview is read only, so the text in that pane cannot be edited. You will learn how to generate a full preview in Part 2 of this tutorial.
 
    [[/images/vbe-vsc-preview-pane.png]]
     _Split-screen preview_
@@ -177,15 +175,15 @@ One of the first things you will learn as you work with Markdown is that extra i
 
 1. In the **Edit** menu, click **Find**.
 
-   A Find box opens just below the tabs at the top of the edit pane.
+   A Find box opens just below the tabs at the top of the editor.
 
-1. Enter a blank space in the Find box to highlight all spaces in the file.
+1. Enter a blank space in the **Find** box to highlight all spaces in the file.
 
 1. Make any corrections necessary.
 
 You’ll find out soon enough if you have a tendency to type extra spaces. Common places to check are the end of a line after a period, and at the beginning of a blank line.
 
-Although this published topic does not have any extra spaces, even one extra space would have thrown an error. Fortunately, most error messages describe the problem and include the line number where the error was encountered.
+Although this published topic does not have any extra spaces, even one extra space would have caused an error. Fortunately, most error messages describe the problem and include the line number where the error was encountered.
 
 [[/images/vbe-vsc-inline-spaces.png]]
  _Find spaces_
@@ -194,15 +192,15 @@ Although this published topic does not have any extra spaces, even one extra spa
 
 Our documentation project uses an open-source static site generator called [Jekyll](https://jekyllrb.com/), which is a Ruby application that can be managed from the command line. 
 
-Many of our required documentation tasks are encapsulated into commands that make it easy to perform housekeeping functions, such as optimize images, verify coding standards, generate a preview, and more. To ensure that you always have an up-to-date version of Ruby, we recommend that you use a Ruby Version Manager such as [rvm](https://rvm.io/).
+Many of our required documentation tasks are encapsulated into commands that make it easy to perform housekeeping functions such as to optimize images, verify coding standards, generate a preview, and more. To ensure that you always have an up-to-date version of Ruby, we recommend that you use a Ruby Version Manager such as [rvm](https://rvm.io/).
  
 Do the following to see if Ruby is currently installed on your system:
 
-1. In the main menu under Terminal, click New Terminal.
+1. In the main menu under **Terminal**, click **New Terminal**.
 
    A new terminal pane opens below the editor.
 
-1. Before going any further, enter the following command in the terminal to verify that you have the correct version of Ruby installed:
+1. Before going any further, enter the following command in the Terminal pane to verify that you have the correct version of Ruby installed:
    ```
    ruby --version 
    ```
@@ -212,12 +210,12 @@ Do the following to see if Ruby is currently installed on your system:
    ```
    rake preview
    ```
-1. Wait a few minutes for the script to run and build the set of documentation from your local branch. If the process completes successfully, the Magento 2.4 User Guide appears in a new browser tab.
+1. Wait a few minutes for the script to run and build the set of documentation from your local branch. If the process completes successfully, the _Magento 2.4 User Guide_ opens in a new browser tab.
 
    You can use this preview to proofread your updates before submitting your work for review.
 
    [[/images/vbe-user-guide-landing.png]]
-   _User Guide preview
+   _User Guide preview_
 
 ***
 
