@@ -165,7 +165,7 @@ It's important to apply correct labels to your PR because they are used to autom
 
 1. In the right sidebar under _Labels_, click the **Settings** icon.
  
-2. Choose the **Community** label to identify yourself as a member of the Magento community.
+2. Choose the **VBE** label to identify yourself as a vendor of a bundled extension.
 
    The bot identifies you as a member of `vendor.org` and adds the correct `Technology Partner:xxx` label to your PR.
 
