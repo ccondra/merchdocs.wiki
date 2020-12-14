@@ -11,7 +11,7 @@ Step 8: [Generate a preview](#step-8-generate-a-preview)<br />
 
 ## Tutorial
 
-### Step 1: Start with the right tools 
+### Step 1: [Start with the right tools](#step-1-start-with-the-right-tools) 
 
 1. Read the [guidelines](https://github.com/magento/merchdocs/blob/master/.github/CONTRIBUTING.md#get-started) for Magento contributors.
 
@@ -35,7 +35,7 @@ Step 8: [Generate a preview](#step-8-generate-a-preview)<br />
 
 1. Sign in to your GitHub account and open the `merchdocs` repository.
 
-### Step 2: Create a fork
+### Step 2: [Create a fork](#step-2-create-a-fork)
 
 As an external contributor, you need to fork the `merchdocs` repository under your GitHub account. A fork is a remote-to-remote copy of the repository that resides on GitHub. To learn more, see [Forking Projects](https://guides.github.com/activities/forking/).
 
@@ -50,7 +50,7 @@ As an external contributor, you need to fork the `merchdocs` repository under yo
 
    The upper-left corner of the page shows the path to your fork from your account and that it was forked from `magento/merchdocs`.
  
-### Step 3: Clone the repository
+### Step 3: [Clone the repository](#step-3-clone-the-repository)
 
 From your fork, the `merchdocs` repository points to the `master` branch, which contains content that is currently in production. In this step, you will create an exact copy of the `merchdocs` repository to your local computer.
  
@@ -70,7 +70,7 @@ From your fork, the `merchdocs` repository points to the `master` branch, which 
  [[/images/vbe-ghd-fork-behavior.png]]
    _Fork behavior_
 
-### Step 4: Create a branch
+### Step 4: [Create a branch](#step-4-create-a-branch)
 
 Rather than risk working in the `master` branch, your work will always take place in a separate branch that might be based on the `master` branch. If your updates are part of a specific release, your working branch will be based on the release development branch rather than `master`. For example, the `2.4.x-develop` branch contains updates that will be merged with the `master` branch at the time of release.
 
@@ -93,7 +93,7 @@ As a best practice, your work should be associated with an issue in the Jira DOC
     [[/images/vbe-ghd-open-in-vsc.png]]
    _Open in Visual Studio Code_
 
-### Step 5: Explore the workspace
+### Step 5: [Explore the workspace](#step-5-explore-the-workspace)
 
 Although GitHub Desktop and Visual Studio Code are separate applications, they are easy to use together. The Visual Studio Code workspace has three main panes:
 
@@ -169,7 +169,7 @@ The `src` folder contains documentation source files written in the [Markdown](h
 
 1. To close the preview pane, click once in the pane and click the **X** in the tab.
 
-### Step 6: Find inline spaces
+### Step 6: [Find inline spaces](#step-6-find-inline-spaces)
 
 One of the first things you will learn as you work with Markdown is that extra inline spaces are not allowed. Here’s an easy way to find all the spaces in the current document.
 
@@ -188,7 +188,7 @@ One of the first things you will learn as you work with Markdown is that extra i
 
    Although this published topic does not have any extra spaces, even one extra space would have caused an error. Fortunately, most error messages describe the problem and include the line number where the error was encountered.
 
-### Step 7: Install Ruby
+### Step 7: [Install Ruby](#step-7-install-ruby)
 
 Our documentation project uses an open-source static site generator called [Jekyll](https://jekyllrb.com/), which is a Ruby application that is managed from the command line. 
 
@@ -204,7 +204,7 @@ Do the following to see if Ruby is currently installed on your system:
    ```
    ruby --version 
    ```
-### Step 8: Generate a preview
+### Step 8: [Generate a preview](#step-8-generate-a-preview)
 
 1. Enter the following command and press **Return**.
    ```
