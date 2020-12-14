@@ -111,7 +111,7 @@ Redirects are necessary whenever a topic is removed, moved, or renamed. A client
     /marketing/engagement-cloud.html
    ---
    ```
-2. If need help with redirects, don't hesitate to reach out to one of our team members for help.
+2. If you need help with redirects, don't hesitate to reach out to one of our team members for help.
 
 ### Step 6: [Heading levels](#step-6-heading-levels)
 
