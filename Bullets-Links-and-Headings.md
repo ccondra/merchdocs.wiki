@@ -67,7 +67,7 @@ Here’s how an absolute link looks in Markdown:
    ```
 ### Step 4: [Reference links](#step-4-reference-links)
 
-A reference link uses a placeholder for the URL, and then refers to the full URL that is listed at the bottom of the section or topic. The list of reference URLs appears in the Markdown, but is not included when the page is rendered as HTML. Reference links are the preferred link format because they are easy to read and can be used multiple times in a topic.
+A reference link uses a placeholder for the URL that refers to the full URL listed at the bottom of the section or topic. The list of reference URLs appears in the Markdown, but is not included when the page is rendered as HTML. Reference links are the preferred link format because they are easy to read and can be used multiple times in a topic.
 
 The bulleted list at the top of the page has six reference links that go to external absolute URLs, and three relative links that go to topics in the `merchdocs` repository.
 
