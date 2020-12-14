@@ -10,7 +10,7 @@ Step 7: [Merge your branch](#step-7-merge-your-branch)<br />
 
 ## Tutorial
 
-### Step 1: Navigation
+### Step 1: [Navigation](#step-1-navigation)
 
 Our documentation has a responsive theme that adjusts to the width of different devices. The navigation options are the same, but are displayed differently for each device.
 
@@ -96,7 +96,7 @@ The following components define each entry in a YML file. Indentation controls t
    children:      (If applicable, identifies the next entries as subtopics.)
 ```
 
-### Step 2: Commit your branch
+### Step 2: [Commit your branch](#step-2-commit-your-branch)
 
 So far, you have learned how to manage content in Markdown and commit your changes to your local branch. Now you're going to publish your branch to the remote server, create a pull request in GitHub, and submit your content for review. The process is straight-forward because your branch of the forked repository has connections to the `master` branch of the Magento `merchdocs` repository.
   
@@ -104,7 +104,7 @@ So far, you have learned how to manage content in Markdown and commit your chang
 
 2. If there are any uncommitted changes in your branch, enter a description of each and commit them to the 'tutorial' branch.
 
-### Step 3: Publish your branch
+### Step 3: [Publish your branch](#step-3-publish-your-branch)
 
 In addition to submitting your content for review and publication, in this part of the tutorial you will learn how to resolve common problems that might occur. To learn more, see our Contributor Guidelines on GitHub.
 
@@ -129,7 +129,7 @@ Our GitHub server is an live work environment and is not intended to be used as 
 
 5. Click the big green button, **Compare & pull request**.
 
-### Step 4: Create a pull request
+### Step 4: [Create a pull request](#step-4-create-a-pull-request)
 
 The pull request is the beginning of your conversation with your review team and should provide all the information they need to understand and review your updates. The PR template provides an outline for each section.
 
@@ -219,7 +219,7 @@ It's important to apply correct labels to your PR because they are used to autom
 
    If the list doesn't match the work that you have done, ask someone on the Docs team for help. It's easy to get mixed up while working on multiple local branches, and it's possible that you made some changes to the wrong branch. Always make sure that GitHub Desktop points to the correct local branch before you edit any files.
 
-### Step 5: Complete review
+### Step 5: [Complete review](#step-5-complete-review)
 
 The review process is a conversation between you and the reviewer team. A reviewer will add a comment and either approve the pull request or request changes. Depending on the circumstance, a reviewer might also make the needed changes and commit them if necessary.
  
@@ -300,7 +300,7 @@ To put your job in the Jenkins queue for the final check, do the following:
    [[/images/vbe-all-checks-passed.png]] 
    _All checks passed_
 
-### Step 7: Merge your branch
+### Step 7: [Merge your branch](#step-7-merge-your-branch)
 
 When all checks have passed, you can merge your branch with its base branch and publish your updates. Of the options available, the following are most commonly used:
 
