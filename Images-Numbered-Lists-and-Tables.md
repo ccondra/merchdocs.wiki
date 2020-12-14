@@ -8,7 +8,7 @@ Step 5: [Commit your updates](#step-5-commit-your-updates)<br />
 
 ## Tutorial
 
-### Step 1: Naming conventions
+### Step 1: [Naming conventions](#step-1-naming-conventions)
 
 **Branch names**
 
@@ -40,7 +40,7 @@ Sometimes after you create a branch, you’ll wish that you had given it a diffe
 
 3. Open the `braintree.md` file.
 
-### Step 2: Numbered lists
+### Step 2: [Numbered lists](#step-2-numbered-lists)
 
 With Markdown, each step in a simple numbered (ordered) list begins with the number “1.” at the beginning of the line, followed by a blank space and the text that is associated with the instruction. Markdown increments the numbers automatically. (Our implementation of Markdown does not support an alpha numbering style.) And as with bulleted (unordered) lists, leave a blank line before and after the numbered list.
 
@@ -66,7 +66,7 @@ Find an example of each of the following text formatting conventions in this top
 | Monospace | Any value that the user enters or selects is enclosed in back quotes (`) and rendered in a monospace font. File names, variable names, and any syntax that appears inline with regular text should be rendered in a monospace font. Text that is enclosed in back quotes is highlighted orange in the editor.<br />````value````<br />The back quote and tilde (~) are located on the same key in the upper left of the keyboard. Do not confuse the back quote and the apostrophe key, which are frequently used together to create a set of single quotes. |
 | Callout | Callouts can be used to emphasize additional information, a warning, or a tip.  There are several different formats, depending on the context.<br />```{:.bs-callout-info}```<br />```{:.bs-callout-tip}```<br />```{:.bs-callout-warning}``` |
 
-### Step 3: Images
+### Step 3: [Images](#step-3-images)
 
 Most, if not all, of the screenshots in your instructions will be captured from the Configuration section of the Magento Admin.  The Configuration Reference is a distinct section of the user guide that has screenshots and field definitions for every configuration setting.
 
@@ -194,7 +194,7 @@ Do the following to commit your updates to your local repository.
 
    It’s not always necessary to add a comment for each individual file. For similar updates, you can select multiple files and add a comment that applies to them all.
 
-### Step 4: Tables
+### Step 4: [Tables](#step-4-tables)
 
 Tables are used primarily for field descriptions in the _Magento User Guide_ and _Configuration Reference_.
 
@@ -277,7 +277,7 @@ When there are multiple tables on a page, the text in the first column might wra
 
 6. Scroll through the topic to verify the column width change.
 
-### Step 5: Commit your updates
+### Step 5: [Commit your updates](#step-5-commit-your-updates)
 
 As a best practice, you should commit your work to your local branch at the end of each work session.
 
