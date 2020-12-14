@@ -1,10 +1,10 @@
 ## Part 3: Contents
 
-Step 1: [Naming conventions](step-1-naming-conventions)<br />
-Step 2: [Numbered lists](step-2-numbered-lists)<br />
-Step 3: [Images](step-3-images)<br />
-Step 4: [Tables](step-4-tables)<br />
-Step 5: [Commit your updates](step-5-commit-your-updates)<br />
+Step 1: [Naming conventions](#step-1-naming-conventions)<br />
+Step 2: [Numbered lists](#step-2-numbered-lists)<br />
+Step 3: [Images](#step-3-images)<br />
+Step 4: [Tables](#step-4-tables)<br />
+Step 5: [Commit your updates](#step-5-commit-your-updates)<br />
 
 ## Tutorial
 
