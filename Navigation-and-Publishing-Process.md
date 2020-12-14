@@ -106,13 +106,13 @@ So far, you have learned how to manage content in Markdown and commit your chang
 
 ### Step 3: [Publish your branch](#step-3-publish-your-branch)
 
-In addition to submitting your content for review and publication, in this part of the tutorial you will learn how to resolve common problems that might occur. To learn more, see our Contributor Guidelines on GitHub.
+In addition to submitting your content for review and publication, in this part of the tutorial you will learn how to resolve common problems that might occur. To learn more, see the [Contributor Guidelines](https://github.com/magento/devdocs/blob/master/.github/CONTRIBUTING.md).
 
 So far, the commits you have made to your local branch exist only on your local computer. After your branch is published, it will be visible to other users on GitHub.
 
-Our GitHub server is an live work environment and is not intended to be used as a sandbox.  So please do not actually commit your tutorial files to GitHub. The following instructions are for reference only. 
+Our GitHub server is an live work environment and is not intended to be used as a sandbox. So please do not actually commit your tutorial files to GitHub. The following instructions are for reference only. 
 
-1. In order to allow maintainers to edit and update your work, you might need to adjust the permissions settings of your GitHub account. For more information, see [Contributor Guidelines](https://github.com/magento/devdocs/blob/master/.github/CONTRIBUTING.md) under _Getting Started_.
+1. In order to allow maintainers to edit and update your work, you might need to adjust the permissions settings of your GitHub account. For more information, see the [Contributor Guidelines](https://github.com/magento/devdocs/blob/master/.github/CONTRIBUTING.md) under _Getting Started_.
 
 2. In **GitHub Desktop**, verify that the **Current Repository** and **Current Branch** are correct.
 
