@@ -98,7 +98,7 @@ The following components define each entry in a YML file. Indentation controls t
 
 ### Step 2: [Commit your branch](#step-2-commit-your-branch)
 
-So far, you have learned how to manage content in Markdown and commit your changes to your local branch. Now you're going to publish your branch to the remote server, create a pull request in GitHub, and submit your content for review. The process is straight-forward because your branch of the forked repository has connections to the `master` branch of the Magento `merchdocs` repository.
+So far, you have learned how to manage content in Markdown and commit your changes to your local branch. Now you're going to publish your branch to the remote server, create a pull request in GitHub, and submit your content for review. The process is simplified because your branch of the forked repository has connections to the `master` branch of the Magento `merchdocs` repository.
   
 1. Return to **GitHub Desktop**.
 
