@@ -23,17 +23,7 @@ Step 8: [Generate a preview](#step-8-generate-a-preview)<br />
 
 1. If necessary, open a [GitHub](https://github.com/) account.
 
-1. The GitHub repository is public and read access is available to everyone. To request read/write access, do one of the following:
-
-   * Create a ticket in the [Jira DOC project](https://jira.corp.magento.com/projects/DOC/issues/DOC-199?filter=allopenissues) and request read/write access to the `merchdocs` GitHub repository.
-
-   * If you need help, contact one of our documentation managers on Slack or by email:
-
-      @tilling	[Leslie Tilling](tilling@adobe.com) - Manager, Technical Writing
-
-      @jmattew	[Jeff  Matthews](jmatthew@adobe.com) - Manager, Technical Writing
-
-1. Sign in to your GitHub account and open the `merchdocs` repository.
+1. Sign in to your GitHub account and open the [merchdocs](https://github.com/magento/merchdocs) repository.
 
 ### Step 2: [Create a fork](#step-2-create-a-fork)
 
