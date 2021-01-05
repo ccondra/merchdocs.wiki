@@ -198,7 +198,7 @@ Do the following to see if Ruby is currently installed on your system:
 
 1. Enter the following command and press **Return**.
    ```
-   rake preview
+   rake
    ```
 1. Wait a few minutes for the script to run and build the set of documentation from your local branch. If the process completes successfully, the _Magento 2.4 User Guide_ opens in a new browser tab.
 
