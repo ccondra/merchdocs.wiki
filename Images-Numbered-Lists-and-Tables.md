@@ -42,7 +42,7 @@ Sometimes after you create a branch, you’ll wish that you had given it a diffe
 
 ### Step 2: [Numbered lists](#step-2-numbered-lists)
 
-With Markdown, each step in a simple numbered (ordered) list begins with the number “1.” at the beginning of the line, followed by a blank space and the text that is associated with the instruction. Markdown increments the numbers automatically. (Our implementation of Markdown does not support an alpha numbering style.) And as with bulleted (unordered) lists, leave a blank line before and after the numbered list.
+With Markdown, each step in a simple numbered (ordered) list begins with the number `1.` at the beginning of the line, followed by a blank space and the text that is associated with the instruction. Markdown increments the numbers automatically. (Our implementation of Markdown does not support an alpha numbering style.) And as with bulleted (unordered) lists, leave a blank line before and after the numbered list.
 
 Pay attention that the indentation is correct, so the numbering sequence continues uninterrupted. As a rule, try to keep the number of steps in a procedure less than ten. An easy way to get more mileage out of numbered lists is to separate long procedures into smaller sections using a heading such as “Step 1: Naming conventions” and so on.
 
