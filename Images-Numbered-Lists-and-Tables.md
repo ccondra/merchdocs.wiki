@@ -222,7 +222,7 @@ The file structure follows the basic organization of the Magento Admin Configura
  
 **Creating tables**
 
-Markdown creates simple tables with the column headings and number of columns defined at the top of the table. Each row is entered as a single line, with the vertical bar (|) symbol marking the beginning and end of each column. A two- or three-column table renders well on most devices. Configuration field description tables have a three-column format.
+Markdown creates simple tables with the column headings and number of columns defined at the top of the table. Each row is entered as a single line, and the vertical bar (|) symbol marks the beginning and end of each column. A two- or three-column table renders well on most devices. Configuration field description tables have a three-column format.
 
 ```
 |first column|second column|third column|
