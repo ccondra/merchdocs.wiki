@@ -35,11 +35,11 @@ _Bulleted list_
    ```
    In the `merchdocs` implementation of Markdown, a hyphen followed by one space represents a bullet. However, when working in the `devdocs` repository, a bullet must be followed by two spaces. In fact, `merchdocs` also accepts a double space after a bullet, as long as the same spacing is used for all bullets in the topic.
 
-   Another rule about bulleted (unordered) lists is that there must be a blank line before and after the list. Each bullet at the root level starts at the beginning of the line. Thereafter, bulleted lists can be nested in any type of list. In the published topic, the bullet style changes from solid to open circle, and then to a square, depending on the indentation level. 
+   Another rule about bulleted (unordered) lists is that there must be a blank line before and after the list. Each bullet at the root level starts at the beginning of the line. Thereafter, bulleted lists can be nested in any type of list. In the published topic, the bullet style changes from solid to open circle, and then to a square, depending on the indentation level.
 
 ### Step 2: [Relative links](#step-2-relative-links)
 
-Take a closer look at the links in the bulleted list. The first and last bullets are relative links to topics in the `merchdocs` repository. The link text is enclosed in square brackets, and the URL is enclosed in parentheses. For a relative link, the URL and path is enclosed with matching curly braces and percent signs. The word `link` is placeholder for the base URL, followed by a blank space and relative path to the file. The path for all relative links is described in relation to its position from the top of the `src` folder.
+Take a closer look at the links in the bulleted list. The first and last bullets are relative links to topics in the `merchdocs` repository. The link text is enclosed in square brackets, and the URL is enclosed in parentheses. For a relative link, the URL and path is enclosed with matching curly braces and percent signs. The word `link` is placeholder for the base URL, followed by a blank space and relative path to the file. The path for all relative links is described in relation to its position from the root of the `src` folder.
 
 The following code creates a relative link to another file in the `merchdocs` repository.
 
