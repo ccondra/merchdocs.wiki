@@ -100,7 +100,7 @@ The best way to show the value of reference links is to use them in a paragraph.
 
 ### Step 5: [Redirects](#step-5-redirects)
 
-Redirects are necessary whenever a topic is removed, moved, or renamed. A client-side redirect prevents users from getting a “404” (file doesn't exist) message if the link is no longer valid. Although client-side redirects can be managed individually in the metadata, server-side redirects are usually a better solution when multiple files are involved. 
+VBEs who maintain their own content might occasionally need to redirect topics. Redirects are necessary whenever a topic is removed, moved, or renamed. A client-side redirect prevents users from getting a “404” (file doesn't exist) message if the link is no longer valid. Although client-side redirects can be managed individually in the metadata, server-side redirects are usually a better solution when multiple files are involved.
 
 1. Find the redirect in the metadata section at the top of the page.<br />This client-side redirect was added because the file was moved to a different folder.
 
@@ -140,7 +140,7 @@ We use _sentence case_ for all heading text, which means that only the first wor
 
 Anchors are automatically generated from header text and converted to anchor IDs in lowercase characters and with hyphens for spaces. For example, a level 2 header `## Hello World` is automatically assigned the anchor `#hello-world`.
 
-Anchors can also be explicitly declared and placed at specific places on the page as link destinations. The anchor ID can be placed on a blank line anywhere in the topic.  To explicitly declare an anchor-ID, type an open curly brace, followed by a colon, blank space, hash sign (#), `anchor-id`, and closing curly brace.
+Anchors can also be explicitly declared and placed at specific places on the page as link destinations. The anchor ID can be placed on a blank line anywhere in the topic. To explicitly declare an anchor-ID, type an open curly brace, followed by a colon, blank space, hash sign (#), `anchor-id`, and closing curly brace.
 
    ```
    {: #my-anchor}
@@ -160,11 +160,11 @@ A link to the anchor can be placed inline with other text, or on a separate line
  
    Make sure to leave a blank line before the previous bulleted list and one before the reference links that follow.)
 
-2. On line 6, press the Return key to create a blank line. 
+2. On line 6, press the **Return** key to create a blank line. 
 
 3. Create a bulleted list of anchor links for each level 2 heading that you defined. For each item, use the anchor that was automatically generated from the heading.
 
-4. Add a fifth item for Anchor, that links to the anchor-id that you declared.
+4. Add a fifth item for **Anchor**, that links to the `anchor-id` that you declared.
 
    ```
    - [Bulleted list](#bulleted-list)
@@ -179,13 +179,13 @@ A link to the anchor can be placed inline with other text, or on a separate line
    * A blank line before and after each heading
    * A blank line before and after each bulleted list
    * A hash (#) sign at the beginning of each anchor-id
-   * Trailing spaces (especially check end of lines and beginning of blank lines)
+   * Trailing spaces (especially check the end of each line and the beginning of blank lines)
 
 6. **Save** the file.
 
 ### Step 8: [Linting rules](#step-8-linting-rules)
 
-It's time to get out your feather duster! Our implementation of Markdown is governed by a set of rules that checks the format of the file against our list of requirements. These housekeeping rules – or linting rules as they are called – evolve over time. Occasionally a new rule is added, or an existing rule changed. They are backwardly compatible for the most part. After learning the basics, they’ll become second nature.
+It's time to get out your feather duster! Our implementation of Markdown is governed by a set of rules that checks the format of the file against our list of requirements. These housekeeping rules – or linting rules as they are called – evolve over time. Occasionally a new rule is added, or an existing rule changed. After learning the basics, they’ll become second nature.
 
 1. In the main menu under _Terminal_, click **New Terminal**.
 
@@ -217,13 +217,13 @@ It's time to get out your feather duster! Our implementation of Markdown is gove
    ```
    rake --trace
    ```
-7. When the preview of the Magento User Guide appears, go to **Marketing** > **Communications**.<br />This output was generated from your local repository.  Notice that the URL in the address bar includes the IP address of your local computer, rather than the user guide at `docs.magento.com`.
+7. When the preview of the Magento User Guide appears, go to **Marketing** > **Communications**.<br />This output was generated from your local repository. Notice that the URL in the address bar includes the IP address of your local computer, rather than the user guide at `docs.magento.com`.
 
 8. After you have examined your work, return to the editor and close the Markdown file.
 
 ### Step 9: [Commit your changes](#step-9-commit-your-changes)
 
-As a best practice, you should commit your work to your local branch at the end of each day.
+As a best practice, you should commit your work to your local branch at the end of each work session.
 
 1. Return to **GitHub Desktop**.<br />The pane on the left lists each file that has been changed. The pane on the right highlights the lines with new content in green. The old version of any content that has been edited or deleted is shaded pink.
 
