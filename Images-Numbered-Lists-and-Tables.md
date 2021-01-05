@@ -217,7 +217,7 @@ The file structure follows the basic organization of the Magento Admin Configura
    * Screenshot
    * Table
 
-  [[/images/vbe-vsc-braintree-config.png]]
+   [[/images/vbe-vsc-braintree-config.png]]
    _braintree.md_
  
 **Creating tables**
