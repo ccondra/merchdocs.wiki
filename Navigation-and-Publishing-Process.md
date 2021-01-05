@@ -112,7 +112,11 @@ In addition to submitting your content for review and publication, in this part 
 
 So far, the commits you have made to your local branch exist only on your local computer. After your branch is published, it will be visible to other users on GitHub.
 
-Our GitHub server is an live work environment and is not intended to be used as a sandbox. So please do not actually commit your tutorial files to GitHub. The following instructions are for reference only. 
+***
+
+Our GitHub server is a live working environment and is not intended to be used as a sandbox. So please do not actually commit your tutorial files to GitHub. **The following instructions are for reference only**. 
+
+***
 
 1. In order to allow maintainers to edit and update your work, you might need to adjust the permissions settings of your GitHub account. For more information, see Contributor Guidelines under [Get Started](https://github.com/magento/devdocs/blob/master/.github/CONTRIBUTING.md#get-started).
 
