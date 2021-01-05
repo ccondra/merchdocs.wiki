@@ -13,7 +13,7 @@ Step 9: [Commit your changes](#step-9-commit-your-changes)<br />
 
 ### Step 1: [Bulleted lists](#step-1-bulleted-lists)
 
-The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html) topic has an introductory paragraph and a standard bulleted list with links.
+The [dotdigital Engagement Cloud](https://docs.magento.com/user-guide/marketing/dotdigital/engagement-cloud.html) topic begins with an introductory paragraph and a standard bulleted list with links.
 
 [[/images/vbe-bulleted-list-standard.png]]
 _Bulleted list_
