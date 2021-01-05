@@ -43,7 +43,7 @@ Our documentation has a responsive theme that adjusts to the width of different 
 
 **YML Files**
 
-The navigation is maintained in YML files that provide the menu options and links for each section of the navigation. Whenever you add a new topic, rename or remove a topic, or reorganize existing topics, you will need to update the related YML files. The navigation for the User Guide and Configuration Reference is located in different YML files.
+The navigation is maintained in YML files that provide the menu options and links for each section of the documentation. Whenever you add a new topic, rename or remove a topic, or reorganize existing topics, you will need to update the related YML files. The navigation for the _Magento User Guide_ is located in multiple YML files that correspond to different sections of the guide. The navigation for the _Configuration Reference_ is located in a single YML file.
 
 1. Launch **GitHub Desktop** and verify the following:
 
@@ -57,7 +57,7 @@ The navigation is maintained in YML files that provide the menu options and link
 
 **Configuration Reference navigation**
 
-The _Configuration Reference_ navigation is located in a single YML file.
+The _Configuration Reference_ navigation is located in a single file called `config-ref.yml`.
 
 1. In the Explorer pane on the left, go to `src/_data/toc/config-ref.yml` and open the file in the editor.
 
@@ -75,17 +75,19 @@ The _Configuration Reference_ navigation is located in a single YML file.
 
 The user guide navigation is maintained in multiple YML files that correspond to different sections of the user guide.
 
-1. In the Explorer pane on the left, go to `src/_data/toc/config-sales.yml`.
+1. In the Explorer pane on the left, go to `src/_data/toc/sales.yml`.
 
-2. In the `config-sales.yml` file, scroll down and find the following:
+2. In the `sales.yml` file, scroll down and find the following:
 
    * “Payments” on line 202
    * “Recommended Solutions” on line 205
    * “Braintree” on line 217
+   
+3. Take a look at the published [Braintree](https://docs.magento.com/user-guide/payment/braintree.html) topic to see how the labels are rendered in the navigation.  
 
-   Although you’re not going to make any changes to the navigation at this time, you should be able to easily find the YML files for your bundled extension.
+   Although you’re not going to make any changes to the navigation at this time, you should be able to easily find the YML files for content that you are working on.
 
-3. **Close** both YML files.
+4. **Close** both YML files.
 
 **YML file structure**
 
