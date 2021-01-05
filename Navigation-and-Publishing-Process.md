@@ -173,7 +173,7 @@ It's important to apply correct labels to your PR because they are used to autom
  
 2. Do one of the following:
 
-   * If you are a member of the community, choose the Community label.
+   * If you are a member of the community, choose the **Community** label.
 
    * If you are a vendor of a bundled extension, choose the **VBE** label. <br />The bot identifies you as a member of `vendor.org` and adds the correct `Technology Partner:xxx` label to your PR.
 
@@ -229,7 +229,7 @@ It's important to apply correct labels to your PR because they are used to autom
 
 ### Step 5: [Complete review](#step-5-complete-review)
 
-The review process is a conversation between you and the reviewer team. A reviewer will add a comment and either approve the pull request or request changes. Depending on the circumstance, a reviewer might also make the needed changes and commit them if necessary.
+The review process is a conversation between you and the review team. A reviewer will add a comment and either approve the pull request or request changes. Depending on the circumstance, a reviewer might also make the needed changes and commit them if necessary.
  
 1. To return to your pull request, click the **Conversation** tab. Scroll down the page to see all reviewer comments, and respond as needed.
 
@@ -312,8 +312,8 @@ To put your job in the Jenkins queue for the final check, do the following:
 
 When all checks have passed, you can merge your branch with its base branch and publish your updates. Of the options available, the following are most commonly used:
 
-•	Create a merge commit - For merges with few commits and associated activity.
-•	Squash & merge - For complex merges with many commits and associated activity.
+* Create a merge commit - For merges with few commits and associated activity.
+* Squash & merge - For complex merges with many commits and associated activity.
 
 1. Click **Squash and merge**. 
  
