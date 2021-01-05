@@ -247,7 +247,7 @@ The table heading has a relative link to the [Scope](https://docs.magento.com/us
 
 When there are multiple tables on a page, the text in the first column might wrap differently, and change the width of the first column in each table. Here's how to fix this problem:
 
-1. Return to the editor and add the following style definition at the end of the Markdown file:
+1. Return to the editor and add the following `style` declaration at the end of the Markdown file:
    ```
    <style>
       .fields-table td:first-of-type {
