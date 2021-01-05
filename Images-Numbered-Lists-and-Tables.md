@@ -14,7 +14,7 @@ Step 5: [Commit your updates](#step-5-commit-your-updates)<br />
 
 The branches in your local repository are initially visible only to you and become public when your local branch is published to GitHub. Each branch that you create is a temporary workspace that you can delete after your updates are approved and merged into the repository.
 
-Sometimes after you create a branch, you’ll wish that you had given it a different name. Fortunately, it’s easy to rename a branch, especially before it is published to the server. If your work is related to a specific Jira or GitHub ticket, you might want to include the number in the branch name for reference. 
+Sometimes after you create a branch, you’ll wish that you had given it a different name. Fortunately, it’s easy to rename a branch, especially before it is published to the server. If your work is related to a specific GitHub ticket, you might want to include the number in the branch name for reference. 
 
 1. Launch **GitHub Desktop**, and verify that the repository is `MerchDocs` and the **Current Branch** is `my-branch`.
 
