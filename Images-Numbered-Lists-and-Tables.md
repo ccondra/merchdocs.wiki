@@ -256,7 +256,7 @@ When there are multiple tables on a page, the text in the first column might wra
    </style>
    ```
 
-2. Enter the following code on a blank line just above each table to apply the style:
+2. To apply the style, enter the following code on a blank line just above each table:
    ```
    {: .fields-table }
    ```
