@@ -36,7 +36,7 @@ Our documentation has a responsive theme that adjusts to the width of different 
 
 3. Restore your browser to the normal desktop view.
 
-   In addition to the main menu and sidebar navigation, an "On this page" section appears in the right sidebar with a link to each heading on the page. This additional navigation is generated automatically in desktop view when the viewport is wider than 1200 pixels.
+   In addition to the main menu and sidebar navigation, the "On this page" section appears in the right sidebar with a link to each heading on the page. This additional navigation is generated automatically in desktop view when the viewport is wider than 1200 pixels.
 
    [[/images/vbe-user-guide-on-this-page.png]]
    _“On this page” navigation_
