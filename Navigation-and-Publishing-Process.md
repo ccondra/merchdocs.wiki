@@ -25,7 +25,7 @@ Our documentation has a responsive theme that adjusts to the width of different 
 
 1. If you're working on a desktop computer, reduce the width of the browser window until the main menu at the top of the page disappears. 
 
-   On a tablet, the main menu is replaced by the menu icon and there are two columns of tiles. 
+   When you're working on a tablet, the main menu is replaced by the menu icon and there are two columns of tiles. 
 
 1. Reduce the width of the browser window until there is only one column of tiles.  This is how the user guide navigation looks on a mobile device.
 
