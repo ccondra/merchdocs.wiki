@@ -102,7 +102,7 @@ Screenshots should be captured at a consistent width, without scrollbars, and sa
 | PrtScn| Saves full screen to the clipboard. |
 | Alt + PrtScn| Saves active window to the clipboard. |
 
-Some screenshots need to be staged and edited before they are ready to publish. As a best practice, remove any personal information that was captured with the image. To edit an image in Photoshop, use the Type tool to replace your personal information with sample data, or use the Blur tool to smudge the text. 
+Some screenshots need to be staged and edited before they are ready to publish. As a best practice, remove any personal information that was captured with the image. To edit an image in Photoshop, use the [Type tool](https://helpx.adobe.com/photoshop/using/creating-type.html) to replace your personal information with sample data, or use the [Blur tool](https://helpx.adobe.com/photoshop/using/adjusting-image-sharpness-blur.html) to smudge the text. 
 
 **Saving images**
 
