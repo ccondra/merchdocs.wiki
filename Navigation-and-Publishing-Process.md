@@ -12,7 +12,7 @@ Step 7: [Merge your branch](#step-7-merge-your-branch)<br />
 
 ### Step 1: [Navigation](#step-1-navigation)
 
-Our documentation has a responsive theme that adjusts to the width of different devices. The navigation options are the same, but are displayed differently for each device.
+Our documentation has a responsive theme that adjusts to the width of different devices. The navigation options are the same, but render differently for each device.
 
 1. Go to the published [Magento User Guide](https://docs.magento.com/user-guide/).
 
