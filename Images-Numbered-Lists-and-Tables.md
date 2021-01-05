@@ -32,7 +32,7 @@ Sometimes after you create a branch, you’ll wish that you had given it a diffe
    _Open in Visual Studio Code_
 
 2. In the Explorer pane on the left, navigate to the `src/payment/` folder.
-   In the directory, related files are easy to find because they begin with the same word. Here are a few file naming conventions to keep in mind:
+   In the directory, related files are easy to find because they are sorted together. Here are a few file naming conventions to keep in mind:
    
    * File names must be all lowercase
    * Use a hyphen instead of a space between words
