@@ -46,7 +46,7 @@ The following code creates a relative link to another file in the `merchdocs` re
    ```
    [link text ]({% link path/filename.md %})
    ```
-In the `devdocs` repository, the following format is required to create a relative link:
+When working in the `devdocs` repository, the following format is required to create a relative link:
 
    ```
    [link text ]({{ site.baseurl }}/path/filename.md)
