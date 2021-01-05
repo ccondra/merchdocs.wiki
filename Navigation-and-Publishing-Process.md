@@ -114,7 +114,7 @@ So far, the commits you have made to your local branch exist only on your local 
 
 ***
 
-Our GitHub server is a live working environment and is not intended to be used as a sandbox. So please do not actually commit your tutorial files to GitHub. **The following instructions are for reference only**. 
+Our GitHub server is a live working environment and is not intended to be used as a sandbox. Do not actually commit your tutorial files to GitHub. **The following instructions are for reference only**. 
 
 ***
 
