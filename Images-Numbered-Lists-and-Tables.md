@@ -49,7 +49,7 @@ Pay attention that the indentation is correct, so the numbering sequence continu
 1. Scroll through the instructions to see how numbering is handled in this topic.
 
 2. Notice that under Step 1, the instruction isn’t numbered.
-   If there’s only one step in a section, there’s no need to number the single step.
+   If there’s only a single instruction, there’s no need to number it.
 
    [[/images/vbe-vsc-numbered-list.png]]
    _Numbered instructions_
