@@ -85,7 +85,7 @@ The user guide navigation is maintained in multiple YML files that correspond to
    
 3. Take a look at the published [Braintree](https://docs.magento.com/user-guide/payment/braintree.html) topic to see how the labels are rendered in the navigation.  
 
-   Although you’re not going to make any changes to the navigation at this time, you should be able to easily find the YML files for content that you are working on.
+   Although you’re not going to make any changes to the navigation at this time, you should be able to easily find the YML files for the content that you work on.
 
 4. **Close** both YML files.
 
