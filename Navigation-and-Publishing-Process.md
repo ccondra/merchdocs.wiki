@@ -21,7 +21,7 @@ Our documentation has a responsive theme that adjusts to the width of different 
    [[images/vbe-user-guide-landing.png]]
    _Magento User Guide – desktop view_
 
-   Although the main menu isn’t available on a tablet or mobile device, the same options are available by clicking the menu button in the upper-left corner.
+   Although the main menu isn’t available on a tablet or mobile device, the same options are available by clicking the menu icon in the upper-left corner.
 
 1. If you're working on a desktop computer, reduce the width of the browser window until the main menu at the top of the page disappears. 
 
