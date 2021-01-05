@@ -68,7 +68,7 @@ Find an example of each of the following text formatting conventions in this top
 
 ### Step 3: [Images](#step-3-images)
 
-Most, if not all, of the screenshots in your instructions will be captured from the Configuration section of the Magento Admin.  The Configuration Reference is a distinct section of the user guide that has screenshots and field definitions for every configuration setting.
+Screenshots can be captured from the Magento Admin or storefront. For VBEs especially, some of the screenshots in your instructions will be captured from the Configuration section of the Magento Admin.  The Configuration Reference is a distinct section of the user guide that has screenshots and field definitions for every configuration setting.
 
 1. Open the published version of the [Braintree](https://docs.magento.com/user-guide/payment/braintree.html) topic in your browser.
 
@@ -86,7 +86,7 @@ Most, if not all, of the screenshots in your instructions will be captured from 
    [alt-text] [path/filename][zoom]
    [caption]
    ```
-   The UI has changed since this screenshot was captured. It needs to be updated! 
+   This screenshot needs to be updated because the UI has changed since it was captured! 
  
 **Capturing Screenshots**
 
@@ -111,7 +111,7 @@ In the repository, screenshots are saved under the `src/images/` folder in one o
 | Folder | Description |
 | --- | --- |
 | images/ | Images that apply to Magento Open Source, as well as any image that is the same for all editions. |
-| images-ee/ | Images captured from Magento Commerce.  |
+| images-ee/ | Images that are captured from Magento Commerce (and also apply to Magento Commerce for B2B).  |
 | images-b2b/&nbsp;&nbsp;&nbsp;&nbsp; | Images that are specific to Magento Commerce for B2B. |
 
 To group all configuration screenshots together, each image filename begins with `config-`, followed by a description of where the image was captured in the configuration. For example:
@@ -125,9 +125,9 @@ When you update an existing image, you can simply write over the original file. 
  
 To search for all files that use a specific image, do the following:
 
-1. In the left sidebar, click the Search icon.
+1. In the left sidebar, click the **Search** icon.
 
-2. In the Search box at the top of the pane, enter the file name that you want to find.
+2. In the _Search_ box at the top of the pane, enter the file name that you want to find.
 
 3. In the search results list, click each file to open it in the editor.
 
@@ -136,7 +136,7 @@ To search for all files that use a specific image, do the following:
    [[/images/vbe-vsc-search-image-filename.png]]
    _Search for image_
 
-1. Update all references to the file as needed.
+1. Update all links to the file as needed.
 
 2. **Save** each edited Markdown file.
 
@@ -151,11 +151,10 @@ To save space on the server, all images should be optimized before they are comm
 1. If necessary, go to **Terminal** > **New Terminal** to open the Terminal pane.
 
 1. In the Terminal pane, enter the following:
-
    ```
    rake check
    ```
-   The Terminal pane output lists each image file optimized, and the percentage of file size reduced.  The image file in this example was optimized by 28.82 %.
+   The Terminal pane output lists each image file optimized, and the percentage of file size reduced. The image file in this example was optimized by 28.82 %.
 
    [[/images/vbe-vsc-terminal-optimize-images.png]]
    _Optimize images_
@@ -177,7 +176,6 @@ Do the following to commit your updates to your local repository.
    * New and/or edited Markdown files
 
    If you renamed a file, the list also includes:
-
    * Old file to be deleted
    * New file to be added
 
@@ -192,7 +190,7 @@ Do the following to commit your updates to your local repository.
    * In the **Description** box, write a brief summary of the change.
    * Click **Commit-to-tutorial**.
 
-   It’s not always necessary to add a comment for each individual file. For similar updates, you can select multiple files and add a comment that applies to them all.
+   It’s not always necessary to add a comment for each individual file. For similar updates, you can select multiple files and add a single comment for them all.
 
 ### Step 4: [Tables](#step-4-tables)
 
@@ -200,7 +198,7 @@ Tables are used primarily for field descriptions in the _Magento User Guide_ and
 
 1. In your browser, open the published version of the [Braintree](https://docs.magento.com/user-guide/configuration/sales/braintree.html) configuration.
 
-   Most topics begin with a breadcrumb trail at the top of the page, followed by a screenshot and table of field descriptions for each section of the configuration.
+   Most topics in the _Configuration Reference_ begin with a breadcrumb trail at the top of the page, followed by a screenshot and table of field descriptions for each section of the configuration.
 
 2. Scroll through the topic to become familiar with the layout.
 
