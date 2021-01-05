@@ -229,8 +229,8 @@ Markdown creates simple tables with the column headings and number of columns de
 ```
 Creating tables in Markdown can take some getting used to, because all information in a row is entered on a single line. If the description includes multiple paragraphs, you can use HTML line break `<br />` tags as needed to separate the text. However, the entire content of the row must be entered as a single string of text.
 
-1. An easy way to create a table is to copy the first two lines from an existing table to get the basic column setup. Or, you can enter the following to create a three-column table with headings for “Field”, “Scope”, and “Description”. 
-The table heading has a relative link to the Scope topic in the user guide.
+1. An easy way to create a table is to copy the first two lines from an existing table to get the basic column setup. Or, you can enter the following to create a three-column table with headings for `Field`, `Scope`, and `Description`. 
+The table heading has a relative link to the [Scope](https://docs.magento.com/user-guide/configuration/scope.html) topic in the user guide.
 
    ```
    |Field|Scope({% link configuration/scope.md %})|Description|
