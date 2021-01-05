@@ -62,9 +62,9 @@ From your fork, the `merchdocs` repository points to the `master` branch, which 
 
 ### Step 4: [Create a branch](#step-4-create-a-branch)
 
-Rather than risk working in the `master` branch, your work will always take place in a separate branch that might be based on the `master` branch. If your updates are part of a specific release, your working branch will be based on the release development branch rather than `master`. For example, the `2.4.x-develop` branch contains updates that will be merged with the `master` branch at the time of release.
+Rather than risk working in the `master` branch, your work will always take place in a separate branch that is usually based on the `master` branch. If your updates are part of a specific release, your working branch will be based on the release development branch rather than `master`. For example, the `2.4.x-develop` branch contains updates that will be merged with the `master` branch at the time of release.
 
-As a best practice, your work should be associated with an issue in the Jira DOC or GitHub project. The issue might be a request to document a new feature, process or UI change, to clarify instructions, or correct an error. Usually a separate branch is created for each issue.  When you create a working branch for an issue, include the issue number in the branch name for reference, if possible. After your updates pass review, they are merged into the `master` branch and published, and your temporary working branch deleted.
+As a best practice, your work should be associated with an issue in the GitHub project. The issue might be a request to document a new feature, process or UI change, to clarify instructions, or correct an error. Usually a separate branch is created for each issue.  When you create a working branch for an issue, include the issue number in the branch name for reference, if possible. After your updates pass review, they are merged into the `master` branch and published, and your temporary working branch deleted.
 
 1. In the header of GitHub Desktop, click **Current Branch**. Then in the menu, click **New Branch**.
 
@@ -182,7 +182,7 @@ One of the first things you will learn as you work with Markdown is that extra i
 
 Our documentation project uses an open-source static site generator called [Jekyll](https://jekyllrb.com/), which is a Ruby application that is managed from the command line. 
 
-Many of our required documentation tasks are encapsulated into commands that make it easy to perform housekeeping functions such as to optimize images, verify coding standards, generate a preview, and more. To ensure that you always have an up-to-date version of Ruby, we recommend that you use a Ruby Version Manager such as [rvm](https://rvm.io/).
+Many of our required documentation tasks are encapsulated into commands that make it easy to perform housekeeping functions such as optimize images, verify coding standards, generate a preview, and more. To ensure that you always have an up-to-date version of Ruby, we recommend that you use a Ruby Version Manager such as [rvm](https://rvm.io/).
  
 Do the following to see if Ruby is currently installed on your system:
 
