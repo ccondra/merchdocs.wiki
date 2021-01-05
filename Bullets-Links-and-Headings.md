@@ -53,7 +53,7 @@ When working in the `devdocs` repository, the following format is required to cr
    ```
 ### Step 3: [Absolute links](#step-3-absolute-links)
 
-Absolute links are typically used for links that go outside the repository. The linked text is enclosed in square brackets, and the full URL is enclosed in parentheses. By default, absolute links open in a new browser window or tab and have a small arrow icon after the link.
+Absolute links are typically used for links that go outside the repository. The linked text is enclosed in square brackets, followed by the full URL enclosed in parentheses. By default, absolute links open in a new browser window or tab and have a small arrow icon after the link.
 
 The building blocks for an absolute link are simple:
 
