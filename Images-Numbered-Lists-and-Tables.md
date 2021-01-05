@@ -235,7 +235,7 @@ The table heading has a relative link to the [Scope](https://docs.magento.com/us
    ```
    |Field|Scope({% link configuration/scope.md %})|Description|
    ```
-   The next line defines the column structure of the table. Each column is represented by a vertical bar followed by three hyphens and at the end, a closing vertical bar.
+   The next line defines the column structure of the table. Each column is represented by a vertical bar followed by three hyphens, a blank space, and vertical bar.
 
    ```
    |Field|Scope({% link configuration/scope.md %})|Description|
